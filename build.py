@@ -256,6 +256,46 @@ def render_touch(touches):
     return '<div class="touch"><div class="tabs">%s</div>%s</div>' % ("".join(tabs), "".join(panels))
 
 
+def render_contacts(a):
+    c = a.get("contacts") or {}
+    people = c.get("people") or []
+    company = c.get("company") or []
+    if not people and not company:
+        return '<p class="note">Контакты не собраны.</p>'
+
+    def chans(items):
+        out = []
+        for ch in items:
+            t = ch.get("type", "")
+            label = e(ch.get("label", ""))
+            value = e(ch.get("value", ""))
+            if t == "none":
+                out.append('<span class="chan none"><span class="k">%s</span> %s</span>' % (label, value))
+                continue
+            href = ch.get("href") or "#"
+            ext = "" if href.startswith("mailto:") or href.startswith("tel:") else ' target="_blank" rel="noopener"'
+            copy = ""
+            if t in ("email", "phone"):
+                copy = ('<button class="ccopy" type="button" data-copy="%s">копировать</button>'
+                        % e(ch.get("value", "")))
+            out.append('<span class="chan %s"><span class="k">%s</span>'
+                       '<a href="%s"%s>%s</a>%s</span>' % (e(t), label, e(href), ext, value, copy))
+        return "".join(out)
+
+    rows = []
+    for p in people:
+        mark = '<em>основной</em>' if p.get("primary") else ""
+        rows.append('<div class="cperson"><div class="cname"><b>%s</b> <span>%s</span>%s</div>'
+                    '<div class="chans">%s</div></div>'
+                    % (e(p.get("name", "")), e(p.get("role", "")), mark, chans(p.get("channels", []))))
+    if company:
+        rows.append('<div class="cperson org"><div class="cname"><b>Корпоративные каналы</b></div>'
+                    '<div class="chans">%s</div></div>' % chans(company))
+    note = c.get("note")
+    note_html = '<p class="note">%s</p>' % e(note) if note else ""
+    return "".join(rows) + note_html
+
+
 def deal_body(rep, a, idx, up):
     addrs = rep.get("addressees", [])
     deal = a.get("deal") or {}
@@ -271,6 +311,7 @@ def deal_body(rep, a, idx, up):
                        e(c.get("what", "")), e(c.get("why", "")))
                     for c in a.get("chain", []))
     touch = render_touch(a.get("touches", []))
+    contacts = render_contacts(a)
 
     prev_a = addrs[idx - 1] if idx > 0 else None
     next_a = addrs[idx + 1] if idx + 1 < len(addrs) else None
@@ -310,6 +351,9 @@ def deal_body(rep, a, idx, up):
     <div class="deal-item"><h4>Что проверить на квалификации</h4><ul>{qual}</ul></div>
   </div>
 
+  <h3 class="lbl">Контакты</h3>
+  <div class="contacts">{contacts}</div>
+
   <h3 class="lbl">Цепочка касаний</h3>
   <ol class="chain">{chain}</ol>
 
@@ -329,6 +373,7 @@ def deal_body(rep, a, idx, up):
         qual=qual or "<li>вопросы не сформулированы</li>",
         chain=chain or "<li><div class='day'>Д0</div><div><b>Письмо</b><p>Шаги не заданы.</p></div></li>",
         touch=touch, stop=e(deal.get("stop", "")), pager="".join(pager),
+        contacts=contacts,
     )
 
 

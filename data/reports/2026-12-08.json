@@ -185,7 +185,71 @@
             "Вопрос в конце даёт микродействие: согласие на схему, а не встреча на час."
           ]
         }
-      ]
+      ],
+      "contacts": {
+        "people": [
+          {
+            "name": "Ольга Быкова",
+            "role": "руководитель службы маркетинга, Россия и Беларусь",
+            "primary": true,
+            "channels": [
+              {
+                "type": "linkedin",
+                "label": "LinkedIn",
+                "value": "linkedin.com/in/olgabykowa",
+                "href": "https://www.linkedin.com/in/olgabykowa",
+                "note": "публичный профиль, совпадает с карточкой спикера InterForum"
+              },
+              {
+                "type": "none",
+                "label": "Личная почта",
+                "value": "в открытых источниках не найдена"
+              }
+            ]
+          },
+          {
+            "name": "Иван Платонов",
+            "role": "руководитель отдела маркетинговых коммуникаций КНАУФ СНГ",
+            "primary": false,
+            "channels": [
+              {
+                "type": "linkedin",
+                "label": "LinkedIn",
+                "value": "linkedin.com/in/platonov-ivan-554bb765",
+                "href": "https://www.linkedin.com/in/platonov-ivan-554bb765",
+                "note": "публичный профиль"
+              }
+            ]
+          }
+        ],
+        "company": [
+          {
+            "type": "email",
+            "label": "Общая почта",
+            "value": "info@knauf.ru",
+            "href": "mailto:info@knauf.ru"
+          },
+          {
+            "type": "email",
+            "label": "Корпоративные коммуникации",
+            "value": "pr@knauf.ru",
+            "href": "mailto:pr@knauf.ru"
+          },
+          {
+            "type": "phone",
+            "label": "Колл-центр",
+            "value": "+7 800 770 76 67",
+            "href": "tel:+78007707667"
+          },
+          {
+            "type": "site",
+            "label": "Контакты на сайте",
+            "value": "knauf.ru/company/contacts",
+            "href": "https://www.knauf.ru/company/contacts/"
+          }
+        ],
+        "note": "Личные адреса руководителей компания не публикует. Рабочий вход: LinkedIn Ольги Быковой или пресс-служба с просьбой перевести на маркетинг."
+      }
     },
     {
       "id": "oskelly",
@@ -242,7 +306,7 @@
       "chain": [
         {
           "day": 0,
-          "what": "LinkedIn и письмо Чириковой",
+          "what": "Профиль в Сетке и письмо Чириковой",
           "why": "Повод в их же требованиях: CDP и событийная модель. Вопрос про события из приложения проверяет, есть ли реальное узкое место."
         },
         {
@@ -287,8 +351,8 @@
           ]
         },
         {
-          "channel": "linkedin",
-          "label": "LinkedIn",
+          "channel": "setka",
+          "label": "Сетка (hh)",
           "subject": "",
           "body": [
             "Виктория, добрый день. В вакансии вижу CDP и событийную модель в требованиях. Мы делаем рекомендации, которые живут рядом с Mindbox и не требуют миграции. Могу показать на вашем каталоге, без доступа к данным. Интересно?"
@@ -299,7 +363,62 @@
             "Слова «рядом с Mindbox» снимают главный страх ещё до ответа."
           ]
         }
-      ]
+      ],
+      "contacts": {
+        "people": [
+          {
+            "name": "Виктория Чирикова",
+            "role": "Head of CRM",
+            "primary": true,
+            "channels": [
+              {
+                "type": "profile",
+                "label": "Профиль в Сетке (hh)",
+                "value": "setka.ru/users/af3070cf",
+                "href": "https://setka.ru/users/af3070cf-7331-4270-aebf-d3e04a6163bb",
+                "note": "публичный профиль, должность указана Oskelly"
+              },
+              {
+                "type": "none",
+                "label": "Личная почта",
+                "value": "в открытых источниках не найдена"
+              },
+              {
+                "type": "none",
+                "label": "LinkedIn",
+                "value": "профиль не найден"
+              }
+            ]
+          }
+        ],
+        "company": [
+          {
+            "type": "email",
+            "label": "Общая почта",
+            "value": "info@oskelly.ru",
+            "href": "mailto:info@oskelly.ru"
+          },
+          {
+            "type": "phone",
+            "label": "Горячая линия",
+            "value": "8 800 707-53-08",
+            "href": "tel:+78007075308"
+          },
+          {
+            "type": "phone",
+            "label": "Москва",
+            "value": "+7 499 501-11-62",
+            "href": "tel:+74995011162"
+          },
+          {
+            "type": "site",
+            "label": "Контакты на сайте",
+            "value": "oskelly.ru/info/kontakty",
+            "href": "https://oskelly.ru/info/kontakty"
+          }
+        ],
+        "note": "Прямого адреса Чириковой нет. Заход через профиль в Сетке или через общую почту с темой для Head of CRM, чтобы письмо переслали."
+      }
     },
     {
       "id": "apteki-plus",
@@ -361,8 +480,8 @@
         },
         {
           "day": 3,
-          "what": "LinkedIn профилю маркетинга",
-          "why": "Второй канал, потому что первый контакт может оказаться не тем человеком."
+          "what": "Письмо через форму на сайте",
+          "why": "Второй канал: письмо уходит в общую поддержку с пометкой для директора бренда, первый контакт может оказаться не тем человеком."
         },
         {
           "day": 7,
@@ -401,8 +520,8 @@
           ]
         },
         {
-          "channel": "linkedin",
-          "label": "LinkedIn",
+          "channel": "form",
+          "label": "Форма на сайте",
           "subject": "",
           "body": [
             "Ирина, добрый день. Видел вакансию CRM-маркетолога: омниканальные цепочки при 110 тыс заказов в день. Собираем единый профиль по заказу и выдаче, чтобы не дублировать коммуникации и не жечь SMS. Посчитать на ваших порядках?"
@@ -413,7 +532,61 @@
             "Формулировка «не жечь SMS» совпадает с тем, что у них болит по факту."
           ]
         }
-      ]
+      ],
+      "contacts": {
+        "people": [
+          {
+            "name": "Ирина Стукалова",
+            "role": "директор бренда",
+            "primary": true,
+            "channels": [
+              {
+                "type": "none",
+                "label": "Прямые контакты",
+                "value": "в открытых источниках не найдены"
+              },
+              {
+                "type": "none",
+                "label": "LinkedIn",
+                "value": "профиль не найден"
+              }
+            ]
+          }
+        ],
+        "company": [
+          {
+            "type": "phone",
+            "label": "Головной офис",
+            "value": "+7 495 137-94-95",
+            "href": "tel:+74951379495"
+          },
+          {
+            "type": "email",
+            "label": "Поддержка приложения",
+            "value": "aptekadevelop@gmail.com",
+            "href": "mailto:aptekadevelop@gmail.com"
+          },
+          {
+            "type": "vk",
+            "label": "ВКонтакте",
+            "value": "vk.com/aptekiplus",
+            "href": "https://vk.com/aptekiplus"
+          },
+          {
+            "type": "max",
+            "label": "MAX",
+            "value": "max.ru/aptekiplus",
+            "href": "https://max.ru/aptekiplus"
+          },
+          {
+            "type": "site",
+            "label": "Сайт",
+            "value": "aptekiplus.ru",
+            "href": "https://aptekiplus.ru/"
+          }
+        ],
+        "note": "Стукалова публично выступала как директор бренда, но личных каналов в открытом доступе нет. Первый шаг: звонок в головной офис и запрос на маркетинг, либо письмо через поддержку с пометкой для директора бренда."
+      }
     },
     {
       "id": "komus",
@@ -441,7 +614,7 @@
         "people": [
           {
             "role": "экономика",
-            "name": "Кристина Чуваева, начальник отдела маркетинга, LinkedIn /in/kristina-chuvaeva-27679311a"
+            "name": "Кристина Чуваева, начальник отдела маркетинга, LinkedIn, профиль в открытом доступе"
           },
           {
             "role": "операционный ЛПР",
@@ -475,8 +648,8 @@
         },
         {
           "day": 4,
-          "what": "LinkedIn Никитиной",
-          "why": "Операционный владелец темы. Она может подтвердить, что стек действительно пересматривают."
+          "what": "Письмо Никитиной через отдел рекламы",
+          "why": "Операционный владелец темы. Прямого адреса нет, идём через reklama@komus.net с просьбой переслать."
         },
         {
           "day": 9,
@@ -527,7 +700,66 @@
             "Вопрос в конце переводит в диалог одной строкой."
           ]
         }
-      ]
+      ],
+      "contacts": {
+        "people": [
+          {
+            "name": "Кристина Чуваева",
+            "role": "начальник отдела маркетинга",
+            "primary": true,
+            "channels": [
+              {
+                "type": "linkedin",
+                "label": "LinkedIn",
+                "value": "linkedin.com/in/кристина-чуваева-27679311a",
+                "href": "https://www.linkedin.com/in/%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0-%D1%87%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D0%B0-27679311a",
+                "note": "публичный профиль, Комус"
+              }
+            ]
+          },
+          {
+            "name": "Марина Никитина",
+            "role": "руководитель группы CRM",
+            "primary": false,
+            "channels": [
+              {
+                "type": "profile",
+                "label": "Профиль эксперта",
+                "value": "mindbox.ru/experts/marina-nikitina-339",
+                "href": "https://mindbox.ru/experts/marina-nikitina-339/",
+                "note": "публичная карточка с кейсом Комуса, LinkedIn не подтверждён"
+              }
+            ]
+          }
+        ],
+        "company": [
+          {
+            "type": "email",
+            "label": "Реклама и внешние коммуникации",
+            "value": "reklama@komus.net",
+            "href": "mailto:reklama@komus.net"
+          },
+          {
+            "type": "email",
+            "label": "Контакт-центр",
+            "value": "kc@komus.net",
+            "href": "mailto:kc@komus.net"
+          },
+          {
+            "type": "phone",
+            "label": "Реклама и PR",
+            "value": "+7 495 995-00-52",
+            "href": "tel:+74959950052"
+          },
+          {
+            "type": "site",
+            "label": "Контакты на сайте",
+            "value": "komus.org/contacts",
+            "href": "https://www.komus.org/contacts/"
+          }
+        ],
+        "note": "Почта Чуваевой не публикуется. Заход через LinkedIn либо через reklama@komus.net с просьбой переслать в отдел маркетинга."
+      }
     }
   ]
 }

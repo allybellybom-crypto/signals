@@ -38,6 +38,24 @@
     });
   });
 
+  // copy a single contact value (email, phone)
+  document.querySelectorAll(".ccopy").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.getAttribute("data-copy") || "";
+      var done = function () {
+        btn.classList.add("done");
+        var old = btn.textContent;
+        btn.textContent = "скопировано";
+        setTimeout(function () { btn.classList.remove("done"); btn.textContent = old; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () { fallback(text, done); });
+      } else {
+        fallback(text, done);
+      }
+    });
+  });
+
   function fallback(text, done) {
     var ta = document.createElement("textarea");
     ta.value = text;
