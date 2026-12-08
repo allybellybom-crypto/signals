@@ -1,173 +1,342 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""Собирает статический сайт из data/reports/*.json + data/watch.json.
+"""Собирает статический сайт из data/reports/*.json и data/watch.json.
 
-Запуск:  python build.py [--force]
-Проверяет тексты на ИИ-артефакты (длинное тире, стрелки, многоточие) и падает,
-если они есть. --force собирает несмотря на замечания.
+Страницы:
+  index.html                  последний отчёт, список адресатов
+  day/YYYY-MM-DD.html         страница дня
+  d/YYYY-MM-DD-slug.html      карточка адресата: сигнал, сделка, письма, логика
+  watch.html                  за кем следить
+  sources.html                источники и дыры покрытия
+  archive.html                архив по датам
+
+Запуск: python build.py [--force]
+Без --force падает, если в данных есть длинное тире, стрелки или многоточие.
 """
-import html
+
+import datetime
 import json
 import re
 import sys
-from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "data"
-OUT = ROOT
+REPORTS = ROOT / "data" / "reports"
+WATCH = ROOT / "data" / "watch.json"
 
-ARTIFACTS = ["\u2014", "\u2192", "\u21d2", "\u2026", "\u2705", "\U0001f525"]
-WD = {
-    0: "понедельник", 1: "вторник", 2: "среда", 3: "четверг",
-    4: "пятница", 5: "суббота", 6: "воскресенье",
-}
-MONTHS = ["", "января", "февраля", "марта", "апреля", "мая", "июня",
-          "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+WD = ["понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"]
 
-DEAL_TYPES = {
+DEAL = {
     "greenfield": ("вход с нуля", "green"),
     "displacement": ("вытеснение", "amber"),
-    "expansion": ("расширение", "green"),
+    "expansion": ("расширение", "plain"),
 }
 
 WTYPES = {
-    "competitor": "конкуренты",
-    "client": "клиенты конкурента",
-    "vacancy": "вакантные должности",
-    "event": "ожидаемые события",
-    "paused": "приглушённые",
-    "source": "источники",
+    "client": "клиент конкурента",
+    "competitor": "конкурент",
+    "vacancy": "вакантная роль",
+    "event": "событие",
+    "paused": "приглушён",
+    "source": "источник",
 }
 
+BAD = re.compile(r"[\u2014\u2013\u2192\u21d2\u2026]")
 
-def e(s):
-    return html.escape(str(s), quote=False)
+
+def e(v):
+    s = "" if v is None else str(v)
+    return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+             .replace('"', "&quot;"))
 
 
 def human_date(iso):
-    d = datetime.strptime(iso, "%Y-%m-%d")
-    return "%02d.%02d.%04d" % (d.day, d.month, d.year)
+    d = datetime.date.fromisoformat(iso)
+    return d.strftime("%d.%m.%Y")
 
 
 def short_date(iso):
-    d = datetime.strptime(iso, "%Y-%m-%d")
-    return "%02d.%02d" % (d.day, d.month)
+    return datetime.date.fromisoformat(iso).strftime("%d.%m")
 
 
-# ---------- validation ----------
-
-def scan_artifacts(obj, path=""):
-    bad = []
-    if isinstance(obj, dict):
+def walk_strings(obj, path=""):
+    if isinstance(obj, str):
+        yield path, obj
+    elif isinstance(obj, dict):
         for k, v in obj.items():
-            bad += scan_artifacts(v, path + "/" + str(k))
+            yield from walk_strings(v, "%s.%s" % (path, k))
     elif isinstance(obj, list):
         for i, v in enumerate(obj):
-            bad += scan_artifacts(v, path + "[%d]" % i)
-    elif isinstance(obj, str):
-        for a in ARTIFACTS:
-            if a in obj:
-                bad.append((path, a, obj[:90]))
-                break
+            yield from walk_strings(v, "%s[%d]" % (path, i))
+
+
+def check_artifacts(reports, watch):
+    bad = []
+    for rep in reports:
+        for p, s in walk_strings(rep, rep.get("date", "?")):
+            m = BAD.search(s)
+            if m:
+                bad.append("%s: %r" % (p, s[max(0, m.start() - 40):m.start() + 40]))
+    for p, s in walk_strings(watch, "watch"):
+        m = BAD.search(s)
+        if m:
+            bad.append("%s: %r" % (p, s[max(0, m.start() - 40):m.start() + 40]))
     return bad
 
 
-# ---------- render ----------
+# ---------------------------------------------------------------- shell
 
-def render_card(a):
-    label, color = DEAL_TYPES.get(a.get("deal_type"), ("сделка", "green"))
-    sig = a.get("signal", {})
-    src = "".join(
-        '<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(s["url"]), e(s["label"]))
-        for s in sig.get("sources", [])
+def nav(up, active, wcount):
+    items = [("index.html", "Сегодня"), ("watch.html", "За кем следить"),
+             ("sources.html", "Источники"), ("archive.html", "Архив")]
+    out = []
+    for href, label in items:
+        on = " on" if href.split(".")[0] == active else ""
+        count = ""
+        if href == "watch.html":
+            count = '<span class="count">%d</span>' % wcount
+        out.append('<a class="%s" href="%s%s">%s%s</a>'
+                   % (on.strip(), up, href, e(label), count))
+    return "".join(out)
+
+
+def page(up, active, wcount, title, body, desc):
+    return """<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="stylesheet" href="{up}assets/style.css">
+</head><body>
+<header class="topnav"><div class="inner">
+  <a class="brand" href="{up}index.html">Сигналы</a>
+  <nav>{nav}</nav>
+</div></header>
+<div class="wrap">
+{body}
+<footer>
+  Сбор: RSS СМИ, публичные Telegram-каналы, hh.ru, техдетект сайтов. Отчёт выходит по будням в 08:30.<br>
+  Данные в <code>data/reports/*.json</code>, список наблюдения в <code>data/watch.json</code>.
+</footer>
+</div>
+<script src="{up}assets/app.js"></script>
+</body></html>
+""".format(title=e(title), desc=e(desc), up=up, nav=nav(up, active, wcount), body=body)
+
+
+# ---------------------------------------------------------------- bits
+
+def deal_badge(rep, a):
+    label, color = DEAL.get(a.get("deal_type", "greenfield"), ("вход с нуля", "green"))
+    return '<span class="badge %s">%s</span>' % (color, e(label))
+
+
+def row(up, rep, a):
+    sig = (a.get("signal") or {}).get("text", "")
+    first = sig.split(". ")[0]
+    if not first.endswith("."):
+        first += "."
+    return """<a class="rrow" href="{up}d/{date}-{aid}.html">
+  <div>
+    <div class="who">{company} <span>{person}, {role}</span></div>
+    <p class="what">{sig}</p>
+  </div>
+  <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div></div>
+</a>""".format(
+        up=up, date=e(rep["date"]), aid=e(a.get("id", "")),
+        company=e(a["company"]), person=e(a.get("person", "")), role=e(a.get("role", "")),
+        sig=e(first), badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
     )
-    deal = a.get("deal", {})
 
-    people = "".join(
-        '<li><span class="who">%s.</span> %s</li>' % (e(p["role"]), e(p["name"]))
-        for p in deal.get("people", [])
+
+def metrics(rep):
+    m = rep.get("run", {})
+    cells = [("материалов", m.get("materials", "-"), "собрано за прогон"),
+             ("источников", m.get("sources", "-"), "отдали данные"),
+             ("кандидатов", m.get("candidates", "-"), "после фильтра"),
+             ("адресатов", len(rep.get("addressees", [])), "в отчёте")]
+    return '<div class="metrics">%s</div>' % "".join(
+        '<div class="metric"><div class="k">%s</div><div class="v">%s</div><div class="d">%s</div></div>'
+        % (e(k), e(v), e(d)) for k, v, d in cells)
+
+
+def source_strip(rep, up):
+    st = rep.get("source_status", [])
+    ok = sum(1 for s in st if s.get("state") == "ok")
+    part = sum(1 for s in st if s.get("state") == "partial")
+    bad = sum(1 for s in st if s.get("state") not in ("ok", "partial"))
+    parts = ['<span class="chip"><b>%d</b> работают</span>' % ok]
+    if part:
+        parts.append('<span class="chip"><b>%d</b> частично</span>' % part)
+    if bad:
+        parts.append('<span class="chip"><b>%d</b> без ответа</span>' % bad)
+    return ('<div class="chips" style="margin-top:0">%s<a class="chip" href="%ssources.html">'
+            'разбор источников</a></div>' % ("".join(parts), up))
+
+
+def excluded_block(rep):
+    items = rep.get("excluded", [])
+    if not items:
+        return ""
+    rows = "".join(
+        '<div class="gap"><span class="tag">мимо</span><div><b>%s</b> %s</div></div>'
+        % (e(x.get("name", "")), e(x.get("why", ""))) for x in items)
+    return '<h2 class="sec">Что мимо и почему</h2><div class="gap-list">%s</div>' % rows
+
+
+# ---------------------------------------------------------------- pages
+
+def day_body(rep, reports, up, permalink):
+    addrs = rep.get("addressees", [])
+    rows = "".join(row(up, rep, a) for a in addrs) or '<p class="note">Адресатов нет.</p>'
+    prev_link = next_link = ""
+    dates = [r["date"] for r in reports]
+    idx = dates.index(rep["date"])
+    if idx + 1 < len(reports):
+        prev_link = ('<a class="prev" href="%sday/%s.html"><span class="k">Предыдущий день</span>'
+                     '<span class="v">%s</span></a>'
+                     % (up, reports[idx + 1]["date"], human_date(reports[idx + 1]["date"])))
+    if idx > 0:
+        next_link = ('<a class="next" href="%sday/%s.html"><span class="k">Следующий день</span>'
+                     '<span class="v">%s</span></a>'
+                     % (up, reports[idx - 1]["date"], human_date(reports[idx - 1]["date"])))
+    pager = '<div class="pager">%s<span></span>%s</div>' % (prev_link, next_link) if (prev_link or next_link) else ""
+    chips = "".join('<span class="chip">%s</span>' % e(c) for c in rep.get("chips", []))
+    d = datetime.date.fromisoformat(rep["date"])
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>{date}</span></div>
+<div class="head">
+  <div>
+    <h1>{h1}</h1>
+    <p class="sub">{sub}</p>
+    <div class="chips">{chips}{strip}</div>
+  </div>
+</div>
+{metrics}
+<h2 class="sec">Кому писать<span class="hint">нажми на строку, откроется карточка с письмами</span></h2>
+<div class="rows">{rows}</div>
+{excluded}
+{pager}
+<p class="note">Постоянная ссылка на этот день: <a href="{permalink}">{permalink}</a></p>""".format(
+        up=up, date=e(human_date(rep["date"])),
+        h1=e("%s, %s" % (human_date(rep["date"]), WD[d.weekday()])),
+        sub=e(rep.get("summary", "")), chips=chips, strip=source_strip(rep, up),
+        metrics=metrics(rep), rows=rows, excluded=excluded_block(rep), pager=pager,
+        permalink=e(permalink),
     )
-    qual = "".join("<li>%s</li>" % e(x) for x in deal.get("qualification", []))
-    risks = "".join("<li>%s</li>" % e(x) for x in deal.get("risks", []))
 
-    chain = "".join(
-        '<li><span class="day">%s</span><div><b>%s</b><p>%s</p></div></li>'
-        % ("Д%d" % c["day"] if isinstance(c["day"], int) else e(c["day"]),
-           e(c["what"]), e(c.get("why", "")))
-        for c in a.get("chain", [])
-    )
 
-    touches = a.get("touches", [])
+def render_touch(touches):
+    if not touches:
+        return '<p class="note">Тексты не подготовлены.</p>'
     tabs, panels = [], []
     for i, t in enumerate(touches):
+        name = t.get("channel", "ch%d" % i)
         on = " on" if i == 0 else ""
-        tabs.append('<button data-tab="%s" class="%s">%s</button>'
-                    % (e(t["channel"]), on.strip(), e(t["label"])))
-        subj = ('<div class="letter-subj">Тема: <b>%s</b></div>' % e(t["subject"])) if t.get("subject") else ""
+        tabs.append('<button class="%s" data-tab="%s">%s</button>'
+                    % (on.strip(), e(name), e(t.get("label", name))))
+        subj = ""
+        if t.get("subject"):
+            subj = '<div class="letter-subj">Тема: <b>%s</b></div>' % e(t["subject"])
         body = "".join("<p>%s</p>" % e(p) for p in t.get("body", []))
-        sign = ('<div class="sign">%s</div>' % e(t["sign"])) if t.get("sign") else ""
+        sign = ""
+        if t.get("sign"):
+            sign = '<div class="sign">%s</div>' % e(t["sign"])
         logic = "".join("<li>%s</li>" % e(x) for x in t.get("logic", []))
-        panels.append(
-            '<div class="panel" data-panel="%s"%s>'
-            '<div class="letter"><button class="copy">Копировать</button>%s'
-            '<div class="letter-body">%s%s</div></div>'
-            '<div class="logic"><h4>Логика: почему текст такой</h4><ol>%s</ol></div>'
-            "</div>" % (e(t["channel"]), "" if i == 0 else " hidden", subj, body, sign, logic)
-        )
-
-    touch_block = ""
-    if touches:
-        touch_block = (
-            '<h3 class="sec">Первое касание, готовый текст</h3>'
-            '<div class="touch"><div class="tabs">%s</div>%s</div>'
-            % ("".join(tabs), "".join(panels))
-        )
-
-    return """
-<article class="card" data-type="{dtype}" id="{aid}">
-  <div class="card-head">
-    <div>
-      <h2>{company}</h2>
-      <p class="person"><b>{person}</b> <span>{role}</span></p>
-    </div>
-    <span class="badge {color}">{label}</span>
+        logic_block = ('<div class="logic"><h4>Логика: почему текст такой</h4><ol>%s</ol></div>'
+                       % logic) if logic else ""
+        panels.append("""<div class="panel" data-panel="{name}"{hidden}>
+  <div class="letter">
+    <button class="copy" type="button">Копировать</button>
+    {subj}
+    <div class="letter-body">{body}{sign}</div>
   </div>
+  {logic}
+</div>""".format(name=e(name), hidden="" if i == 0 else " hidden",
+                 subj=subj, body=body, sign=sign, logic=logic_block))
+    return '<div class="touch"><div class="tabs">%s</div>%s</div>' % ("".join(tabs), "".join(panels))
 
+
+def deal_body(rep, a, idx, up):
+    addrs = rep.get("addressees", [])
+    deal = a.get("deal") or {}
+    sig = a.get("signal") or {}
+    src = "".join('<a href="%s" target="_blank" rel="noopener">%s</a>'
+                  % (e(s.get("url", "#")), e(s.get("label", "источник")))
+                  for s in sig.get("sources", []))
+    people = "".join('<li><span class="who">%s</span> %s</li>'
+                     % (e(p.get("role", "")), e(p.get("name", ""))) for p in deal.get("people", []))
+    qual = "".join("<li>%s</li>" % e(q) for q in deal.get("qualification", []))
+    chain = "".join('<li><div class="day">%s</div><div><b>%s</b><p>%s</p></div></li>'
+                    % (e("Д%d" % c.get("day", 0)) if isinstance(c.get("day"), int) else e(c.get("day", "")),
+                       e(c.get("what", "")), e(c.get("why", "")))
+                    for c in a.get("chain", []))
+    touch = render_touch(a.get("touches", []))
+
+    prev_a = addrs[idx - 1] if idx > 0 else None
+    next_a = addrs[idx + 1] if idx + 1 < len(addrs) else None
+    pager = []
+    if prev_a:
+        pager.append('<a class="prev" href="%sd/%s-%s.html"><span class="k">Предыдущий адресат</span>'
+                     '<span class="v">%s</span></a>'
+                     % (up, rep["date"], prev_a.get("id", ""), e(prev_a["company"])))
+    pager.append('<a href="%sday/%s.html"><span class="k">Все адресаты дня</span>'
+                 '<span class="v">%s</span></a>' % (up, rep["date"], e(human_date(rep["date"]))))
+    if next_a:
+        pager.append('<a class="next" href="%sd/%s-%s.html"><span class="k">Следующий адресат</span>'
+                     '<span class="v">%s</span></a>'
+                     % (up, rep["date"], next_a.get("id", ""), e(next_a["company"])))
+
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span>
+<a href="{up}day/{date}.html">{short}</a><span class="sep">/</span><span>{company}</span></div>
+<div class="head">
+  <div>
+    <h1>{company}</h1>
+    <p class="person"><b>{person}</b> <span>{role}</span></p>
+  </div>
+  <div class="meta">{badge}<span class="badge plain">{fresh}</span></div>
+</div>
+
+<article class="card">
   <div class="signal">
-    <div class="sig-meta"><span>{sigdate}</span><span class="sep"></span><span>свежесть: {fresh}</span></div>
+    <div class="sig-meta"><span>Сигнал</span><span class="sep"></span><span>{sigdate}</span></div>
     <p>{sigtext}</p>
     <div class="src">{src}</div>
   </div>
 
-  <h3 class="sec">Сделка</h3>
+  <h3 class="lbl">Гипотеза сделки</h3>
   <div class="deal">
-    <div class="deal-item wide"><h4>Гипотеза</h4><p>{hyp}</p></div>
+    <div class="deal-item wide"><p>{hyp}</p></div>
     <div class="deal-item"><h4>Карта людей</h4><ul>{people}</ul></div>
-    <div class="deal-item"><h4>Квалификация</h4><ul>{qual}</ul></div>
-    <div class="deal-item wide"><h4>Риски и стоп-условие</h4><p>{stop}</p></div>
+    <div class="deal-item"><h4>Что проверить на квалификации</h4><ul>{qual}</ul></div>
   </div>
 
-  <h3 class="sec">Цепочка касаний</h3>
+  <h3 class="lbl">Цепочка касаний</h3>
   <ol class="chain">{chain}</ol>
 
+  <h3 class="lbl">Первое касание</h3>
   {touch}
-</article>""".format(
-        dtype=e(a.get("deal_type", "greenfield")), aid=e(a.get("id", "")),
-        company=e(a["company"]), person=e(a["person"]), role=e(a.get("role", "")),
-        color=color, label=e(label), sigdate=e(sig.get("date", "")),
-        fresh=e(a.get("freshness", "")), sigtext=e(sig.get("text", "")), src=src,
-        hyp=e(deal.get("hypothesis", "")), people=people, qual=qual,
-        stop=e(deal.get("stop", "")), chain=chain, touch=touch_block,
+
+  <h3 class="lbl" style="margin-top:24px">Риски и стоп</h3>
+  <p class="note" style="margin-top:0">{stop}</p>
+</article>
+
+<div class="pager">{pager}</div>""".format(
+        up=up, date=e(rep["date"]), short=e(short_date(rep["date"])),
+        company=e(a["company"]), person=e(a.get("person", "")), role=e(a.get("role", "")),
+        badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
+        sigdate=e(sig.get("date", "")), sigtext=e(sig.get("text", "")), src=src,
+        hyp=e(deal.get("hypothesis", "")), people=people or "<li>роли уточняются</li>",
+        qual=qual or "<li>вопросы не сформулированы</li>",
+        chain=chain or "<li><div class='day'>Д0</div><div><b>Письмо</b><p>Шаги не заданы.</p></div></li>",
+        touch=touch, stop=e(deal.get("stop", "")), pager="".join(pager),
     )
 
 
-def render_watch(watch):
+def watch_body(watch, up):
     rows = []
     for w in watch.get("items", []):
         t = w.get("type", "client")
-        rows.append("""
-<div class="wrow" data-wtype="{t}">
+        rows.append("""<div class="wrow" data-wtype="{t}">
   <div>
     <div class="name">{name}<span class="tag">{tname}</span></div>
     <div class="why">{why}</div>
@@ -178,246 +347,134 @@ def render_watch(watch):
   </div>
   <div class="next">
     <span class="lbl">Проверить</span>
-    <b>{next}</b>
+    <b>{nxt}</b>
     <span class="st">{status}</span>
   </div>
-</div>""".format(
-            t=e(t), tname=e(WTYPES.get(t, t)), name=e(w["name"]),
-            why=e(w.get("why", "")), trig=e(w.get("trigger", "")),
-            next=e(w.get("next_check", "")), status=e(w.get("status", "следим")),
-        ))
-
-    types_present = []
-    for w in watch.get("items", []):
-        t = w.get("type", "client")
-        if t not in types_present:
-            types_present.append(t)
-
-    filters = ['<button class="on" data-wfilter="all">все</button>']
-    for t in types_present:
-        filters.append('<button data-wfilter="%s">%s</button>' % (e(t), e(WTYPES.get(t, t))))
-
-    return """
-<section class="watch" id="watch">
-  <div class="watch-head">
-    <h2>За кем следить</h2>
-    <p class="hint">Это не адресаты сегодня. Здесь то, что должно сработать позже: событие, назначение, смена платформы. Пока триггер не наступил, писем нет.</p>
-  </div>
-  <div class="watch-filters">{filters}</div>
+</div>""".format(t=e(t), tname=e(WTYPES.get(t, t)), name=e(w["name"]),
+                 why=e(w.get("why", "")), trig=e(w.get("trigger", "")),
+                 nxt=e(w.get("next_check", "")), status=e(w.get("status", "следим"))))
+    types = [("all", "все")] + [(k, v) for k, v in WTYPES.items()]
+    buttons = "".join('<button class="%s" data-wfilter="%s">%s</button>'
+                      % ("on" if k == "all" else "", k, e(lbl)) for k, lbl in types)
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>За кем следить</span></div>
+<div class="head"><div>
+  <h1>За кем следить</h1>
+  <p class="sub">{note}</p>
+</div></div>
+<div class="watchbox">
+  <div class="watch-filters">{buttons}</div>
   {rows}
-</section>""".format(filters="".join(filters), rows="".join(rows))
-
-
-def render_page(rep, all_reports, watch, root, page_title):
-    m = rep.get("run", {})
-    metrics = """
-  <div class="metrics">
-    <div class="metric"><div class="k">материалов</div><div class="v">{mat}</div><div class="d">сырой поток за прогон</div></div>
-    <div class="metric"><div class="k">источников</div><div class="v">{src}</div><div class="d">RSS, Telegram, hh, сайты</div></div>
-    <div class="metric"><div class="k">кандидатов</div><div class="v">{cand}</div><div class="d">после фильтра и скоринга</div></div>
-    <div class="metric"><div class="k">адресатов</div><div class="v">{addr}</div><div class="d">в отчёте, с цепочкой</div></div>
-  </div>""".format(
-        mat=e(m.get("materials", "-")), src=e(m.get("sources", "-")),
-        cand=e(m.get("candidates", "-")), addr=e(len(rep.get("addressees", []))),
-    )
-
-    cards = "".join(render_card(a) for a in rep.get("addressees", []))
-
-    src_rows = "".join(
-        '<tr><td>%s</td><td class="%s">%s</td><td>%s</td></tr>'
-        % (e(s["name"]),
-           {"ok": "ok", "partial": "warn"}.get(s.get("state"), "warn"),
-           {"ok": "работает", "partial": "частично"}.get(s.get("state"), "сбой"),
-           e(s.get("note", "")))
-        for s in rep.get("source_status", [])
-    )
-    gaps = "".join(
-        '<div class="gap"><span class="tag">дыра</span><span>%s</span></div>' % e(g)
-        for g in rep.get("gaps", [])
-    )
-    excluded = "".join(
-        '<div class="gap"><span class="tag" style="color:#5c584f;background:#eae6dc">мимо</span><span><b>%s.</b> %s</span></div>'
-        % (e(x["name"]), e(x["why"]))
-        for x in rep.get("excluded", [])
-    )
-
-    dates = []
-    for r in all_reports:
-        cls = "now" if r["date"] == rep["date"] else ""
-        if r["date"] == rep["date"]:
-            href = "#today"
-        elif root:
-            href = "%s.html" % r["date"]
-        else:
-            href = "reports/%s.html" % r["date"]
-        dates.append('<a class="%s" href="%s"><span>%s</span><span class="n">%s</span></a>'
-                     % (cls, e(href), short_date(r["date"]), e(len(r.get("addressees", [])))))
-
-    wcount = len(watch.get("items", []))
-    day = datetime.strptime(rep["date"], "%Y-%m-%d")
-
-    return """<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<meta name="description" content="Ежедневный отчёт по сигналам: кому писать, с каким заходом и что говорить в первом касании.">
-<link rel="stylesheet" href="{root}assets/style.css">
-</head>
-<body>
-<div class="shell">
-  <aside class="rail">
-    <div class="brand">Signals<span>Altcraft / Moodrec</span></div>
-    <nav>
-      <a class="active" href="#today">Отчёт за {short}</a>
-      <a href="#watch">За кем следить <span class="count">{wcount}</span></a>
-      <a href="#sources">Источники</a>
-      <a href="{archive_href}">Архив</a>
-      {home_href}
-    </nav>
-    <div class="rail-dates">
-      <div class="rail-label">Прогоны</div>
-      <div class="dates">{dates}</div>
-    </div>
-    <div class="rail-foot">
-      Обновляется по будням в 08:30.<br>
-      Сбор: RSS, Telegram, hh, техдетект сайтов.
-    </div>
-  </aside>
-
-  <main>
-    <div class="topbar" id="today">
-      <div>
-        <h1>{h1}</h1>
-        <p class="sub">{sub}</p>
-      </div>
-    </div>
-    <div class="chips">{chips}</div>
-
-    <div class="controls">
-      <div class="filters">
-        <button class="on" data-filter="all">все</button>
-        <button data-filter="greenfield">вход с нуля</button>
-        <button data-filter="displacement">вытеснение</button>
-        <button data-filter="expansion">расширение</button>
-      </div>
-      <div class="search">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input type="search" placeholder="поиск по компании, сигналу, человеку" aria-label="Поиск">
-      </div>
-    </div>
-
-    {metrics}
-    {cards}
-    {watch}
-
-    <section class="block" id="sources">
-      <h2>Источники и дыры покрытия</h2>
-      <p class="lead">Сбой канала пишется как сбой, а не как отсутствие сигналов.</p>
-      <table>
-        <thead><tr><th>Источник</th><th>Статус</th><th>Комментарий</th></tr></thead>
-        <tbody>{src_rows}</tbody>
-      </table>
-      <div class="gap-list" style="margin-top:12px">{gaps}</div>
-    </section>
-
-    <section class="block">
-      <h2>Что отсеяно и почему</h2>
-      <p class="lead">Чтобы не возвращаться к одному и тому же каждый день.</p>
-      <div class="gap-list">{excluded}</div>
-    </section>
-
-    <footer>
-      Сбор и сборка: <code>signals/scripts/collect.py</code>, <code>signals/site/build.py</code>.
-      Отчёт за день лежит в <code>data/reports/{date}.json</code>, список наблюдения в <code>data/watch.json</code>.
-      Обновлено {built}.
-    </footer>
-  </main>
 </div>
-<script src="{root}assets/app.js"></script>
-</body>
-</html>""".format(
-        title=e(page_title), root=root, short=short_date(rep["date"]),
-        wcount=wcount, dates="".join(dates),
-        archive_href="%sarchive.html" % root,
-        home_href=('' if not root else '<a href="../index.html">К последнему отчёту</a>'),
-        h1="%s, %s" % (human_date(rep["date"]), WD[day.weekday()]),
-        sub=e(rep.get("summary", "")),
-        chips="".join('<span class="chip">%s</span>' % e(c) for c in rep.get("chips", [])),
-        metrics=metrics, cards=cards, watch=render_watch(watch),
-        src_rows=src_rows, gaps=gaps, excluded=excluded,
-        date=rep["date"], built=e(rep.get("built", "")),
+<p class="note">Обновлено {updated}. Запись живёт, пока не наступил триггер: сработавший триггер уходит в отчёт как адресат, запись снимается или получает новый срок проверки.</p>""".format(
+        up=up, note=e(watch.get("note", "")), buttons=buttons,
+        rows="".join(rows) or '<p class="note">Список пуст.</p>',
+        updated=e(watch.get("updated", "")),
     )
 
 
-def render_archive(reports, watch, root):
+def sources_body(rep, up):
+    st = rep.get("source_status", [])
+    state_label = {"ok": "работает", "partial": "частично"}
     rows = "".join(
-        '<tr><td><a href="%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>'
-        % (e("reports/" + r["date"] + ".html"), e(human_date(r["date"])),
-           e(WD[datetime.strptime(r["date"], "%Y-%m-%d").weekday()]),
+        '<tr><td>%s</td><td class="%s">%s</td><td>%s</td></tr>'
+        % (e(s.get("name", "")),
+           {"ok": "ok", "partial": "warn"}.get(s.get("state"), "bad"),
+           state_label.get(s.get("state"), "сбой"),
+           e(s.get("note", "")))
+        for s in st)
+    gaps = "".join('<div class="gap"><span class="tag">дыра</span><div>%s</div></div>' % e(g)
+                   for g in rep.get("gaps", []))
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Источники</span></div>
+<div class="head"><div>
+  <h1>Источники и дыры</h1>
+  <p class="sub">Что отдало данные в прогоне {date}, что отдало частично и почему. Счётчики берутся из самого прогона, не из памяти.</p>
+</div></div>
+<h2 class="sec">Состояние источников</h2>
+<table><thead><tr><th>Источник</th><th>Статус</th><th>Комментарий</th></tr></thead>
+<tbody>{rows}</tbody></table>
+<h2 class="sec">Дыры покрытия</h2>
+<div class="gap-list">{gaps}</div>
+<p class="note">Как устроен сбор: RSS СМИ, публичные Telegram-каналы, вакансии hh.ru через HTML, техдетект сайтов на ESP и рекомендательные блоки. Тендеры в контур не входят.</p>""".format(
+        up=up, date=e(human_date(rep["date"])), rows=rows, gaps=gaps or '<p class="note">Дыр нет.</p>')
+
+
+def archive_body(reports, up):
+    rows = "".join(
+        '<tr><td><a href="%sday/%s.html">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>'
+        % (up, r["date"], e(human_date(r["date"])),
+           e(WD[datetime.date.fromisoformat(r["date"]).weekday()]),
            e(len(r.get("addressees", []))),
            e(", ".join(a["company"] for a in r.get("addressees", []))))
-        for r in reports
-    )
-    return """<!doctype html>
-<html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Архив отчётов</title>
-<link rel="stylesheet" href="{root}assets/style.css"></head>
-<body><div class="shell">
-<aside class="rail">
-  <div class="brand">Signals<span>Altcraft / Moodrec</span></div>
-  <nav><a href="index.html">К последнему отчёту</a>
-  <a href="index.html#watch">За кем следить <span class="count">{wcount}</span></a></nav>
-  <div class="rail-foot">Каждый день отдельной страницей. История в git.</div>
-</aside>
-<main>
+        for r in reports)
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Архив</span></div>
+<div class="head"><div>
   <h1>Архив</h1>
-  <p class="sub">Все прогоны, кому писали и с каким заходом.</p>
-  <table style="margin-top:22px"><thead><tr><th>Дата</th><th>День</th><th>Адресатов</th><th>Компании</th></tr></thead>
-  <tbody>{rows}</tbody></table>
-</main></div></body></html>""".format(root=root, wcount=len(watch.get("items", [])), rows=rows)
+  <p class="sub">Все прогоны по датам. Внутри дня список адресатов и карточка каждого с письмами и цепочкой.</p>
+</div></div>
+<table><thead><tr><th>Дата</th><th>День</th><th>Адресатов</th><th>Компании</th></tr></thead>
+<tbody>{rows}</tbody></table>""".format(up=up, rows=rows)
 
+
+# ---------------------------------------------------------------- build
 
 def main():
     force = "--force" in sys.argv
     reports = []
-    for p in sorted(DATA.glob("reports/*.json"), reverse=True):
-        with open(p, encoding="utf-8") as f:
-            reports.append(json.load(f))
+    for f in sorted(REPORTS.glob("*.json"), reverse=True):
+        reports.append(json.loads(f.read_text(encoding="utf-8")))
     if not reports:
-        print("нет данных в data/reports")
-        return 1
+        sys.exit("нет данных в data/reports")
+    watch = json.loads(WATCH.read_text(encoding="utf-8")) if WATCH.exists() else {"items": []}
 
-    watch_path = DATA / "watch.json"
-    watch = json.load(open(watch_path, encoding="utf-8")) if watch_path.exists() else {"items": []}
+    bad = check_artifacts(reports, watch)
+    if bad and not force:
+        print("найдены артефакты, сборка остановлена:")
+        for b in bad[:20]:
+            print(" ", b)
+        sys.exit(1)
 
-    problems = scan_artifacts(reports) + scan_artifacts(watch)
-    if problems and not force:
-        print("НАЙДЕНЫ ИИ-АРТЕФАКТЫ, сборка остановлена:")
-        for path, a, snippet in problems[:20]:
-            print("  %s  символ %r  %s" % (path, a, snippet))
-        print("Исправь тексты или запусти с --force")
-        return 2
-    if problems:
-        print("предупреждение: артефакты есть, собираю по --force: %d" % len(problems))
-
+    wcount = len(watch.get("items", []))
     latest = reports[0]
-    (OUT / "index.html").write_text(
-        render_page(latest, reports, watch, "", "Сигналы, %s" % human_date(latest["date"])),
+
+    (ROOT / "day").mkdir(exist_ok=True)
+    (ROOT / "d").mkdir(exist_ok=True)
+
+    body = day_body(latest, reports, "", "day/%s.html" % latest["date"])
+    (ROOT / "index.html").write_text(
+        page("", "index", wcount, "Сигналы, %s" % human_date(latest["date"]), body,
+             "Кому писать сегодня: сигналы по компаниям, стратегия сделки, первое касание."),
         encoding="utf-8")
 
-    (OUT / "reports").mkdir(exist_ok=True)
-    for r in reports:
-        (OUT / "reports" / ("%s.html" % r["date"])).write_text(
-            render_page(r, reports, watch, "../", "Сигналы, %s" % human_date(r["date"])),
+    for rep in reports:
+        body = day_body(rep, reports, "../", "../day/%s.html" % rep["date"])
+        (ROOT / "day" / ("%s.html" % rep["date"])).write_text(
+            page("../", "index", wcount, "Сигналы, %s" % human_date(rep["date"]), body,
+                 "Отчёт за %s: адресаты, сигналы, первое касание." % human_date(rep["date"])),
             encoding="utf-8")
+        for i, a in enumerate(rep.get("addressees", [])):
+            b = deal_body(rep, a, i, "../")
+            (ROOT / "d" / ("%s-%s.html" % (rep["date"], a.get("id", str(i))))).write_text(
+                page("../", "index", wcount,
+                     "%s, %s" % (a["company"], a.get("person", "")), b,
+                     "Сигнал, стратегия сделки и первое касание: %s." % a["company"]),
+                encoding="utf-8")
 
-    (OUT / "archive.html").write_text(render_archive(reports, watch, ""), encoding="utf-8")
-    print("собрано: index.html, %d страниц отчётов, archive.html" % len(reports))
-    return 0
+    (ROOT / "watch.html").write_text(
+        page("", "watch", wcount, "За кем следить", watch_body(watch, ""),
+             "Список наблюдения: клиенты конкурента, вакантные роли, события, источники."),
+        encoding="utf-8")
+    (ROOT / "sources.html").write_text(
+        page("", "sources", wcount, "Источники и дыры", sources_body(latest, ""),
+             "Состояние источников и дыры покрытия в прогоне."),
+        encoding="utf-8")
+    (ROOT / "archive.html").write_text(
+        page("", "archive", wcount, "Архив", archive_body(reports, ""),
+             "Архив отчётов по датам."),
+        encoding="utf-8")
+
+    print("собрано: index.html, %d страниц дней, %d карточек, watch, sources, archive"
+          % (len(reports), sum(len(r.get("addressees", [])) for r in reports)))
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()

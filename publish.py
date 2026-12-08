@@ -15,7 +15,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-REPO = "altcraft-signals"
+REPO = "signals"
 API = "https://api.github.com"
 
 

@@ -1,10 +1,10 @@
 (function () {
   "use strict";
 
-  // tabs inside a card
+  // tabs inside the first-touch block
   document.querySelectorAll(".touch").forEach(function (touch) {
-    var tabs = touch.querySelectorAll(".tabs button");
-    var panels = touch.querySelectorAll(".panel");
+    var tabs = Array.prototype.slice.call(touch.querySelectorAll(".tabs button"));
+    var panels = Array.prototype.slice.call(touch.querySelectorAll(".panel"));
     tabs.forEach(function (btn) {
       btn.addEventListener("click", function () {
         var name = btn.getAttribute("data-tab");
@@ -16,7 +16,7 @@
     });
   });
 
-  // copy letter text
+  // copy the whole letter: subject plus body plus signature
   document.querySelectorAll(".copy").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var letter = btn.closest(".letter");
@@ -49,34 +49,9 @@
     document.body.removeChild(ta);
   }
 
-  // deal type filter + search over cards
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".card[data-type]"));
-  var filterBtns = document.querySelectorAll(".filters button");
-  var input = document.querySelector(".search input");
-  var currentType = "all";
-
-  function apply() {
-    var q = (input ? input.value : "").trim().toLowerCase();
-    cards.forEach(function (card) {
-      var typeOk = currentType === "all" || card.getAttribute("data-type") === currentType;
-      var textOk = !q || card.innerText.toLowerCase().indexOf(q) !== -1;
-      card.hidden = !(typeOk && textOk);
-    });
-    document.querySelectorAll(".card[data-type]").forEach(function () {});
-  }
-
-  filterBtns.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      filterBtns.forEach(function (b) { b.classList.toggle("on", b === btn); });
-      currentType = btn.getAttribute("data-filter");
-      apply();
-    });
-  });
-  if (input) input.addEventListener("input", apply);
-
-  // watch list filter
+  // watch list filters
   var wrows = Array.prototype.slice.call(document.querySelectorAll(".wrow"));
-  var wbtns = document.querySelectorAll(".watch-filters button");
+  var wbtns = Array.prototype.slice.call(document.querySelectorAll(".watch-filters button"));
   wbtns.forEach(function (btn) {
     btn.addEventListener("click", function () {
       wbtns.forEach(function (b) { b.classList.toggle("on", b === btn); });

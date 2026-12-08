@@ -1,18 +1,26 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Архив отчётов</title>
-<link rel="stylesheet" href="assets/style.css"></head>
-<body><div class="shell">
-<aside class="rail">
-  <div class="brand">Signals<span>Altcraft / Moodrec</span></div>
-  <nav><a href="index.html">К последнему отчёту</a>
-  <a href="index.html#watch">За кем следить <span class="count">9</span></a></nav>
-  <div class="rail-foot">Каждый день отдельной страницей. История в git.</div>
-</aside>
-<main>
+<title>Архив</title>
+<meta name="description" content="Архив отчётов по датам.">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="topnav"><div class="inner">
+  <a class="brand" href="index.html">Сигналы</a>
+  <nav><a class="" href="index.html">Сегодня</a><a class="" href="watch.html">За кем следить<span class="count">9</span></a><a class="" href="sources.html">Источники</a><a class="on" href="archive.html">Архив</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumbs"><a href="index.html">Сегодня</a><span class="sep">/</span><span>Архив</span></div>
+<div class="head"><div>
   <h1>Архив</h1>
-  <p class="sub">Все прогоны, кому писали и с каким заходом.</p>
-  <table style="margin-top:22px"><thead><tr><th>Дата</th><th>День</th><th>Адресатов</th><th>Компании</th></tr></thead>
-  <tbody><tr><td><a href="reports/2026-12-08.html">08.12.2026</a></td><td>вторник</td><td>4</td><td>КНАУФ, OSKELLY, Аптеки Плюс, Комус</td></tr></tbody></table>
-</main></div></body></html>
+  <p class="sub">Все прогоны по датам. Внутри дня список адресатов и карточка каждого с письмами и цепочкой.</p>
+</div></div>
+<table><thead><tr><th>Дата</th><th>День</th><th>Адресатов</th><th>Компании</th></tr></thead>
+<tbody><tr><td><a href="day/2026-12-08.html">08.12.2026</a></td><td>вторник</td><td>4</td><td>КНАУФ, OSKELLY, Аптеки Плюс, Комус</td></tr></tbody></table>
+<footer>
+  Сбор: RSS СМИ, публичные Telegram-каналы, hh.ru, техдетект сайтов. Отчёт выходит по будням в 08:30.<br>
+  Данные в <code>data/reports/*.json</code>, список наблюдения в <code>data/watch.json</code>.
+</footer>
+</div>
+<script src="assets/app.js"></script>
+</body></html>

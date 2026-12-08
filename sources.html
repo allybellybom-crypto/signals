@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Источники и дыры</title>
+<meta name="description" content="Состояние источников и дыры покрытия в прогоне.">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="topnav"><div class="inner">
+  <a class="brand" href="index.html">Сигналы</a>
+  <nav><a class="" href="index.html">Сегодня</a><a class="" href="watch.html">За кем следить<span class="count">9</span></a><a class="on" href="sources.html">Источники</a><a class="" href="archive.html">Архив</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumbs"><a href="index.html">Сегодня</a><span class="sep">/</span><span>Источники</span></div>
+<div class="head"><div>
+  <h1>Источники и дыры</h1>
+  <p class="sub">Что отдало данные в прогоне 08.12.2026, что отдало частично и почему. Счётчики берутся из самого прогона, не из памяти.</p>
+</div></div>
+<h2 class="sec">Состояние источников</h2>
+<table><thead><tr><th>Источник</th><th>Статус</th><th>Комментарий</th></tr></thead>
+<tbody><tr><td>RSS СМИ (vc.ru, Ведомости, Коммерсант, Cossa, Oborot, Retail, RB)</td><td class="ok">работает</td><td>ленты отдают полностью</td></tr><tr><td>Telegram через t.me/s/</td><td class="ok">работает</td><td>кроме digitalmarketing_ru, молчит третий прогон</td></tr><tr><td>hh.ru, HTML и HH-Lux-InitialState</td><td class="ok">работает</td><td>API отдаёт 403 с этого адреса, обход работает</td></tr><tr><td>Техдетект сайтов</td><td class="warn">частично</td><td>26 доменов из 30 открылись, 4 под антиботом</td></tr><tr><td>Тендеры 44/223-ФЗ</td><td class="warn">частично</td><td>zakupki.gov.ru недоступен, вне контура v1</td></tr></tbody></table>
+<h2 class="sec">Дыры покрытия</h2>
+<div class="gap-list"><div class="gap"><span class="tag">дыра</span><div>tg/digitalmarketing_ru не отдал посты третий прогон подряд, канал под вопросом: если промолчит и завтра, меняю на другой.</div></div><div class="gap"><span class="tag">дыра</span><div>techscan: tbank.ru, alfabank.ru, sovcombank.ru, gold585.ru не открылись, антибот. По открывшимся изменений в ESP и рекомендательных блоках нет.</div></div><div class="gap"><span class="tag">дыра</span><div>hh API 403 с этого адреса, сбор идёт через HTML с фильтром по дате публикации 7 дней.</div></div><div class="gap"><span class="tag">дыра</span><div>Тендерный контур выключен: zakupki.gov.ru не отвечает, у площадок нет рабочих RSS.</div></div></div>
+<p class="note">Как устроен сбор: RSS СМИ, публичные Telegram-каналы, вакансии hh.ru через HTML, техдетект сайтов на ESP и рекомендательные блоки. Тендеры в контур не входят.</p>
+<footer>
+  Сбор: RSS СМИ, публичные Telegram-каналы, hh.ru, техдетект сайтов. Отчёт выходит по будням в 08:30.<br>
+  Данные в <code>data/reports/*.json</code>, список наблюдения в <code>data/watch.json</code>.
+</footer>
+</div>
+<script src="assets/app.js"></script>
+</body></html>
