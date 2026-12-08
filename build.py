@@ -244,9 +244,12 @@ def render_page(rep, all_reports, watch, root, page_title):
     dates = []
     for r in all_reports:
         cls = "now" if r["date"] == rep["date"] else ""
-        href = ("reports/%s.html" % r["date"]) if root else ("reports/%s.html" % r["date"])
         if r["date"] == rep["date"]:
             href = "#today"
+        elif root:
+            href = "%s.html" % r["date"]
+        else:
+            href = "reports/%s.html" % r["date"]
         dates.append('<a class="%s" href="%s"><span>%s</span><span class="n">%s</span></a>'
                      % (cls, e(href), short_date(r["date"]), e(len(r.get("addressees", [])))))
 
@@ -271,6 +274,7 @@ def render_page(rep, all_reports, watch, root, page_title):
       <a href="#watch">За кем следить <span class="count">{wcount}</span></a>
       <a href="#sources">Источники</a>
       <a href="{archive_href}">Архив</a>
+      {home_href}
     </nav>
     <div class="rail-dates">
       <div class="rail-label">Прогоны</div>
@@ -336,7 +340,8 @@ def render_page(rep, all_reports, watch, root, page_title):
 </html>""".format(
         title=e(page_title), root=root, short=short_date(rep["date"]),
         wcount=wcount, dates="".join(dates),
-        archive_href="#archive" if root else "archive.html",
+        archive_href="%sarchive.html" % root,
+        home_href=('' if not root else '<a href="../index.html">К последнему отчёту</a>'),
         h1="%s, %s" % (human_date(rep["date"]), WD[day.weekday()]),
         sub=e(rep.get("summary", "")),
         chips="".join('<span class="chip">%s</span>' % e(c) for c in rep.get("chips", [])),
@@ -349,7 +354,7 @@ def render_page(rep, all_reports, watch, root, page_title):
 def render_archive(reports, watch, root):
     rows = "".join(
         '<tr><td><a href="%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>'
-        % (e(r["date"] + ".html"), e(human_date(r["date"])),
+        % (e("reports/" + r["date"] + ".html"), e(human_date(r["date"])),
            e(WD[datetime.strptime(r["date"], "%Y-%m-%d").weekday()]),
            e(len(r.get("addressees", []))),
            e(", ".join(a["company"] for a in r.get("addressees", []))))
