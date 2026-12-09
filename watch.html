@@ -7,13 +7,13 @@
 </head><body>
 <header class="topnav"><div class="inner">
   <a class="brand" href="index.html">Сигналы</a>
-  <nav><a class="" href="index.html">Сегодня</a><a class="on" href="watch.html">За кем следить<span class="count">9</span></a><a class="" href="sources.html">Источники</a><a class="" href="archive.html">Архив</a></nav>
+  <nav><a class="" href="index.html">Сегодня</a><a class="on" href="watch.html">За кем следить<span class="count">12</span></a><a class="" href="sources.html">Источники</a><a class="" href="archive.html">Архив</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumbs"><a href="index.html">Сегодня</a><span class="sep">/</span><span>За кем следить</span></div>
 <div class="head"><div>
   <h1>За кем следить</h1>
-  <p class="sub">Список наблюдения. Это не адресаты сегодня: здесь то, что должно сработать позже. Пока триггер не наступил, писем нет. Сработавший триггер уходит в отчёт как адресат.</p>
+  <p class="sub"></p>
 </div></div>
 <div class="watchbox">
   <div class="watch-filters"><button class="on" data-wfilter="all">все</button><button class="" data-wfilter="client">клиент конкурента</button><button class="" data-wfilter="competitor">конкурент</button><button class="" data-wfilter="vacancy">вакантная роль</button><button class="" data-wfilter="event">событие</button><button class="" data-wfilter="paused">приглушён</button><button class="" data-wfilter="source">источник</button></div>
@@ -48,11 +48,11 @@
 </div><div class="wrow" data-wtype="client">
   <div>
     <div class="name">Аптечная сеть «Вита»<span class="tag">клиент конкурента</span></div>
-    <div class="why">Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Вчерашний адресат, повторно не пишем.</div>
+    <div class="why">Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.</div>
   </div>
   <div>
     <span class="lbl">Триггер возврата</span>
-    <div class="trig">Смена подрядчика, новая CRM-вакансия или провал метрик в следующем кейсе. Либо ответ на вчерашнее касание.</div>
+    <div class="trig">Смена подрядчика, новая CRM-вакансия или провал метрик в следующем кейсе. Либо ответ на касание 08.12.</div>
   </div>
   <div class="next">
     <span class="lbl">Проверить</span>
@@ -87,6 +87,62 @@
     <b>22.12</b>
     <span class="st">карта конкурента</span>
   </div>
+</div><div class="wrow" data-wtype="vacancy">
+  <div>
+    <div class="name">СДЭК, Анна Панарина<span class="tag">вакантная роль</span></div>
+    <div class="why">Адресат отчёта 08.12: 07.12 открыта вакансия CRM-маркетолога. Статус касания в pipeline.json не отмечен.</div>
+  </div>
+  <div>
+    <span class="lbl">Триггер возврата</span>
+    <div class="trig">Ответ на касание, закрытие вакансии или вторая CRM-вакансия за месяц.</div>
+  </div>
+  <div class="next">
+    <span class="lbl">Проверить</span>
+    <b>22.12</b>
+    <span class="st">после карточки</span>
+  </div>
+</div><div class="wrow" data-wtype="event">
+  <div>
+    <div class="name">Лента, Наталья Денисова<span class="tag">событие</span></div>
+    <div class="why">Назначена директором по электронной коммерции 01.12.2026. Пост oborot_ru от 08.12 оказался про это назначение, триггер сработал и ушёл в отчёт 09.12.</div>
+  </div>
+  <div>
+    <span class="lbl">Триггер возврата</span>
+    <div class="trig">Первая публичная инициатива Денисовой, новая вакансия в e-com или отчет за четвертый квартал с цифрами онлайна.</div>
+  </div>
+  <div class="next">
+    <span class="lbl">Проверить</span>
+    <b>15.01</b>
+    <span class="st">в отчёте 09.12</span>
+  </div>
+</div><div class="wrow" data-wtype="event">
+  <div>
+    <div class="name">М.Видео, «Эльдо» на платформе «М.Тех»<span class="tag">событие</span></div>
+    <div class="why">07.12 «Эльдо» перезапущено на своей платформе, ассортимент вышел за БТиЭ. В 2027 на платформу переходит маркетплейс М.Видео, это второй заход для рекомендаций.</div>
+  </div>
+  <div>
+    <span class="lbl">Триггер возврата</span>
+    <div class="trig">Старт маркетплейса на «М.Техе», вакансия по рекомендациям или запуск новой категории.</div>
+  </div>
+  <div class="next">
+    <span class="lbl">Проверить</span>
+    <b>15.01</b>
+    <span class="st">в отчёте 09.12</span>
+  </div>
+</div><div class="wrow" data-wtype="event">
+  <div>
+    <div class="name">SOKOLOV, БАД и товары для дома<span class="tag">событие</span></div>
+    <div class="why">09.12 сеть объявила о запуске БАД (12 SKU до конца 2026, 40 к середине 2027) и товаров для дома. Бюджет около 405 млн рублей, 200 млн на продвижение.</div>
+  </div>
+  <div>
+    <span class="lbl">Триггер возврата</span>
+    <div class="trig">Вторая волна SKU, старт рекламной кампании БАД или вакансия под новую категорию.</div>
+  </div>
+  <div class="next">
+    <span class="lbl">Проверить</span>
+    <b>09.01</b>
+    <span class="st">в отчёте 09.12</span>
+  </div>
 </div><div class="wrow" data-wtype="paused">
   <div>
     <div class="name">Постникова<span class="tag">приглушён</span></div>
@@ -101,24 +157,10 @@
     <b>15.01</b>
     <span class="st">пауза</span>
   </div>
-</div><div class="wrow" data-wtype="event">
-  <div>
-    <div class="name">oborot_ru, новый директор по электронной коммерции<span class="tag">событие</span></div>
-    <div class="why">08.12 в ленте прошёл пост о назначении, имя и компания не названы. Как сигнал слабый, но назначение директора e-com это всегда пересмотр стека.</div>
-  </div>
-  <div>
-    <span class="lbl">Триггер возврата</span>
-    <div class="trig">Появление имени или названия компании в посте либо в вакансии. Тогда собрать досье и решить по ICP.</div>
-  </div>
-  <div class="next">
-    <span class="lbl">Проверить</span>
-    <b>12.12</b>
-    <span class="st">уточняем</span>
-  </div>
 </div><div class="wrow" data-wtype="source">
   <div>
     <div class="name">tg/digitalmarketing_ru<span class="tag">источник</span></div>
-    <div class="why">Канал молчит третий прогон подряд, постов нет. Источник под вопросом, но из него шло несколько сигналов по CRM-найму.</div>
+    <div class="why">Канал молчит четвертый прогон подряд, ConnectionError. Источник под вопросом, но из него шло несколько сигналов по CRM-найму.</div>
   </div>
   <div>
     <span class="lbl">Триггер возврата</span>
@@ -126,13 +168,13 @@
   </div>
   <div class="next">
     <span class="lbl">Проверить</span>
-    <b>09.12</b>
-    <span class="st">проверка</span>
+    <b>16.12</b>
+    <span class="st">молчит четыре прогона</span>
   </div>
 </div><div class="wrow" data-wtype="source">
   <div>
-    <div class="name">Техдетект: tbank.ru, alfabank.ru, sovcombank.ru, gold585.ru<span class="tag">источник</span></div>
-    <div class="why">Четыре домена из тридцати не открылись, антибот. Изменения в ESP и рекомендательных блоках по ним не проверены, выводы по банкам делать нельзя.</div>
+    <div class="name">Техдетект, 30 доменов<span class="tag">источник</span></div>
+    <div class="why">09.12 не проверено ни одного домена из 30, полный отказ источника. 08.12 было 16 из 30. Сравнение по ESP и рекомендательным блокам невозможно, выводы по банкам и ритейлу делать нельзя.</div>
   </div>
   <div>
     <span class="lbl">Триггер возврата</span>
@@ -140,12 +182,12 @@
   </div>
   <div class="next">
     <span class="lbl">Проверить</span>
-    <b>11.12</b>
+    <b>10.12</b>
     <span class="st">пробел покрытия</span>
   </div>
 </div>
 </div>
-<p class="note">Обновлено 08.12.2026. Запись живёт, пока не наступил триггер: сработавший триггер уходит в отчёт как адресат, запись снимается или получает новый срок проверки.</p>
+<p class="note">Обновлено 09.12.2026. Запись живёт, пока не наступил триггер: сработавший триггер уходит в отчёт как адресат, запись снимается или получает новый срок проверки.</p>
 <footer>
   Сбор: RSS СМИ, публичные Telegram-каналы, hh.ru, техдетект сайтов. Отчёт выходит по будням в 08:30.<br>
   Данные в <code>data/reports/*.json</code>, список наблюдения в <code>data/watch.json</code>.
