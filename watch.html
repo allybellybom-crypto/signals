@@ -7,7 +7,7 @@
 </head><body>
 <header class="topnav"><div class="inner">
   <a class="brand" href="index.html">Сигналы</a>
-  <nav><a class="" href="index.html">Сегодня</a><a class="on" href="watch.html">За кем следить<span class="count">12</span></a><a class="" href="sources.html">Источники</a><a class="" href="archive.html">Архив</a></nav>
+  <nav><a class="" href="index.html">Сегодня</a><a class="on" href="watch.html">За кем следить<span class="count">15</span></a><a class="" href="sources.html">Источники</a><a class="" href="archive.html">Архив</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumbs"><a href="index.html">Сегодня</a><span class="sep">/</span><span>За кем следить</span></div>
@@ -17,7 +17,49 @@
 </div></div>
 <div class="watchbox">
   <div class="watch-filters"><button class="on" data-wfilter="all">все</button><button class="" data-wfilter="client">клиент конкурента</button><button class="" data-wfilter="competitor">конкурент</button><button class="" data-wfilter="vacancy">вакантная роль</button><button class="" data-wfilter="event">событие</button><button class="" data-wfilter="paused">приглушён</button><button class="" data-wfilter="source">источник</button></div>
-  <div class="wrow" data-wtype="competitor">
+  <div class="wrow" data-wtype="event">
+  <div>
+    <div class="name">Мэлон Фэшн Груп, тендер на CDP<span class="tag">событие</span></div>
+    <div class="why">01.12 объявлен запрос предложений на платформу клиентских данных, заявки закрылись 08.12. Пять брендов, процедура на Bidzaar, бюджет подтвержден. Адресат отчёта 10.12.</div>
+  </div>
+  <div>
+    <span class="lbl">Триггер возврата</span>
+    <div class="trig">Объявление победителя, вторая процедура на Bidzaar, вакансия по CDP или CRM в группе, ответ на касание.</div>
+  </div>
+  <div class="next">
+    <span class="lbl">Проверить</span>
+    <b>17.12</b>
+    <span class="st">в отчёте 10.12</span>
+  </div>
+</div><div class="wrow" data-wtype="event">
+  <div>
+    <div class="name">Глобус, дарксторы и экспресс-доставка<span class="tag">событие</span></div>
+    <div class="why">08.12 сеть объявила дарксторы в 2027 и доставку своей продукции, онлайн около 7% оборота, партнерство с Купером. Адресат отчёта 10.12.</div>
+  </div>
+  <div>
+    <span class="lbl">Триггер возврата</span>
+    <div class="trig">Вакансия по e-commerce или CRM, старт первого даркстора, публикация доли онлайна за год, ответ на касание.</div>
+  </div>
+  <div class="next">
+    <span class="lbl">Проверить</span>
+    <b>15.01</b>
+    <span class="st">в отчёте 10.12</span>
+  </div>
+</div><div class="wrow" data-wtype="event">
+  <div>
+    <div class="name">Золотое Яблоко, ускорение вывода новинок<span class="tag">событие</span></div>
+    <div class="why">09.12 объявлено ускорение вывода новинок в 3 раза, каталог 290 тыс. товаров от 7 тыс. брендов, комиссионная модель. Адресат отчёта 10.12.</div>
+  </div>
+  <div>
+    <span class="lbl">Триггер возврата</span>
+    <div class="trig">Расширение комиссионной модели, новая категория, вакансия по e-commerce, ответ на касание.</div>
+  </div>
+  <div class="next">
+    <span class="lbl">Проверить</span>
+    <b>09.01</b>
+    <span class="st">в отчёте 10.12</span>
+  </div>
+</div><div class="wrow" data-wtype="competitor">
   <div>
     <div class="name">MAXMA.com<span class="tag">конкурент</span></div>
     <div class="why">Продают платформу лояльности и коммуникаций, 380 сетей, делали CRM в Lamoda. Клиент не наш, но их база клиентов это готовый список для аутрича, а их вакансии показывают, в каких отраслях сейчас горит.</div>
@@ -160,21 +202,21 @@
 </div><div class="wrow" data-wtype="source">
   <div>
     <div class="name">tg/digitalmarketing_ru<span class="tag">источник</span></div>
-    <div class="why">Канал молчит четвертый прогон подряд, ConnectionError. Источник под вопросом, но из него шло несколько сигналов по CRM-найму.</div>
+    <div class="why">Пятый прогон подряд ConnectionError, при этом веб-версия t.me/s отдает 200. Канал жив, падает забор внутри collect.py, менять источник пока рано.</div>
   </div>
   <div>
     <span class="lbl">Триггер возврата</span>
-    <div class="trig">Если промолчит и следующий прогон, канал убирается из sources.json, вместо него ставится другой.</div>
+    <div class="trig">Если после проверки парсера канал снова отдаст ноль материалов, заменить его на другой канал по CRM и ритейлу.</div>
   </div>
   <div class="next">
     <span class="lbl">Проверить</span>
     <b>16.12</b>
-    <span class="st">молчит четыре прогона</span>
+    <span class="st">канал жив, падает забор</span>
   </div>
 </div><div class="wrow" data-wtype="source">
   <div>
     <div class="name">Техдетект, 30 доменов<span class="tag">источник</span></div>
-    <div class="why">09.12 не проверено ни одного домена из 30, полный отказ источника. 08.12 было 16 из 30. Сравнение по ESP и рекомендательным блокам невозможно, выводы по банкам и ритейлу делать нельзя.</div>
+    <div class="why">10.12 снова не проверено ни одного домена из 30, второй полный отказ подряд. 08.12 было 16 из 30. Сравнение по ESP и рекомендательным блокам невозможно.</div>
   </div>
   <div>
     <span class="lbl">Триггер возврата</span>
@@ -182,12 +224,12 @@
   </div>
   <div class="next">
     <span class="lbl">Проверить</span>
-    <b>10.12</b>
+    <b>11.12</b>
     <span class="st">пробел покрытия</span>
   </div>
 </div>
 </div>
-<p class="note">Обновлено 09.12.2026. Запись живёт, пока не наступил триггер: сработавший триггер уходит в отчёт как адресат, запись снимается или получает новый срок проверки.</p>
+<p class="note">Обновлено 10.12.2026. Запись живёт, пока не наступил триггер: сработавший триггер уходит в отчёт как адресат, запись снимается или получает новый срок проверки.</p>
 <footer>
   Сбор: RSS СМИ, публичные Telegram-каналы, hh.ru, техдетект сайтов. Отчёт выходит по будням в 08:30.<br>
   Данные в <code>data/reports/*.json</code>, список наблюдения в <code>data/watch.json</code>.
