@@ -30,6 +30,7 @@ DEAL = {
     "greenfield": ("вход с нуля", "green"),
     "displacement": ("вытеснение", "amber"),
     "expansion": ("расширение", "plain"),
+    "readiness": ("деньги в базе", "green"),
 }
 
 WTYPES = {
