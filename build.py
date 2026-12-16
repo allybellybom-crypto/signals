@@ -31,6 +31,7 @@ DEAL = {
     "displacement": ("вытеснение", "amber"),
     "expansion": ("расширение", "plain"),
     "readiness": ("деньги в базе", "green"),
+    "news": ("новостное окно", "plain"),
 }
 
 WTYPES = {
