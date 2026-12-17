@@ -504,6 +504,43 @@ def second_look_body(second, reports, up):
         approach = a.get("approach", "Карточка появится после разбора.")
         step = a.get("step", "")
         when = a.get("when", "")
+        links = a.get("links") or []
+        contacts = a.get("contacts") or []
+        links_html = "".join(
+            '<li><a href="{href}" target="_blank" rel="noopener">{label}</a></li>'.format(
+                href=e(x.get("url", "")), label=e(x.get("label", x.get("url", "")))
+            ) for x in links
+        )
+        contact_items = []
+        for c in contacts:
+            href = c.get("href") or ""
+            if href:
+                target = ' target="_blank" rel="noopener"' if href.startswith("http") else ""
+                value = '<a href="{href}"{target}>{value}</a>'.format(
+                    href=e(href), target=target, value=e(c.get("value", ""))
+                )
+            else:
+                value = '<span class="miss">{value}</span>'.format(value=e(c.get("value", "")))
+            note = c.get("note", "")
+            note_html = '<span class="note">{note}</span>'.format(note=e(note)) if note else ""
+            contact_items.append(
+                '<li><span class="lbl">{label}</span> {value}{note}</li>'.format(
+                    label=e(c.get("label", "")), value=value, note=note_html
+                )
+            )
+        contacts_html = "".join(contact_items)
+        note = a.get("contacts_note", "")
+        useful = ""
+        if links_html or contacts_html:
+            useful = """
+  <div class="sl-useful">
+    <div><h4>Полезные ссылки</h4><ul class="sl-linklist">{links}</ul></div>
+    <div><h4>Контакты</h4><ul class="sl-contactlist">{contacts}</ul>{note}</div>
+  </div>""".format(
+                links=links_html or "<li>ссылок пока нет</li>",
+                contacts=contacts_html or "<li>контакт не найден</li>",
+                note='<p class="sl-cnote">%s</p>' % e(note) if note else "",
+            )
         cards.append("""<article class="sl-card" data-sdecision="{decision}">
   <div class="sl-top">
     <div><div class="sl-company">{company}</div><div class="sl-meta">{dates}</div></div>
@@ -518,12 +555,13 @@ def second_look_body(second, reports, up):
   <div class="sl-foot">
     <div><span>Первый шаг</span> {step}</div>
     <div><span>Когда</span> {when}</div>
-  </div>
+  </div>{useful}
 </article>""".format(
             decision=e(decision), company=e(key), dates=e(dates),
             color=e(color), label=e(label), signal=e(signal), why=e(why),
             interesting=e(interesting), via=e(via), approach=e(approach),
             step=e(step or "уточняется"), when=e(when or "уточняется"),
+            useful=useful,
         ))
 
     fbuttons = ['<button class="on" data-sfilter="all">все <b>%d</b></button>' % counts["all"]]

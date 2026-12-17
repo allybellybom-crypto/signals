@@ -12,7 +12,50 @@
       "approach": "Не идти в замену Mindbox. После выхода нового Senior CRM-маркетолога предложить точечный слой рекомендаций и персонализации поверх текущего стека: это не конкурент их платформе, а дополнение.",
       "step": "Не писать сейчас. Поставить триггер на 60 дней после закрытия вакансии или на смену статуса.",
       "when": "через 60 дней после выхода",
-      "decision": "watch"
+      "decision": "watch",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/140473905"
+        },
+        {
+          "label": "Сайт и контакты",
+          "url": "https://academcity.ru/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия ведущего CRM-маркетолога",
+          "href": "",
+          "note": "отклик на вакансию или письмо на partner@"
+        },
+        {
+          "label": "Партнёрам и клиникам",
+          "value": "partner@academcity.online",
+          "href": "mailto:partner@academcity.online",
+          "note": "почта на сайте academcity.ru, проверено 17.12.2026"
+        },
+        {
+          "label": "Маркетинг и PR",
+          "value": "pr@academcity.online",
+          "href": "mailto:pr@academcity.online",
+          "note": "почта на сайте academcity.ru"
+        },
+        {
+          "label": "Помощь пациентам",
+          "value": "help.bm@academcity.online",
+          "href": "mailto:help.bm@academcity.online",
+          "note": "почта на сайте academcity.ru"
+        },
+        {
+          "label": "Телефон",
+          "value": "8 800 707-52-78",
+          "href": "tel:88007075278",
+          "note": "федеральная линия"
+        }
+      ],
+      "contacts_note": "Прямого адреса ЛПР нет. Вход через отклик на вакансию, партнёрскую почту или общую линию с просьбой переслать в маркетинг."
     },
     {
       "date": "2026-12-16",
@@ -24,7 +67,60 @@
       "approach": "Не отправлять второе первое письмо. Если на письмо 08.12 нет ответа, коротко ответить в том же треде и приложить новую дату вакансии как факт. Если ответ был, спросить, кто будет владельцем eCRM-направления после найма.",
       "step": "Проверить статус письма 08.12 и открыть тред.",
       "when": "через 3-4 дня после 08.12",
-      "decision": "return"
+      "decision": "return",
+      "contacts": [
+        {
+          "label": "Кристина Чуваева, начальник отдела маркетинга",
+          "value": "linkedin.com/in/кристина-чуваева-27679311a",
+          "href": "https://www.linkedin.com/in/%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0-%D1%87%D1%83%D0%B2%D0%B0%D0%B5%D0%B2%D0%B0-27679311a",
+          "note": "публичный профиль, Комус"
+        },
+        {
+          "label": "Марина Никитина, руководитель группы CRM",
+          "value": "mindbox.ru/experts/marina-nikitina-339",
+          "href": "https://mindbox.ru/experts/marina-nikitina-339/",
+          "note": "публичная карточка с кейсом Комуса, LinkedIn не подтверждён"
+        },
+        {
+          "label": "Реклама и внешние коммуникации",
+          "value": "reklama@komus.net",
+          "href": "mailto:reklama@komus.net",
+          "note": ""
+        },
+        {
+          "label": "Контакт-центр",
+          "value": "kc@komus.net",
+          "href": "mailto:kc@komus.net",
+          "note": ""
+        },
+        {
+          "label": "Реклама и PR",
+          "value": "+7 495 995-00-52",
+          "href": "tel:+74959950052",
+          "note": ""
+        },
+        {
+          "label": "Контакты на сайте",
+          "value": "komus.org/contacts",
+          "href": "https://www.komus.org/contacts/",
+          "note": ""
+        }
+      ],
+      "contacts_note": "Почта Чуваевой не публикуется. Заход через LinkedIn либо через reklama@komus.net с просьбой переслать в отдел маркетинга.",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/139629455"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://www.komus.org/contacts/"
+        },
+        {
+          "label": "Сайт",
+          "url": "https://www.komus.ru/"
+        }
+      ]
     },
     {
       "date": "2026-12-16",
@@ -36,7 +132,50 @@
       "approach": "Не дублировать письмо 14.12. Через 5-7 дней ответить в том же треде новой гипотезой про календарь поводов и рекомендации в письмах. Если ответа нет, зайти через e-commerce директора, который отвечает за повторные заказы.",
       "step": "Посмотреть, кому ушло письмо 14.12. Найти e-commerce директора.",
       "when": "через 5-7 дней",
-      "decision": "return"
+      "decision": "return",
+      "contacts": [
+        {
+          "label": "не найдено, Senior CRM маркетолог, вакансия на hh",
+          "value": "отклик на вакансию",
+          "href": "https://ryazan.hh.ru/vacancy/139786752",
+          "note": "вакансия от 11.12.2026"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@flor2u.ru",
+          "href": "mailto:info@flor2u.ru",
+          "note": "flor2u.ru/contacts, проверено 14.12.2026"
+        },
+        {
+          "label": "Телефон магазина",
+          "value": "8 800 600-43-60",
+          "href": "tel:88006004360",
+          "note": "flor2u.ru, проверено 14.12.2026"
+        },
+        {
+          "label": "Москва",
+          "value": "+7 495 120-65-86",
+          "href": "tel:+74951206586",
+          "note": "flor2u.ru, проверено 14.12.2026"
+        },
+        {
+          "label": "Контакты",
+          "value": "flor2u.ru/kontakty/",
+          "href": "https://flor2u.ru/kontakty/",
+          "note": "официальный сайт"
+        }
+      ],
+      "contacts_note": "Прямого адреса маркетинга нет. Заход через отклик на вакансию и письмо на общую почту с пометкой для коммерческого директора.",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://ryazan.hh.ru/vacancy/139786752"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://flor2u.ru/kontakty/"
+        }
+      ]
     },
     {
       "date": "2026-12-16",
@@ -48,7 +187,54 @@
       "approach": "Продавать не платформу вместо Mindbox, а слой товарных рекомендаций и персонализации, который встраивается по API. Идти к владельцу CRM-направления или к новому CRM-менеджеру после выхода, не в ИТ.",
       "step": "Найти руководителя CRM-направления T2. На вакансию не откликаться.",
       "when": "через 30-45 дней после выхода",
-      "decision": "watch"
+      "decision": "watch",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://ryazan.hh.ru/vacancy/138992383"
+        },
+        {
+          "label": "Сайт подразделения",
+          "url": "https://t2.digital/"
+        },
+        {
+          "label": "T2 для бизнеса",
+          "url": "https://t2.ru/business"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия CRM-менеджера",
+          "href": "",
+          "note": "отклик на вакансию, в описании CDP Mindbox и 360-профиль"
+        },
+        {
+          "label": "Общая почта T2",
+          "value": "info@tele2.ru",
+          "href": "mailto:info@tele2.ru",
+          "note": "по данным контактов T2"
+        },
+        {
+          "label": "Телефон T2",
+          "value": "+7 495 979-76-36",
+          "href": "tel:+74979797636",
+          "note": "головной офис, Москва"
+        },
+        {
+          "label": "Телефон T2",
+          "value": "+7 495 229-84-00",
+          "href": "tel:+74952298400",
+          "note": "головной офис, Москва"
+        },
+        {
+          "label": "Поиск в LinkedIn",
+          "value": "T2 IT Digital CRM",
+          "href": "https://www.linkedin.com/search/results/people/?keywords=T2%20IT%20Digital%20CRM",
+          "note": "профиль не проверен, поисковая ссылка"
+        }
+      ],
+      "contacts_note": "У подразделения нет отдельной контактной страницы. Основной вход: отклик на вакансию, LinkedIn и общие каналы T2."
     },
     {
       "date": "2026-12-16",
@@ -60,7 +246,48 @@
       "approach": "Не тратить первое касание. Держать как малый e-commerce в наблюдении. Прямой заход возможен только через агентство, которое ведёт таких клиентов; само по себе окно слабое.",
       "step": "Не писать. Добавить триггер на вторую CRM-вакансию.",
       "when": "при найме руководителя CRM или росте каталога",
-      "decision": "watch"
+      "decision": "watch",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://ryazan.hh.ru/vacancy/140465935"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://n-market.ru/contacts"
+        },
+        {
+          "label": "Сайт",
+          "url": "https://n-market.ru/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия email-маркетолога",
+          "href": "",
+          "note": "отклик на вакансию или office@"
+        },
+        {
+          "label": "Общая почта",
+          "value": "office@n-market.ru",
+          "href": "mailto:office@n-market.ru",
+          "note": "n-market.ru/contacts, проверено 17.12.2026"
+        },
+        {
+          "label": "Телефон",
+          "value": "+7 991 341-17-07",
+          "href": "tel:+79913411707",
+          "note": "n-market.ru/contacts"
+        },
+        {
+          "label": "Юрлицо",
+          "value": "ООО «НОВЭКС», ИНН 9717075052",
+          "href": "",
+          "note": "указано в разделе контактов"
+        }
+      ],
+      "contacts_note": "Личных адресов нет. Адресат по вакансии не назван; вход через office@ и отклик."
     },
     {
       "date": "2026-12-16",
@@ -72,7 +299,48 @@
       "approach": "Не продавать как клиенту. Проверить, есть ли у Employcity партнёрская сеть или реферальная программа для клиентов-работодателей. Если да, использовать как канал к HR-директорам, а не как покупателя CDP.",
       "step": "Проверить раздел партнёрств для компаний.",
       "when": "без срока, только как канал",
-      "decision": "no"
+      "decision": "no",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://ryazan.hh.ru/vacancy/140408252"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://employ.city/contacts"
+        },
+        {
+          "label": "О компании",
+          "url": "https://employ.city/about"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия Retention Manager",
+          "href": "",
+          "note": "Кипр, Лимасол; рекрутинговое агентство, не покупатель CDP"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@employ.city",
+          "href": "mailto:info@employ.city",
+          "note": "employ.city/contacts, проверено 17.12.2026"
+        },
+        {
+          "label": "Компания в LinkedIn",
+          "value": "Employ City",
+          "href": "https://www.linkedin.com/company/employ-city",
+          "note": "публичная страница компании"
+        },
+        {
+          "label": "Юрлицо",
+          "value": "ООО «Эмплой Сити», ИНН 9717169102",
+          "href": "",
+          "note": "указано в футере employ.city"
+        }
+      ],
+      "contacts_note": "Компания оказывает рекрутинговые услуги, сама CDP не покупает. Контакты полезны для партнёрства или выхода на клиентов агентства."
     },
     {
       "date": "2026-12-17",
@@ -84,7 +352,62 @@
       "approach": "Не начинать заново. Если письмо 11.12 без ответа, один follow-up в том же треде: новая вакансия как повод, одна гипотеза про персонализацию акций по сегментам. Если ответ был, развивать диалог с вопросом, кто владелец акций лояльности.",
       "step": "Проверить статус письма 11.12. Найти руководителя лояльности.",
       "when": "через 3-5 дней после 11.12",
-      "decision": "return"
+      "decision": "return",
+      "contacts": [
+        {
+          "label": "Антон Маликов, директор по развитию партнерских сетей «Магнит Плюс»",
+          "value": "linkedin.com/search/results/people/?keywords=Антон Маликов Магнит Плюс",
+          "href": "https://www.linkedin.com/search/results/people/?keywords=%D0%90%D0%BD%D1%82%D0%BE%D0%BD%20%D0%9C%D0%B0%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9C%D0%B0%D0%B3%D0%BD%D0%B8%D1%82",
+          "note": "должность подтверждена цитатой в пресс-релизе 03.12.2026, личный профиль не проверен"
+        },
+        {
+          "label": "Антон Маликов, директор по развитию партнерских сетей «Магнит Плюс»",
+          "value": "в открытых источниках не найдена",
+          "href": "",
+          "note": "проверено 11.12.2026"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@magnit.ru",
+          "href": "mailto:info@magnit.ru",
+          "note": ""
+        },
+        {
+          "label": "Пресс-служба",
+          "value": "press@magnit.ru",
+          "href": "mailto:press@magnit.ru",
+          "note": ""
+        },
+        {
+          "label": "Головной офис, Краснодар",
+          "value": "+7 861 210-98-10",
+          "href": "tel:+78612109810",
+          "note": ""
+        },
+        {
+          "label": "Горячая линия",
+          "value": "8 800 200-90-02",
+          "href": "tel:88002009002",
+          "note": ""
+        },
+        {
+          "label": "Контакты",
+          "value": "magnit.com/ru/contacts/",
+          "href": "https://www.magnit.com/ru/contacts/",
+          "note": ""
+        }
+      ],
+      "contacts_note": "Личного адреса нет. Обход: письмо на press@magnit.ru с просьбой переслать Маликову, плюс LinkedIn. Второй маршрут, отдел партнерств «Магнит Плюс» через общую почту с пометкой в теме.",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/140508684"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://www.magnit.com/ru/contacts/"
+        }
+      ]
     },
     {
       "date": "2026-12-17",
@@ -96,7 +419,82 @@
       "approach": "Не писать снова директору по маркетингу до итогов. Узнать, кто выиграл тендер и кто будет интегратором. Если выиграл конкурент, предложить рекомендательный слой поверх их CDP через интегратора.",
       "step": "Мониторить итоги тендера и имя нового CRM-маркетолога.",
       "when": "после объявления победителя",
-      "decision": "watch"
+      "decision": "watch",
+      "contacts": [
+        {
+          "label": "Анна Тютчева, директор по маркетингу",
+          "value": "linkedin.com/in/anna-tyutcheva-9a233298",
+          "href": "https://www.linkedin.com/in/anna-tyutcheva-9a233298",
+          "note": "профиль найден поиском 10.12.2026, в заголовке Marketing Director Melon Fashion Group с января 2024, имя в профиле указано как Anna Nesterenko при слаге anna-tyutcheva; в списке спикеров RetailTech октябрь 2026 указана как директор по маркетингу LOVE REPUBLIC"
+        },
+        {
+          "label": "Анна Тютчева, директор по маркетингу",
+          "value": "в открытых источниках не найдена",
+          "href": "",
+          "note": ""
+        },
+        {
+          "label": "Антон Летушев, генеральный директор",
+          "value": "в открытых источниках не найден",
+          "href": "",
+          "note": ""
+        },
+        {
+          "label": "Антон Летушев, генеральный директор",
+          "value": "assistant@melonfashion.com",
+          "href": "mailto:assistant@melonfashion.com",
+          "note": "указана на странице контактов melonfashion.ru, проверено 10.12.2026"
+        },
+        {
+          "label": "Общий ящик",
+          "value": "office@melonfashion.com",
+          "href": "mailto:office@melonfashion.com",
+          "note": ""
+        },
+        {
+          "label": "Тендеры и партнерство",
+          "value": "expansion@melonfashion.com",
+          "href": "mailto:expansion@melonfashion.com",
+          "note": ""
+        },
+        {
+          "label": "Офис-менеджер",
+          "value": "(812) 240-46-20",
+          "href": "tel:+78122404620",
+          "note": ""
+        },
+        {
+          "label": "Контакты",
+          "value": "melonfashion.ru/contacts",
+          "href": "https://www.melonfashion.ru/contacts/",
+          "note": ""
+        },
+        {
+          "label": "Тендеры на Bidzaar",
+          "value": "melonfashion.ru/cooperation/tender",
+          "href": "https://www.melonfashion.ru/cooperation/tender/",
+          "note": ""
+        }
+      ],
+      "contacts_note": "Личных адресов компания не публикует. Основной вход: LinkedIn Тютчевой. Резерв: общий ящик с просьбой перевести на директора по маркетингу и звонок офис-менеджеру. Для следующего раунда обязательна регистрация на Bidzaar, участие бесплатное.",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://spb.hh.ru/vacancy/140570483"
+        },
+        {
+          "label": "Тендер на CDP",
+          "url": "https://www.bicotender.ru/it-kompiutery-sviaz/vybor-platformy-customer-data-platform-cdp-s-funkcionalnostiu-upravleniia-klientskimi-dannymi-segmentaciei-g-sankt-peterburg-tender346439019.html"
+        },
+        {
+          "label": "Тендеры компании",
+          "url": "https://www.melonfashion.ru/cooperation/tender/"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://www.melonfashion.ru/contacts/"
+        }
+      ]
     },
     {
       "date": "2026-12-17",
@@ -108,7 +506,58 @@
       "approach": "Держать как следующий фарма-кандидат. Вернуться на следующей неделе, если Максавит не даст ответа. Заходить через e-commerce Таблетка.ру с гипотезой про повторный заказ и напоминания, а не через отклик.",
       "step": "Найти владельца e-commerce Таблетка.ру.",
       "when": "на следующей неделе",
-      "decision": "return"
+      "decision": "return",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/136361228"
+        },
+        {
+          "label": "Вакансия: директор по e-commerce",
+          "url": "https://hh.ru/vacancy/136502220"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://tabletka.ru/about-company/contact-us/"
+        },
+        {
+          "label": "Сайт",
+          "url": "https://tabletka.ru/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, открыты вакансии директора по e-commerce и CDO",
+          "href": "",
+          "note": "отклик на вакансию или письмо на info@"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@tabletka.ru",
+          "href": "mailto:info@tabletka.ru",
+          "note": "tabletka.ru/about-company/contact-us/, проверено 17.12.2026"
+        },
+        {
+          "label": "Горячая линия",
+          "value": "+7 (495) 419-19-19",
+          "href": "tel:+74954191919",
+          "note": "ежедневно 08:00-22:00"
+        },
+        {
+          "label": "Бесплатная линия",
+          "value": "8 800 700-37-73",
+          "href": "tel:88007003773",
+          "note": "Москва и Санкт-Петербург"
+        },
+        {
+          "label": "Юрлицо",
+          "value": "ООО «Аптека-риэлти», ИНН 7726551610",
+          "href": "",
+          "note": "реквизиты на странице контактов"
+        }
+      ],
+      "contacts_note": "Прямой почты маркетинга нет. Вход через отклик на вакансию и общую почту с пометкой для директора по электронной коммерции."
     },
     {
       "date": "2026-12-17",
@@ -120,7 +569,48 @@
       "approach": "Не ставить в основной список. Проверить, есть ли личный кабинет или клубная карта болельщика. Если есть, предложить малый пилот на сегментацию по ивентам и мерчу. Вход через коммерческого директора или владельца клуба.",
       "step": "Проверить сайт клуба на личный кабинет и клубную карту.",
       "when": "при появлении повторной продажи билетов или мерча",
-      "decision": "watch"
+      "decision": "watch",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/140562015"
+        },
+        {
+          "label": "Вакансия: продукт персональных предложений",
+          "url": "https://hh.ru/vacancy/139529931"
+        },
+        {
+          "label": "Сайт",
+          "url": "https://colizeumarena.com/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия CRM-маркетолога",
+          "href": "",
+          "note": "отклик на вакансию, продукт персональных предложений для гостей клубов"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@colizeum.ru",
+          "href": "mailto:info@colizeum.ru",
+          "note": "указана на сайте colizeumarena.com"
+        },
+        {
+          "label": "Телефон",
+          "value": "8 800 600-46-82",
+          "href": "tel:88006004682",
+          "note": "указан на сайте"
+        },
+        {
+          "label": "Юрлицо",
+          "value": "ООО «УК Колизеум», ИНН 9713021000",
+          "href": "",
+          "note": "гендиректор Ринат Магдеев, данные реестра"
+        }
+      ],
+      "contacts_note": "Личного адреса ЛПР нет. Вход через отклик на вакансию и общую почту с пометкой для маркетинга."
     },
     {
       "date": "2026-12-17",
@@ -132,7 +622,42 @@
       "approach": "Не наш покупатель. Не тратить касание и не добавлять в watch, чтобы не засорять список.",
       "step": "Закрыть.",
       "when": "не возвращаться",
-      "decision": "no"
+      "decision": "no",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/140598606"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://putin-team-russia.ru/contact-us/"
+        },
+        {
+          "label": "Сайт",
+          "url": "https://putin-team-russia.ru/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия CRM-маркетолога",
+          "href": "",
+          "note": "отклик на вакансию"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@putin-team-russia.ru",
+          "href": "mailto:info@putin-team-russia.ru",
+          "note": "putin-team-russia.ru/contact-us/, проверено 17.12.2026"
+        },
+        {
+          "label": "Основатель",
+          "value": "Дмитрий Шишкин",
+          "href": "",
+          "note": "публичные данные, личный канал не найден"
+        }
+      ],
+      "contacts_note": "Общественная организация, покупательский профиль слабый. Контакты общие, именной адрес маркетинга не опубликован."
     },
     {
       "date": "2026-12-17",
@@ -144,7 +669,48 @@
       "approach": "Не оценивать по ИП. Найти официального представителя или дистрибьютора Maxler в России и его e-commerce директора. Вакансия подтверждает, что бренд инвестирует в CRM. Если юрлицо не находится, писать на корпоративные адреса.",
       "step": "Найти юрлицо или дистрибьютора Maxler в России.",
       "when": "эта неделя, отдельный заход",
-      "decision": "return"
+      "decision": "return",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/140574593"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://maxler.ru/about-us/contacts/"
+        },
+        {
+          "label": "Сайт",
+          "url": "https://maxler.ru/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия E-commerce & CRM Manager",
+          "href": "",
+          "note": "отклик на вакансию или письмо на service@"
+        },
+        {
+          "label": "Сервис и заказы",
+          "value": "service@maxler.ru",
+          "href": "mailto:service@maxler.ru",
+          "note": "maxler.ru, раздел контакты, проверено 17.12.2026"
+        },
+        {
+          "label": "Телефон",
+          "value": "+7 (499) 130-01-30",
+          "href": "tel:+74991300130",
+          "note": "maxler.ru, раздел контакты"
+        },
+        {
+          "label": "Юрлицо",
+          "value": "ООО «ГРИНСПОРТ», гендиректор Артём Дергай",
+          "href": "",
+          "note": "открытые данные, 17.12.2026"
+        }
+      ],
+      "contacts_note": "Личных адресов нет. Вход через отклик на вакансию и сервисную почту с просьбой переслать в e-commerce."
     },
     {
       "date": "2026-12-17",
@@ -156,7 +722,50 @@
       "approach": "Не использовать дату 15.10. Ждать нового факта: вакансия по CDP или CRM в маркетинге, запуск персонализации в «Еве», выступление Фёдорова. Вход через его команду по клиентскому опыту, не через пресс-службу.",
       "step": "Обновить триггер в watch: персонализация, CDP, CRM-вакансии.",
       "when": "при новом сигнале",
-      "decision": "watch"
+      "decision": "watch",
+      "links": [
+        {
+          "label": "AdIndex, назначение",
+          "url": "https://adindex.ru/news/hr/2026/10/15/350014.phtml"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://corp.megafon.ru/contacts/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Дмитрий Фёдоров",
+          "value": "директор по маркетингу с 15.10.2026",
+          "href": "https://www.linkedin.com/search/results/people/?keywords=Дмитрий%20Фёдоров%20МегаФон",
+          "note": "личный профиль не проверен, поисковая ссылка LinkedIn"
+        },
+        {
+          "label": "Пресс-служба и партнёрства",
+          "value": "pr@megafon.ru",
+          "href": "mailto:pr@megafon.ru",
+          "note": "corp.megafon.ru/contacts"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@megafon.ru",
+          "href": "mailto:info@megafon.ru",
+          "note": "головной офис"
+        },
+        {
+          "label": "Телефон",
+          "value": "+7 499 755-21-55",
+          "href": "tel:+74997552155",
+          "note": "головной офис, Москва"
+        },
+        {
+          "label": "Личная почта",
+          "value": "не найдена",
+          "href": "",
+          "note": "в открытых источниках, проверено 17.12.2026"
+        }
+      ],
+      "contacts_note": "Личной почты нет. Вход через LinkedIn и пресс-службу; для тендеров на сайте отдельная форма."
     },
     {
       "date": "2026-12-17",
@@ -168,7 +777,54 @@
       "approach": "Не отправлять письмо как ЛПР. Через LinkedIn или тёплое интро спросить, с кем в VK обсуждать CRM и удержание, и предложить экспертный обмен для её FMCG-клиентов. Если ответа нет, использовать как источник контактов.",
       "step": "Написать короткий вопрос про владельца CRM в VK.",
       "when": "эта неделя, как партнёрский заход",
-      "decision": "watch"
+      "decision": "watch",
+      "links": [
+        {
+          "label": "AdIndex, назначение",
+          "url": "https://adindex.ru/news/hr/2026/12/15/352157.phtml"
+        },
+        {
+          "label": "Контакты",
+          "url": "https://vk.company/ru/company/contacts/"
+        },
+        {
+          "label": "Вакансия hh: CRM-маркетолог",
+          "url": "https://hh.ru/vacancy/140296490"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Ирина Зернышко",
+          "value": "коммерческий департамент, вертикаль FMCG с 15.12.2026",
+          "href": "https://www.linkedin.com/search/results/people/?keywords=Ирина%20Зернышко%20VK",
+          "note": "не CRM VK, личный профиль не проверен"
+        },
+        {
+          "label": "Пресс-служба",
+          "value": "pr@vk.company",
+          "href": "mailto:pr@vk.company",
+          "note": "vk.company/ru/company/contacts"
+        },
+        {
+          "label": "Общая корреспонденция",
+          "value": "office@vk.company",
+          "href": "mailto:office@vk.company",
+          "note": "vk.company/ru/company/contacts"
+        },
+        {
+          "label": "Продажи",
+          "value": "sales@vk.company",
+          "href": "mailto:sales@vk.company",
+          "note": "vk.company/ru/company/contacts"
+        },
+        {
+          "label": "Маркетинг",
+          "value": "marketing@vk.company",
+          "href": "mailto:marketing@vk.company",
+          "note": "vk.company/ru/company/contacts"
+        }
+      ],
+      "contacts_note": "Ирина Зернышко отвечает за продажи рекламы FMCG, не за CRM VK. Контакт полезен как вход в партнёрство с FMCG-направлением."
     },
     {
       "date": "2026-12-17",
@@ -180,7 +836,44 @@
       "approach": "Вернуться в понедельник первым в очереди. Написать на корпоративную почту или гендиректору: гипотеза про повторные заказы стоматологических расходников и сервисные контракты, один вопрос о владельце e-commerce. Если директор уже нанят, переключиться на него.",
       "step": "Найти корпоративную почту и владельца или гендиректора Протеко.",
       "when": "в понедельник, 21.12",
-      "decision": "return"
+      "decision": "return",
+      "links": [
+        {
+          "label": "Вакансия hh",
+          "url": "https://hh.ru/vacancy/140505773"
+        },
+        {
+          "label": "Сайт и контакты",
+          "url": "https://protecogroup.com/"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Имя ЛПР",
+          "value": "не найдено, вакансия директора по маркетингу и рекламе e-com",
+          "href": "",
+          "note": "отклик на вакансию или письмо на info@"
+        },
+        {
+          "label": "Общая почта",
+          "value": "info@protecogroup.com",
+          "href": "mailto:info@protecogroup.com",
+          "note": "указана на protecogroup.com, проверено 17.12.2026"
+        },
+        {
+          "label": "Телефон",
+          "value": "+7 812 779-30-90",
+          "href": "tel:+78127793090",
+          "note": "указан на protecogroup.com"
+        },
+        {
+          "label": "Юрлицо",
+          "value": "ГК «Протеко», гендиректор Сергей Груздев",
+          "href": "",
+          "note": "по данным реестра, с 11.11.2026"
+        }
+      ],
+      "contacts_note": "Прямого адреса ЛПР нет. Вход через отклик на вакансию и info@ с пометкой для маркетинга."
     }
   ]
 }
