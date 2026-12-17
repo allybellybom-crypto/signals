@@ -79,4 +79,16 @@
       });
     });
   });
+  // second look filters
+  var slc = Array.prototype.slice.call(document.querySelectorAll(".sl-card"));
+  var slb = Array.prototype.slice.call(document.querySelectorAll(".sl-filters button"));
+  slb.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      slb.forEach(function (b) { b.classList.toggle("on", b === btn); });
+      var f = btn.getAttribute("data-sfilter");
+      slc.forEach(function (card) {
+        card.hidden = !(f === "all" || card.getAttribute("data-sdecision") === f);
+      });
+    });
+  });
 })();

@@ -7,6 +7,7 @@
   day/YYYY-MM-DD.html         страница дня
   d/YYYY-MM-DD-slug.html      карточка адресата: сигнал, сделка, письма, логика
   watch.html                  за кем следить
+  second-look.html            второй заход: всё, что не взяли за неделю
   sources.html                источники и дыры покрытия
   archive.html                архив по датам
 
@@ -23,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REPORTS = ROOT / "data" / "reports"
 WATCH = ROOT / "data" / "watch.json"
+SECOND = ROOT / "data" / "second_look.json"
 
 WD = ["понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"]
 
@@ -72,7 +74,7 @@ def walk_strings(obj, path=""):
             yield from walk_strings(v, "%s[%d]" % (path, i))
 
 
-def check_artifacts(reports, watch):
+def check_artifacts(reports, watch, second=None):
     bad = []
     for rep in reports:
         for p, s in walk_strings(rep, rep.get("date", "?")):
@@ -83,6 +85,11 @@ def check_artifacts(reports, watch):
         m = BAD.search(s)
         if m:
             bad.append("%s: %r" % (p, s[max(0, m.start() - 40):m.start() + 40]))
+    if second:
+        for p, s in walk_strings(second, "second_look"):
+            m = BAD.search(s)
+            if m:
+                bad.append("%s: %r" % (p, s[max(0, m.start() - 40):m.start() + 40]))
     return bad
 
 
@@ -90,6 +97,7 @@ def check_artifacts(reports, watch):
 
 def nav(up, active, wcount):
     items = [("index.html", "Сегодня"), ("watch.html", "За кем следить"),
+             ("second-look.html", "Второй заход"),
              ("sources.html", "Источники"), ("archive.html", "Архив")]
     out = []
     for href, label in items:
@@ -181,9 +189,9 @@ def excluded_block(rep):
     if not items:
         return ""
     rows = "".join(
-        '<div class="gap"><span class="tag">мимо</span><div><b>%s</b> %s</div></div>'
+        '<div class="gap"><span class="tag">не взяли</span><div><b>%s</b> %s</div></div>'
         % (e(x.get("name", "")), e(x.get("why", ""))) for x in items)
-    return '<h2 class="sec">Что мимо и почему</h2><div class="gap-list">%s</div>' % rows
+    return '<h2 class="sec">Что не взяли и почему</h2><div class="gap-list">%s</div>' % rows
 
 
 # ---------------------------------------------------------------- pages
@@ -445,6 +453,114 @@ def sources_body(rep, up):
         up=up, date=e(human_date(rep["date"])), rows=rows, gaps=gaps or '<p class="note">Дыр нет.</p>')
 
 
+DECISION = {
+    "return": ("вернуться", "green"),
+    "watch": ("наблюдать", "amber"),
+    "no": ("не возвращаться", "plain"),
+}
+
+
+def second_look_body(second, reports, up):
+    latest = datetime.date.fromisoformat(reports[0]["date"])
+    ws = latest - datetime.timedelta(days=latest.weekday())
+    we = ws + datetime.timedelta(days=6)
+    batch = [r for r in reports
+             if ws <= datetime.date.fromisoformat(r["date"]) <= we]
+    records = []
+    for rep in batch:
+        for x in rep.get("excluded", []):
+            records.append((rep["date"], x))
+    analyses = second.get("analyses", [])
+    groups = {}
+    order = []
+    for date, x in records:
+        name = x.get("name", "")
+        a = next((c for c in analyses if c.get("match", "").casefold() in name.casefold()), None)
+        key = a["company"] if a else name.split(",")[0].strip()
+        if key not in groups:
+            groups[key] = {"dates": [], "names": [], "why": [], "a": a}
+            order.append(key)
+        g = groups[key]
+        if date not in g["dates"]:
+            g["dates"].append(date)
+        g["names"].append(name)
+        if x.get("why") and x["why"] not in g["why"]:
+            g["why"].append(x["why"])
+    order.sort(key=lambda k: max(groups[k]["dates"]), reverse=True)
+
+    counts = {"all": len(order), "return": 0, "watch": 0, "no": 0}
+    cards = []
+    for key in order:
+        g = groups[key]
+        a = g["a"] or {}
+        decision = a.get("decision", "watch")
+        counts[decision] = counts.get(decision, 0) + 1
+        label, color = DECISION.get(decision, DECISION["watch"])
+        dates = ", ".join(short_date(d) for d in sorted(g["dates"]))
+        signal = a.get("signal") or "; ".join(g["names"])
+        why = " ".join(g["why"])
+        interesting = a.get("interesting", "Разбор ещё не готов.")
+        via = a.get("via", "уточняется")
+        approach = a.get("approach", "Карточка появится после разбора.")
+        step = a.get("step", "")
+        when = a.get("when", "")
+        cards.append("""<article class="sl-card" data-sdecision="{decision}">
+  <div class="sl-top">
+    <div><div class="sl-company">{company}</div><div class="sl-meta">{dates}</div></div>
+    <span class="badge {color}">{label}</span>
+  </div>
+  <div class="sl-signal">{signal}</div>
+  <div class="sl-why"><span class="k">Почему не взяли</span> {why}</div>
+  <div class="sl-grid">
+    <div><h4>Что здесь интересного</h4><p>{interesting}</p></div>
+    <div><h4>Другой заход</h4><p><b>Через: {via}.</b> {approach}</p></div>
+  </div>
+  <div class="sl-foot">
+    <div><span>Первый шаг</span> {step}</div>
+    <div><span>Когда</span> {when}</div>
+  </div>
+</article>""".format(
+            decision=e(decision), company=e(key), dates=e(dates),
+            color=e(color), label=e(label), signal=e(signal), why=e(why),
+            interesting=e(interesting), via=e(via), approach=e(approach),
+            step=e(step or "уточняется"), when=e(when or "уточняется"),
+        ))
+
+    fbuttons = ['<button class="on" data-sfilter="all">все <b>%d</b></button>' % counts["all"]]
+    for code in ("return", "watch", "no"):
+        if counts.get(code):
+            label = DECISION[code][0]
+            fbuttons.append('<button data-sfilter="%s">%s <b>%d</b></button>'
+                            % (code, e(label), counts[code]))
+    entry_count = len(records)
+    chips = [
+        '<span class="chip"><b>%d</b> записей</span>' % entry_count,
+        '<span class="chip"><b>%d</b> компаний</span>' % len(order),
+        '<span class="chip"><b>%d</b> вернуться</span>' % counts["return"],
+        '<span class="chip"><b>%d</b> наблюдать</span>' % counts["watch"],
+        '<span class="chip"><b>%d</b> не возвращаться</span>' % counts["no"],
+    ]
+    lead = ("Кандидаты, которые не попали в дневной отчёт за неделю %s - %s. "
+            "Это не окончательный отказ: у части есть другой заход, другая роль или другой повод. "
+            "Повторные сигналы по одной компании сведены в одну карточку."
+            % (short_date(ws.isoformat()), short_date(we.isoformat())))
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Второй заход</span></div>
+<div class="head"><div>
+  <h1>Второй заход</h1>
+  <p class="sub">{lead}</p>
+  <div class="chips">{chips}</div>
+</div></div>
+<div class="secondbox">
+  <div class="sl-filters">{buttons}</div>
+  {cards}
+</div>
+<p class="note">Обновлено {updated}. Сюда автоматически попадает всё из поля excluded дневных отчётов за текущую неделю. Разбор и альтернативный заход хранятся в <code>data/second_look.json</code>. Если разбора ещё нет, карточка появится с пометкой.</p>""".format(
+        up=up, lead=e(lead), chips="".join(chips),
+        buttons="".join(fbuttons), cards="".join(cards) or '<p class="note">За эту неделю записей нет.</p>',
+        updated=e(second.get("updated", "")),
+    )
+
+
 def archive_body(reports, up):
     rows = "".join(
         '<tr><td><a href="%sday/%s.html">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>'
@@ -472,8 +588,9 @@ def main():
     if not reports:
         sys.exit("нет данных в data/reports")
     watch = json.loads(WATCH.read_text(encoding="utf-8")) if WATCH.exists() else {"items": []}
+    second = json.loads(SECOND.read_text(encoding="utf-8")) if SECOND.exists() else {"analyses": []}
 
-    bad = check_artifacts(reports, watch)
+    bad = check_artifacts(reports, watch, second)
     if bad and not force:
         print("найдены артефакты, сборка остановлена:")
         for b in bad[:20]:
@@ -510,6 +627,10 @@ def main():
         page("", "watch", wcount, "За кем следить", watch_body(watch, ""),
              "Список наблюдения: клиенты конкурента, вакантные роли, события, источники."),
         encoding="utf-8")
+    (ROOT / "second-look.html").write_text(
+        page("", "second-look", wcount, "Второй заход", second_look_body(second, reports, ""),
+             "Кандидаты, которые не попали в отчёт за неделю: что в них интересного и какой есть другой заход."),
+        encoding="utf-8")
     (ROOT / "sources.html").write_text(
         page("", "sources", wcount, "Источники и дыры", sources_body(latest, ""),
              "Состояние источников и дыры покрытия в прогоне."),
@@ -519,7 +640,7 @@ def main():
              "Архив отчётов по датам."),
         encoding="utf-8")
 
-    print("собрано: index.html, %d страниц дней, %d карточек, watch, sources, archive"
+    print("собрано: index.html, %d страниц дней, %d карточек, watch, second-look, sources, archive"
           % (len(reports), sum(len(r.get("addressees", [])) for r in reports)))
 
 
