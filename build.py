@@ -166,7 +166,7 @@ def row(up, rep, a):
     return """<a class="rrow" href="{up}d/{date}-{aid}.html">
   <div>
     <div class="who">{company} <span>{person}, {role}</span></div>
-    <p class="what">{sig}</p>
+    <p class="what"><span class="why-lbl">Почему сейчас</span> {sig}</p>
   </div>
   <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div><div>{ob}</div></div>
 </a>""".format(
@@ -239,9 +239,9 @@ def day_body(rep, reports, up, permalink):
     <div class="chips">{chips}{strip}</div>
   </div>
 </div>
-{metrics}
 <h2 class="sec">Кому писать<span class="hint">нажми на строку, откроется карточка с письмами</span></h2>
 <div class="rows">{rows}</div>
+<details class="run-more"><summary>Цифры прогона и источники</summary>{metrics}</details>
 {excluded}
 {pager}
 <p class="note">Постоянная ссылка на этот день: <a href="{permalink}">{permalink}</a></p>""".format(

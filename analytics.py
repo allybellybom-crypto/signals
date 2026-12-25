@@ -3,7 +3,16 @@
 """Страница аналитики: режимы Сейчас и Динамика по data/radar.json."""
 
 import json
+import sys
 from html import escape
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE / "scripts"))
+try:
+    import outcomes as outcomes_mod
+except Exception:
+    outcomes_mod = None
 
 ORIGIN = {
     "report": ("в отчёте", "green"),
@@ -206,6 +215,31 @@ def body(radar, up=""):
         filter_btns.append('<button data-afilter="%s">%s</button>'
                            % (e(gid), e(labels_full.get(gid, gid))))
 
+    feedback = ""
+    if outcomes_mod:
+        try:
+            fs = outcomes_mod.summary()
+            frows = []
+            for r in outcomes_mod.by_type():
+                frows.append("<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d%%</td></tr>"
+                             % (e(r.get("type", "")), r.get("sent", 0), r.get("replied", 0),
+                                r.get("refused", 0), r.get("rate", 0)))
+            ftable = ""
+            if frows:
+                ftable = ("<table><thead><tr><th>Тип сигнала</th><th>Написал</th><th>Ответили</th>"
+                          "<th>Отказ</th><th>Отклик</th></tr></thead><tbody>%s</tbody></table>"
+                          % "".join(frows))
+            feedback = ('<div class="an-card" style="margin-top:14px"><h3 class="an-h">Обратная связь</h3>'
+                        '<p class="an-sub">Сколько касаний дали диалог. Отметки ставятся вручную: '
+                        '<code>outcomes.py set &lt;компания&gt; &lt;sent|replied|refused|later&gt;</code>.</p>'
+                        '<p class="an-sub"><b>Диалогов: %d</b> из %d касаний, отклик %d%%. '
+                        'Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</div>'
+                        % (fs.get("dialogs", 0), fs.get("contacted", 0), fs.get("response_rate", 0),
+                           fs.get("sent", 0), fs.get("replied", 0), fs.get("refused", 0),
+                           fs.get("later", 0), ftable))
+        except Exception:
+            feedback = ""
+
     now = """
 <div class="an-panel" data-apanel="now">
   <div class="metrics an-metrics">
@@ -216,6 +250,7 @@ def body(radar, up=""):
     <div class="metric"><div class="k">Программы лояльности</div><div class="v">%d</div><div class="d">программы, запуски, изменения, упоминания</div></div>
     <div class="metric"><div class="k">Клиенты конкурентов</div><div class="v">%d</div><div class="d">подтверждённые клиенты Mindbox и других</div></div>
   </div>
+  %s
 
   <div class="an-grid">
     <div class="an-card an-hot-card">
@@ -267,6 +302,7 @@ def body(radar, up=""):
         t.get("companies", 0), t.get("companies_all", 0),
         t.get("active_events", 0), t.get("events_14d", 0), t.get("events_7d", 0),
         t.get("hot", 0), t.get("hiring", 0), t.get("loyalty", 0), t.get("competitor_clients", 0),
+        feedback,
         "".join(hot_rows) or '<div class="an-empty">Пока нет компаний с двумя сигналами.</div>',
         bar_rows([{"id": g["id"], "label": g["label"], "count": g.get("count", 0), "total": g.get("total", 0)}
                   for g in groups if g["id"] != "other"], labels_full, colors, show_total=True),
@@ -397,10 +433,10 @@ def body(radar, up=""):
     )
 
     return """
-<div class="crumbs"><a href="%sindex.html">Сегодня</a><span class="sep">/</span><span>Аналитика</span></div>
+<div class="crumbs"><a href="%sindex.html">Сегодня</a><span class="sep">/</span><span>Рынок</span></div>
 <div class="head">
   <div>
-    <h1>Аналитика рынка</h1>
+    <h1>Рынок</h1>
     <p class="sub">Журнал сигналов и справочник компаний: кто ищет людей, у кого есть или меняется программа лояльности, кто клиент конкурента, где назначаются руководители. Вкладка «Сейчас» показывает момент, вкладка «Динамика» показывает накопление и тренды.</p>
   </div>
   <div class="meta"><span class="chip">обновлено %s</span><span class="chip">данных за 14 дней: %d</span></div>

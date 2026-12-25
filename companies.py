@@ -101,34 +101,57 @@ def body(radar=None, up=""):
 
     rev = []
     for it in review[:60]:
+        ckey = it.get("company_key") or registry.key_for(it.get("company", ""))
         rev.append("<li>%s <span class=\"muted\">%s, %s, уверенность %.2f</span><br>%s<br>"
                    "<span class=\"muted\">%s</span></li>" % (
-                       company_link(it.get("company", ""), up, registry.key_for(it.get("company", ""))),
+                       company_link(it.get("company", ""), up, ckey),
                        esc(it.get("date", "")), esc(it.get("reason", "")),
                        float(it.get("confidence") or 0), esc(it.get("title", "")),
                        esc(it.get("origin", ""))))
     review_html = ""
     if rev:
         review_html = ("<section class=\"card\" style=\"margin-bottom:18px\"><h2>На проверке (%d)</h2>"
-                       "<p class=\"muted\">Слабые сигналы и новые компании. В отчёт идут только после подтверждения.</p>"
+                       "<p class=\"muted\">Слабые сигналы и новые компании. В отчёт идут только после подтверждения. "
+                       "Подтвердить или отклонить: <code>journal.py confirm/reject &lt;компания&gt;</code>.</p>"
                        "<ul class=\"review-list\">%s</ul></section>" % (len(review), "".join(rev)))
+
+    fb_rows = []
+    for r in outcomes.by_type():
+        fb_rows.append(
+            "<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d%%</td></tr>"
+            % (esc(r.get("type", "")), r.get("sent", 0), r.get("replied", 0),
+               r.get("refused", 0), r.get("rate", 0)))
+    fb_table = ""
+    if fb_rows:
+        fb_table = ("<div class=\"table-wrap\"><table class=\"cotable\"><thead><tr>"
+                    "<th>Тип сигнала</th><th>Написал</th><th>Ответили</th><th>Отказ</th><th>Отклик</th>"
+                    "</tr></thead><tbody>%s</tbody></table></div>" % "".join(fb_rows))
+    fb_html = ("<section class=\"card fb-card\" style=\"margin-bottom:18px\"><h2>Обратная связь</h2>"
+               "<p class=\"lead\">Диалогов: <b>%d</b> из %d касаний, отклик %d%%. "
+               "Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</section>"
+               % (out_sum.get("dialogs", 0), out_sum.get("contacted", 0),
+                  out_sum.get("response_rate", 0), out_sum.get("sent", 0),
+                  out_sum.get("replied", 0), out_sum.get("refused", 0), out_sum.get("later", 0),
+                  fb_table))
 
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Компании</span></div>
 <h1>Компании</h1>
 <p class="lead">Единый справочник: {total} компаний, {new} новых, {withev} с сигналами. Журнал: {events} событий. Касания: {osent} написал, {orep} ответили.</p>
+{fb}
 {review}
 <section class="card">
-  <h2>Весь справочник ({total})</h2>
+  <details class="co-all" open><summary>Весь справочник ({total})</summary>
   <p><input id="co-filter" class="co-filter" placeholder="Найти компанию" autocomplete="off"></p>
   <div class="table-wrap"><table class="cotable">
     <thead><tr><th>Компания</th><th>Сигналов</th><th>Последнее событие</th><th>Касание</th></tr></thead>
     <tbody>{rows}</tbody>
   </table></div>
+  </details>
 </section>""".format(
         up=up, total=len(entries), new=new_n, withev=with_ev,
         events=journal.load().get("count", len(journal.events())),
         osent=out_sum.get("sent", 0), orep=out_sum.get("replied", 0),
-        review=review_html, rows="".join(rows)) + """<script>
+        fb=fb_html, review=review_html, rows="".join(rows)) + """<script>
 (function(){
   var inp=document.getElementById('co-filter');
   if(!inp) return;
@@ -162,17 +185,18 @@ def detail(key, up="../"):
         if ev.get("person"):
             people = " · %s%s" % (esc(ev.get("person")), (", " + esc(ev.get("role"))) if ev.get("role") else "")
         kinds = ", ".join(ev.get("types") or []) or ev.get("type", "")
+        st_name = ev.get("review_status", "")
+        st_color = "green" if st_name == "подтверждено" else ("plain" if st_name == "отклонено" else "amber")
         items.append(
             "<li class=\"ev-item\"><div class=\"ev-top\"><span class=\"ev-date\">%s</span> %s %s</div>"
             "<div class=\"ev-title\">%s</div><div class=\"ev-text\">%s</div>"
-            "<div class=\"ev-meta\">%s · уверенность %.2f · %s · %s%s</div></li>" % (
+            "<div class=\"ev-meta\">%s · уверенность %.2f · %s · %s%s%s</div></li>" % (
                 esc(ev.get("date", "")), esc(kinds),
-                '<span class="badge %s">%s</span>' % (
-                    "green" if ev.get("review_status") == "подтверждено" else "amber",
-                    esc(ev.get("review_status", ""))),
+                '<span class="badge %s">%s</span>' % (st_color, esc(st_name)),
                 esc(ev.get("title", "")), esc(ev.get("text", ""))[:600],
                 links, float(ev.get("confidence") or 0), esc(ev.get("nature", "")),
-                esc(ev.get("origin", "")), people))
+                esc(ev.get("origin", "")), people,
+                ((" · " + esc(ev.get("review_note", ""))) if ev.get("review_note") else "")))
     hist = "<ul class=\"ev-list\">%s</ul>" % "".join(items) if items else "<p class=\"muted\">Событий пока нет.</p>"
     o = outcomes.get(k)
     outcome = ""
