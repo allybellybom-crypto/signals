@@ -1,0 +1,411 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""Страница аналитики: режимы Сейчас и Динамика по data/radar.json."""
+
+import json
+from html import escape
+
+ORIGIN = {
+    "report": ("в отчёте", "green"),
+    "excluded": ("отсеяно", "plain"),
+    "watch": ("наблюдение", "plain"),
+    "second_look": ("второй заход", "amber"),
+    "feed": ("лента", "plain"),
+}
+
+LOYALTY_STATUS = {
+    "изменение": ("запуск или изменение", "amber"),
+    "программа": ("программа", "green"),
+    "упоминание": ("упоминание", "plain"),
+}
+
+
+def e(v):
+    return escape("" if v is None else str(v), quote=True)
+
+
+def d(iso):
+    if not iso:
+        return "без даты"
+    return "%s.%s.%s" % (iso[8:10], iso[5:7], iso[0:4]) if len(iso) >= 10 else iso
+
+
+def dm(iso):
+    return "%s.%s" % (iso[8:10], iso[5:7]) if len(iso) >= 10 else iso
+
+
+def chip(gid, labels, colors):
+    label = labels.get(gid, gid)
+    color = colors.get(gid, "#8a857a")
+    return ('<span class="an-chip"><i style="background:%s"></i>%s</span>'
+            % (e(color), e(label)))
+
+
+def chips(ids, labels, colors):
+    return " ".join(chip(x, labels, colors) for x in (ids or []))
+
+
+def badge(text, color):
+    return '<span class="an-badge %s">%s</span>' % (e(color), e(text))
+
+
+def bar_rows(rows, labels, colors, unit="", show_total=False):
+    top = max([r["count"] for r in rows] or [1]) or 1
+    out = []
+    for r in rows:
+        pct = max(2, int(round(100.0 * r["count"] / top)))
+        color = colors.get(r["id"], "#8a857a") if r.get("id") else "#5a6b2f"
+        extra = ""
+        if show_total and r.get("total") is not None:
+            extra = ' <span class="an-muted">всего %d</span>' % r["total"]
+        out.append(
+            '<div class="an-grow"><span class="an-gl">%s%s</span>'
+            '<span class="an-gn">%d</span>'
+            '<span class="an-gbar"><span class="an-gfill" style="width:%d%%;background:%s"></span></span></div>'
+            % (e(r["label"]), extra, r["count"], pct, e(color)))
+    return '<div class="an-rows">%s</div>' % "".join(out)
+
+
+def loyalty_items(items, labels, colors, limit=None):
+    rows = items if limit is None else items[:limit]
+    out = []
+    for x in rows:
+        st, col = LOYALTY_STATUS.get(x.get("status", ""), ("упоминание", "plain"))
+        link = ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else ""
+        out.append(
+            '<div class="an-item"><div class="an-it-top"><b>%s</b> %s '
+            '<span class="an-muted">%s</span>%s</div>'
+            '<div class="an-quote" title="%s">%s</div></div>'
+            % (e(x["company"]), badge(st, col), e(d(x.get("date", ""))),
+               (' <span class="an-muted">%s</span>' % link) if link else "",
+               e(x.get("quote", "")), e(x.get("quote", ""))))
+    return "".join(out)
+
+
+def competitor_block(groups, labels, colors):
+    out = []
+    for g in groups:
+        items = g.get("items", [])
+        mentions = g.get("mentions", [])
+        head = ('<div class="an-vhead"><b>%s</b> <span class="an-muted">клиентов %d, упоминаний %d</span></div>'
+                % (e(g["vendor"]), g.get("clients", 0), g.get("total", 0)))
+        body = []
+        for x in items:
+            link = ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else ""
+            body.append('<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span>%s</div>'
+                        '<div class="an-quote" title="%s">%s</div></div>'
+                        % (e(x["company"]), e(d(x.get("date", ""))),
+                           (' <span class="an-muted">%s</span>' % link) if link else "",
+                           e(x.get("quote", "")), e(x.get("quote", ""))))
+        if not items:
+            for x in mentions[:4]:
+                body.append('<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span></div>'
+                            '<div class="an-quote">%s</div></div>'
+                            % (e(x["company"]), e(d(x.get("date", ""))), e(x.get("quote", ""))))
+            if not body:
+                body.append('<div class="an-empty">Подтверждённых клиентов и упоминаний в ленте пока нет.</div>')
+        out.append(head + "".join(body))
+    return "".join(out)
+
+
+def stack_chart(series, labels, colors, order):
+    dates = series.get("dates", [])
+    total = series.get("total", [])
+    by = series.get("by_type", {})
+    top = max(total or [1]) or 1
+    out = []
+    for i, dt in enumerate(dates):
+        segs = []
+        for gid in order:
+            arr = by.get(gid, [])
+            val = arr[i] if i < len(arr) else 0
+            if val:
+                h = 100.0 * val / top
+                segs.append('<span class="an-seg" style="height:%.1f%%;background:%s" title="%s, %s: %d"></span>'
+                            % (h, e(colors.get(gid, "#8a857a")), e(dm(dt)), e(labels.get(gid, gid)), val))
+        tip = "%s, всего %d" % (d(dt), total[i] if i < len(total) else 0)
+        out.append('<div class="an-barcol" title="%s">%s<span class="an-xlab">%s</span></div>'
+                   % (e(tip), "".join(segs), e(dm(dt))))
+        if i >= len(total):
+            continue
+    legend = " ".join(chip(g, labels, colors) for g in order if g != "other")
+    return '<div class="an-chart">%s</div><div class="an-legend">%s</div>' % ("".join(out), legend)
+
+
+def body(radar, up=""):
+    groups = radar.get("groups", [])
+    labels = {g["id"]: g.get("short") or g.get("label") for g in groups}
+    colors = radar.get("group_colors", {})
+    order = radar.get("group_order", [g["id"] for g in groups])
+    t = radar.get("totals", {})
+    hot = radar.get("hot", [])
+    loyalty = radar.get("loyalty", [])
+    groups_all = radar.get("competitor_groups", [])
+    events = radar.get("latest_events", [])
+    hiring = radar.get("hiring", [])
+    people = radar.get("people", [])
+    market = radar.get("market", [])
+    families = radar.get("role_families", [])
+    series = radar.get("series", {})
+    companies = radar.get("companies", [])
+
+    labels_full = {g["id"]: g.get("label", g["id"]) for g in groups}
+    labels_full["other"] = "Прочее"
+
+    # ------------------------------------------------------------ Сейчас
+    hot_rows = []
+    for x in hot:
+        st, col = ORIGIN.get("report", ("", "plain"))
+        status = x.get("status", "")
+        if status == "в отчёте":
+            st, col = "в отчёте", "green"
+        elif status == "второй заход":
+            st, col = "второй заход", "amber"
+        elif status == "наблюдение":
+            st, col = "наблюдение", "plain"
+        hist = []
+        for ev in x.get("recent_events", []):
+            hist.append('<li><span class="an-muted">%s</span> %s</li>'
+                        % (e(d(ev.get("date", "")) or "без даты"), e(ev.get("title", ""))))
+        links = " ".join('<a href="%s" target="_blank" rel="noopener">%s</a>'
+                         % (e(l["url"]), e(l.get("label") or "ссылка"))
+                         for l in x.get("links", []) if l.get("url"))
+        hot_rows.append(
+            '<details class="an-hotrow"><summary>'
+            '<span class="an-name">%s</span> %s '
+            '<span class="an-score">балл %d</span>'
+            '<span class="an-muted an-right">сигналов %d, %s</span></summary>'
+            '<div class="an-hist"><div class="an-hist-types">%s</div>'
+            '<ul>%s</ul>%s</div></details>'
+            % (e(x.get("company", "")), badge(st, col), x.get("hot_score", 0),
+               x.get("signal_count", 0), e(d(x.get("last_date", ""))),
+               chips([y["id"] for y in x.get("types", [])], labels_full, colors),
+               "".join(hist),
+               ('<div class="an-hist-links">%s</div>' % links) if links else ""))
+
+    feed_rows = []
+    for ev in events:
+        origin = ev.get("origin", "")
+        st, col = ORIGIN.get(origin, (origin or "событие", "plain"))
+        link = ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(ev["url"])) if ev.get("url") else ""
+        tlist = ev.get("types", [])
+        feed_rows.append(
+            '<div class="an-ev" data-types="%s">'
+            '<span class="dt">%s</span>'
+            '<div><div class="an-ev-head"><b>%s</b> %s %s %s</div>'
+            '<div class="an-ev-title">%s</div></div></div>'
+            % (e(",".join(tlist)), e(dm(ev.get("date", ""))), e(ev.get("company", "") or "рынок"),
+               badge(st, col), chips(tlist, labels_full, colors),
+               ('<span class="an-src">%s</span>' % link) if link else "",
+               e(ev.get("title", ""))))
+
+    filter_btns = ['<button class="on" data-afilter="all">Все</button>']
+    for gid in order:
+        if gid == "other":
+            continue
+        filter_btns.append('<button data-afilter="%s">%s</button>'
+                           % (e(gid), e(labels_full.get(gid, gid))))
+
+    now = """
+<div class="an-panel" data-apanel="now">
+  <div class="metrics an-metrics">
+    <div class="metric"><div class="k">Компаний в базе</div><div class="v">%d</div><div class="d">всего с историей %d</div></div>
+    <div class="metric"><div class="k">Активных сигналов</div><div class="v">%d</div><div class="d">за 14 дней %d, за 7 дней %d</div></div>
+    <div class="metric"><div class="k">Горячих компаний</div><div class="v">%d</div><div class="d">два и более независимых сигнала</div></div>
+    <div class="metric"><div class="k">Ищут людей</div><div class="v">%d</div><div class="d">вакансии CRM, CDP, лояльности за 14 дней</div></div>
+    <div class="metric"><div class="k">Программы лояльности</div><div class="v">%d</div><div class="d">программы, запуски, изменения, упоминания</div></div>
+    <div class="metric"><div class="k">Клиенты конкурентов</div><div class="v">%d</div><div class="d">подтверждённые клиенты Mindbox и других</div></div>
+  </div>
+
+  <div class="an-grid">
+    <div class="an-card an-hot-card">
+      <h3 class="an-h">Горячие компании</h3>
+      <p class="an-sub">Два и более независимых сигнала. Нажмите на компанию, чтобы раскрыть историю.</p>
+      %s
+    </div>
+    <div class="an-card">
+      <h3 class="an-h">Группы сигналов за 14 дней</h3>
+      <p class="an-sub">Сколько событий каждого типа попало в журнал.</p>
+      %s
+    </div>
+  </div>
+
+  <div class="an-grid">
+    <div class="an-card">
+      <h3 class="an-h">Программы лояльности</h3>
+      <p class="an-sub">Есть ли программа, запуски, изменения и упоминания. Повод для разговора о платформе и данных.</p>
+      %s
+      %s
+    </div>
+    <div class="an-card">
+      <h3 class="an-h">Клиенты конкурентов</h3>
+      <p class="an-sub">Подтверждённые клиенты вендоров: кейсы, вакансии с упоминанием стека, участие в эфирах.</p>
+      %s
+    </div>
+  </div>
+
+  <div class="an-grid">
+    <div class="an-card">
+      <h3 class="an-h">Кто ищет людей</h3>
+      <p class="an-sub">Вакансии по семьям ролей за 14 дней.</p>
+      %s
+      <h4 class="an-h4">Свежие вакансии</h4>
+      %s
+    </div>
+    <div class="an-card">
+      <h3 class="an-h">Кадровые изменения</h3>
+      <p class="an-sub">Назначения и переходы руководителей маркетинга, CRM и клиентского опыта.</p>
+      %s
+    </div>
+  </div>
+
+  <h2 class="sec">Лента сигналов <span class="hint">последние %d событий журнала</span></h2>
+  <div class="an-filters">%s</div>
+  <div class="an-feed">%s</div>
+</div>
+""" % (
+        t.get("companies", 0), t.get("companies_all", 0),
+        t.get("active_events", 0), t.get("events_14d", 0), t.get("events_7d", 0),
+        t.get("hot", 0), t.get("hiring", 0), t.get("loyalty", 0), t.get("competitor_clients", 0),
+        "".join(hot_rows) or '<div class="an-empty">Пока нет компаний с двумя сигналами.</div>',
+        bar_rows([{"id": g["id"], "label": g["label"], "count": g.get("count", 0), "total": g.get("total", 0)}
+                  for g in groups if g["id"] != "other"], labels_full, colors, show_total=True),
+        loyalty_items(loyalty[:12], labels_full, colors),
+        ('<details class="an-more"><summary>Показать все (%d)</summary>%s</details>'
+         % (len(loyalty), loyalty_items(loyalty[12:], labels_full, colors))) if len(loyalty) > 12 else "",
+        competitor_block(groups_all, labels_full, colors),
+        bar_rows([{"id": "", "label": x["family"], "count": x["count"]} for x in families], labels_full, colors),
+        "".join(
+            '<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span> %s</div>'
+            '<div class="an-quote" title="%s">%s</div></div>'
+            % (e(x.get("company", "")), e(d(x.get("date", ""))),
+               ('<a href="%s" target="_blank" rel="noopener">вакансия</a>' % e(x["url"])) if x.get("url") else "",
+               e(x.get("title", "")), e(x.get("title", "")))
+            for x in hiring[:8]) or '<div class="an-empty">Вакансий в ленте пока нет.</div>',
+        "".join(
+            '<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span> %s</div>'
+            '<div class="an-quote" title="%s">%s</div>'
+            '<div class="an-muted an-small">%s %s</div></div>'
+            % (e(x.get("company", "")), e(d(x.get("date", ""))),
+               ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else "",
+               e(x.get("title", "")), e(x.get("title", "")),
+               e(x.get("person", "") or "имя не найдено"), e(x.get("role", "")))
+            for x in people[:10]) or '<div class="an-empty">Кадровых изменений в ленте пока нет.</div>',
+        len(events), "".join(filter_btns), "".join(feed_rows) or '<div class="an-empty">Событий пока нет.</div>',
+    )
+
+    # ------------------------------------------------------------ Динамика
+    month_loyalty = {}
+    for x in loyalty:
+        m = (x.get("date") or "")[:7]
+        if m:
+            month_loyalty[m] = month_loyalty.get(m, 0) + 1
+    month_rows = [{"id": "", "label": m, "count": n} for m, n in sorted(month_loyalty.items())]
+
+    by_signals = sorted(companies, key=lambda x: (x.get("signal_count", 0), x.get("last_date", "")), reverse=True)[:20]
+    company_rows = []
+    for x in by_signals:
+        st = x.get("status", "")
+        col = "green" if st == "в отчёте" else ("amber" if st == "второй заход" else "plain")
+        company_rows.append(
+            '<tr><td><b>%s</b></td><td>%d</td><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>'
+            % (e(x.get("company", "")), x.get("signal_count", 0), x.get("lead_count", 0),
+               badge(st, col), e(d(x.get("last_date", ""))),
+               chips([y["id"] for y in x.get("types", [])[:4]], labels_full, colors)))
+
+    group_table = []
+    for g in groups:
+        if g["id"] == "other":
+            continue
+        group_table.append(
+            '<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td class="an-muted">%s</td></tr>'
+            % (chip(g["id"], labels_full, colors), g.get("count", 0), g.get("total", 0),
+               g.get("companies", 0), e(g.get("description", ""))))
+
+    comp_rows = []
+    for g in groups_all:
+        comp_rows.append('<tr><td><b>%s</b></td><td>%d</td><td>%d</td></tr>'
+                         % (e(g["vendor"]), g.get("clients", 0), g.get("total", 0)))
+
+    changes = [x for x in loyalty if x.get("status") in ("изменение", "программа")][:12]
+
+    trend = """
+<div class="an-panel" data-apanel="trend" hidden>
+  <div class="an-card">
+    <h3 class="an-h">Сигналы по датам</h3>
+    <p class="an-sub">Все события журнала с датой: адресаты отчётов, отсеянные кандидаты, наблюдение, второй заход и лента. Цвет сегмента показывает группу сигнала.</p>
+    %s
+  </div>
+
+  <div class="an-card">
+    <h3 class="an-h">Типы сигналов: за 14 дней и всего</h3>
+    <p class="an-sub">Что накапливается в базе и какие группы дают больше всего компаний.</p>
+    <table><thead><tr><th>Группа</th><th>14 дней</th><th>Всего</th><th>Компаний</th><th>Что отслеживаем</th></tr></thead>
+    <tbody>%s</tbody></table>
+  </div>
+
+  <div class="an-card">
+    <h3 class="an-h">Накопление компаний</h3>
+    <p class="an-sub">Топ по общему числу сигналов за весь период наблюдения. Показывает, где история уже длинная и с кем есть о чём говорить.</p>
+    <table><thead><tr><th>Компания</th><th>Сигналов</th><th>В отчётах</th><th>Статус</th><th>Последний</th><th>Типы</th></tr></thead>
+    <tbody>%s</tbody></table>
+  </div>
+
+  <div class="an-grid">
+    <div class="an-card">
+      <h3 class="an-h">Лояльность по месяцам</h3>
+      <p class="an-sub">Упоминания программ лояльности в журнале.</p>
+      %s
+      <h4 class="an-h4">Запуски и изменения</h4>
+      %s
+    </div>
+    <div class="an-card">
+      <h3 class="an-h">Конкуренты и их клиенты</h3>
+      <p class="an-sub">Сколько компаний подтверждены как клиенты вендора и сколько раз вендор упомянут в журнале.</p>
+      <table><thead><tr><th>Вендор</th><th>Клиентов</th><th>Упоминаний</th></tr></thead>
+      <tbody>%s</tbody></table>
+      <h4 class="an-h4">Рынок и регуляторика</h4>
+      %s
+    </div>
+  </div>
+
+  <div class="an-card">
+    <h3 class="an-h">Как считается журнал</h3>
+    <p class="an-sub">%s</p>
+    <p class="an-sub">%s</p>
+  </div>
+</div>
+""" % (
+        stack_chart(series, labels_full, colors, order),
+        "".join(group_table),
+        "".join(company_rows) or '<tr><td colspan="6" class="an-muted">Пока нет данных</td></tr>',
+        bar_rows(month_rows, labels_full, colors) if month_rows else '<div class="an-empty">Нет данных по месяцам.</div>',
+        loyalty_items(changes, labels_full, colors) if changes else '<div class="an-empty">Изменений пока нет.</div>',
+        "".join(comp_rows) or '<tr><td colspan="3" class="an-muted">Пока нет данных</td></tr>',
+        "".join(
+            '<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span> %s</div>'
+            '<div class="an-quote" title="%s">%s</div></div>'
+            % (e(x.get("company", "")), e(d(x.get("date", ""))),
+               ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else "",
+               e(x.get("title", "")), e(x.get("title", "")))
+            for x in market[:8]) or '<div class="an-empty">Пока нет событий.</div>',
+        e(radar.get("method", "")), e(radar.get("note", "")),
+    )
+
+    return """
+<div class="crumbs"><a href="%sindex.html">Сегодня</a><span class="sep">/</span><span>Аналитика</span></div>
+<div class="head">
+  <div>
+    <h1>Аналитика рынка</h1>
+    <p class="sub">Журнал сигналов и справочник компаний: кто ищет людей, у кого есть или меняется программа лояльности, кто клиент конкурента, где назначаются руководители. Вкладка «Сейчас» показывает момент, вкладка «Динамика» показывает накопление и тренды.</p>
+  </div>
+  <div class="meta"><span class="chip">обновлено %s</span><span class="chip">данных за 14 дней: %d</span></div>
+</div>
+
+<div class="an-tabs" role="tablist">
+  <button class="an-tab on" data-atab="now" role="tab">Сейчас</button>
+  <button class="an-tab" data-atab="trend" role="tab">Динамика</button>
+</div>
+%s
+%s
+""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), now, trend)

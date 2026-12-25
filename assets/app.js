@@ -91,4 +91,31 @@
       });
     });
   });
+
+  // analytics: tabs now / trend
+  var atabs = Array.prototype.slice.call(document.querySelectorAll(".an-tabs button"));
+  var apanels = Array.prototype.slice.call(document.querySelectorAll(".an-panel"));
+  atabs.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-atab");
+      atabs.forEach(function (b) { b.classList.toggle("on", b === btn); });
+      apanels.forEach(function (p) {
+        p.hidden = p.getAttribute("data-apanel") !== name;
+      });
+    });
+  });
+
+  // analytics: feed filter by signal group
+  var aevs = Array.prototype.slice.call(document.querySelectorAll(".an-ev"));
+  var abtns = Array.prototype.slice.call(document.querySelectorAll(".an-filters button"));
+  abtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      abtns.forEach(function (b) { b.classList.toggle("on", b === btn); });
+      var f = btn.getAttribute("data-afilter");
+      aevs.forEach(function (ev) {
+        var types = (ev.getAttribute("data-types") || "").split(",");
+        ev.hidden = !(f === "all" || types.indexOf(f) !== -1);
+      });
+    });
+  });
 })();

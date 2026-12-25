@@ -25,6 +25,10 @@ ROOT = Path(__file__).resolve().parent
 REPORTS = ROOT / "data" / "reports"
 WATCH = ROOT / "data" / "watch.json"
 SECOND = ROOT / "data" / "second_look.json"
+RADAR = ROOT / "data" / "radar.json"
+
+sys.path.insert(0, str(ROOT))
+import analytics
 
 WD = ["понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"]
 
@@ -98,6 +102,7 @@ def check_artifacts(reports, watch, second=None):
 def nav(up, active, wcount):
     items = [("index.html", "Сегодня"), ("watch.html", "За кем следить"),
              ("second-look.html", "Второй заход"),
+             ("analytics.html", "Аналитика"),
              ("sources.html", "Источники"), ("archive.html", "Архив")]
     out = []
     for href, label in items:
@@ -627,6 +632,13 @@ def main():
         sys.exit("нет данных в data/reports")
     watch = json.loads(WATCH.read_text(encoding="utf-8")) if WATCH.exists() else {"items": []}
     second = json.loads(SECOND.read_text(encoding="utf-8")) if SECOND.exists() else {"analyses": []}
+    try:
+        sys.path.insert(0, str(ROOT.parent / "scripts"))
+        import radar as radar_mod
+        radar_mod.build()
+    except Exception as ex:
+        print("radar: обновление не удалось, беру прежний radar.json:", ex)
+    radar = json.loads(RADAR.read_text(encoding="utf-8")) if RADAR.exists() else {}
 
     bad = check_artifacts(reports, watch, second)
     if bad and not force:
@@ -669,6 +681,11 @@ def main():
         page("", "second-look", wcount, "Второй заход", second_look_body(second, reports, ""),
              "Кандидаты, которые не попали в отчёт за неделю: что в них интересного и какой есть другой заход."),
         encoding="utf-8")
+    if radar:
+        (ROOT / "analytics.html").write_text(
+            page("", "analytics", wcount, "Аналитика рынка", analytics.body(radar, ""),
+                 "Журнал сигналов и справочник компаний: сейчас и в динамике."),
+            encoding="utf-8")
     (ROOT / "sources.html").write_text(
         page("", "sources", wcount, "Источники и дыры", sources_body(latest, ""),
              "Состояние источников и дыры покрытия в прогоне."),
@@ -678,7 +695,7 @@ def main():
              "Архив отчётов по датам."),
         encoding="utf-8")
 
-    print("собрано: index.html, %d страниц дней, %d карточек, watch, second-look, sources, archive"
+    print("собрано: index.html, %d страниц дней, %d карточек, watch, second-look, analytics, sources, archive"
           % (len(reports), sum(len(r.get("addressees", [])) for r in reports)))
 
 
