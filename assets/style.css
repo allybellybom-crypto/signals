@@ -519,3 +519,17 @@ h1 a.h1link:hover{color:var(--blue)}
   .lm-grid,.lm-detail,.lm-mini-links,.lm-related-links{grid-template-columns:1fr}
   .lm-mini-head{flex-direction:column;gap:8px}
 }
+
+/* 25.12: меню из пяти разделов, подменю и вкладки «Компаний» */
+.subnav{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.subnav a{font-size:13px;padding:6px 13px;border:1px solid var(--line,#e5e7eb);border-radius:999px;text-decoration:none;color:#4f4c46;background:#fbf9f4}
+.subnav a.on{background:#2f2b24;color:#fff;border-color:#2f2b24}
+.subnav .count{font-size:11px;color:var(--muted,#6b7280);margin-left:6px}
+.subnav a.on .count{color:#c9c4b8}
+.co-tools{margin:4px 0 12px}
+.co-tools .co-filter{width:100%;max-width:520px;padding:9px 12px;font-size:14px;border:1px solid var(--line,#ddd);border-radius:8px;background:#fff}
+.co-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px;border-bottom:1px solid var(--line,#e5e7eb)}
+.co-tabs button{appearance:none;background:none;border:none;border-bottom:2px solid transparent;padding:9px 12px;font-size:14px;color:var(--muted,#6b7280);cursor:pointer}
+.co-tabs button.on{color:#1f1c17;border-bottom-color:#2f2b24;font-weight:600}
+.cotab-panel[hidden]{display:none}
+.cotab-panel .att-grid{margin-top:4px}

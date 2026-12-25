@@ -113,22 +113,43 @@ def check_artifacts(reports, watch, second=None):
 
 # ---------------------------------------------------------------- shell
 
+NAV_GROUP = {"second-look": "companies", "watch": "analytics", "sources": "archive"}
+
+
 def nav(up, active, wcount):
-    items = [("index.html", "Сегодня"), ("analytics.html", "Рынок"),
-             ("companies.html", "Компании"),
-             ("lmcraft.html", "LMCraft"),
-             ("second-look.html", "Второй заход"),
-             ("watch.html", "За кем следить"),
-             ("sources.html", "Источники"), ("archive.html", "Архив")]
+    items = [("index.html", "Сегодня"), ("companies.html", "Компании"),
+             ("analytics.html", "Рынок"), ("lmcraft.html", "LMCraft"),
+             ("archive.html", "Архив")]
+    group = NAV_GROUP.get(active, active)
     out = []
     for href, label in items:
-        on = " on" if href.split(".")[0] == active else ""
+        on = " on" if href.split(".")[0] == group else ""
+        out.append('<a class="%s" href="%s%s">%s</a>'
+                   % (on.strip(), up, href, e(label)))
+    return "".join(out)
+
+
+def subnav(up, active, wcount):
+    if active in ("companies", "second-look"):
+        links = [("companies.html", "Справочник", "companies"),
+                 ("second-look.html", "Второй заход", "second-look")]
+    elif active in ("analytics", "watch"):
+        links = [("analytics.html", "Рынок", "analytics"),
+                 ("watch.html", "За кем следить", "watch")]
+    elif active in ("archive", "sources"):
+        links = [("archive.html", "Архив", "archive"),
+                 ("sources.html", "Источники", "sources")]
+    else:
+        return ""
+    out = []
+    for href, label, key in links:
+        on = " on" if key == active else ""
         count = ""
-        if href == "watch.html":
+        if key == "watch":
             count = '<span class="count">%d</span>' % wcount
         out.append('<a class="%s" href="%s%s">%s%s</a>'
                    % (on.strip(), up, href, e(label), count))
-    return "".join(out)
+    return '<div class="subnav">%s</div>' % "".join(out)
 
 
 def page(up, active, wcount, title, body, desc):
@@ -144,6 +165,7 @@ def page(up, active, wcount, title, body, desc):
   <nav>{nav}</nav>
 </div></header>
 <div class="wrap">
+{subnav}
 {body}
 <footer>
   Сбор: RSS СМИ, публичные Telegram-каналы, hh.ru, техдетект сайтов. Отчёт выходит по будням в 08:30.<br>
@@ -153,7 +175,8 @@ def page(up, active, wcount, title, body, desc):
 {snapshot}
 <script src="{up}assets/app.js"></script>
 </body></html>
-""".format(title=e(title), desc=e(desc), up=up, nav=nav(up, active, wcount), body=body,
+""".format(title=e(title), desc=e(desc), up=up, nav=nav(up, active, wcount),
+           subnav=subnav(up, active, wcount), body=body,
            snapshot=companies.snapshot_script())
 
 
@@ -259,7 +282,6 @@ def day_body(rep, reports, up, permalink):
   </div>
 </div>
 {changes}
-{lm_mini}
 <h2 class="sec">Кому писать<span class="hint">откройте строку, внутри письмо и контакты</span></h2>
 <div class="rows">{rows}</div>
 <details class="run-more"><summary>Цифры и источники</summary>
@@ -270,7 +292,7 @@ def day_body(rep, reports, up, permalink):
 <p class="note">Постоянная ссылка на этот день: <a href="{permalink}">{permalink}</a></p>""".format(
         up=up, date=e(human_date(rep["date"])),
         h1=e("%s, %s" % (human_date(rep["date"]), WD[d.weekday()])),
-        sub=e(sub), changes=changes, lm_mini=lmcraft.mini(up), chips=chips, strip=source_strip(rep, up),
+        sub=e(sub), changes=changes, chips=chips, strip=source_strip(rep, up),
         metrics=metrics(rep), rows=rows, excluded=excluded_block(rep), pager=pager,
         permalink=e(permalink),
     )
@@ -455,7 +477,7 @@ def watch_body(watch, up):
     types = [("all", "все")] + [(k, v) for k, v in WTYPES.items()]
     buttons = "".join('<button class="%s" data-wfilter="%s">%s</button>'
                       % ("on" if k == "all" else "", k, e(lbl)) for k, lbl in types)
-    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>За кем следить</span></div>
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}analytics.html">Рынок</a><span class="sep">/</span><span>За кем следить</span></div>
 <div class="head"><div>
   <h1>За кем следить</h1>
   <p class="sub">{note}</p>
@@ -483,20 +505,18 @@ def sources_body(rep, up):
         for s in st)
     gaps = "".join('<div class="gap"><span class="tag">дыра</span><div>%s</div></div>' % e(g)
                    for g in rep.get("gaps", []))
-    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Источники</span></div>
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}archive.html">Архив</a><span class="sep">/</span><span>Источники</span></div>
 <div class="head"><div>
   <h1>Источники и дыры</h1>
   <p class="sub">Что отдало данные в прогоне {date}, что отдало частично и почему. Счётчики берутся из самого прогона, не из памяти.</p>
 </div></div>
 <h2 class="sec">Состояние источников</h2>
-{lm_mini}
 <table><thead><tr><th>Источник</th><th>Статус</th><th>Комментарий</th></tr></thead>
 <tbody>{rows}</tbody></table>
 <h2 class="sec">Дыры покрытия</h2>
 <div class="gap-list">{gaps}</div>
 <p class="note">Как устроен сбор: RSS СМИ, публичные Telegram-каналы, вакансии hh.ru через HTML, техдетект сайтов на ESP и рекомендательные блоки. Тендеры в контур не входят.</p>""".format(
-        up=up, date=e(human_date(rep["date"])), rows=rows, gaps=gaps or '<p class="note">Дыр нет.</p>',
-        lm_mini=lmcraft.mini(up, ["kassir", "magnit", "lemana"], "LMCraft: компании с сигналами", "Кассир, Магнит и Лемана ПРО: что видно в их публичных сигналах и какая гипотеза по внутреннему контуру ИИ."))
+        up=up, date=e(human_date(rep["date"])), rows=rows, gaps=gaps or '<p class="note">Дыр нет.</p>')
 
 
 DECISION = {
@@ -638,13 +658,12 @@ def second_look_body(second, reports, up):
     if rest:
         more = ('<details class="sl-more"><summary>Показать остальные карточки (%d)</summary>%s</details>'
                 % (len(cards) - 10, rest))
-    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Второй заход</span></div>
+    return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}companies.html">Компании</a><span class="sep">/</span><span>Второй заход</span></div>
 <div class="head"><div>
   <h1>Второй заход</h1>
   <p class="sub">{lead}</p>
   <div class="chips">{chips}</div>
 </div></div>
-{lm_mini}
 <div class="secondbox">
   <div class="sl-filters">{buttons}</div>
   {cards}
@@ -653,7 +672,6 @@ def second_look_body(second, reports, up):
 <p class="note">Обновлено {updated}. Сюда автоматически попадает всё из поля excluded дневных отчётов за текущую неделю. Разбор и альтернативный заход хранятся в <code>data/second_look.json</code>. Если разбора ещё нет, карточка появится с пометкой.</p>
 </details>""".format(
         up=up, lead=e(lead), chips="".join(chips),
-        lm_mini=lmcraft.mini(up, ["kassir", "magnit", "vtb"], "Не подошёл под CDP? Проверьте LMCraft", "Кассир, Магнит и ВТБ: реальные сигналы про ИИ внутри компании, а не про клиентскую базу."),
         buttons="".join(fbuttons),
         cards=(primary + more) or '<p class="note">За эту неделю записей нет.</p>',
         updated=e(second.get("updated", "")),

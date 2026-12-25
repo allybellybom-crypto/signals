@@ -12,7 +12,6 @@ sys.path.insert(0, str(BASE / "scripts"))
 import registry  # noqa: E402
 import journal  # noqa: E402
 import outcomes  # noqa: E402
-import lmcraft  # noqa: E402
 
 TYPE_INFO = {
     "hiring": ("f", "вакансия", "вакансии", "вакансий"),
@@ -327,6 +326,92 @@ def contacts_html(c):
     return "<ul class=\"plainlist\">%s</ul>" % "".join(rows) if rows else "<p class=\"muted\">Контакты не собраны.</p>"
 
 
+_REPORT_CONTACTS = None
+
+
+def _contact_weight(c):
+    c = c or {}
+    n = 0
+    for p in c.get("people") or []:
+        n += sum(1 for ch in p.get("channels") or [] if ch.get("type") != "none" and ch.get("value"))
+    n += sum(1 for ch in c.get("company") or [] if ch.get("type") != "none" and ch.get("value"))
+    return n
+
+
+def _report_contacts():
+    """Последние найденные контакты по компании из карточек сделок."""
+    global _REPORT_CONTACTS
+    if _REPORT_CONTACTS is not None:
+        return _REPORT_CONTACTS
+    m = {}
+    for p in sorted((ROOT / "data" / "reports").glob("*.json")):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        date = d.get("date") or p.stem
+        for a in d.get("addressees") or []:
+            c = a.get("contacts") or {}
+            w = _contact_weight(c)
+            if not w:
+                continue
+            k = registry.key_for(a.get("company", ""))
+            if not k:
+                continue
+            prev = m.get(k)
+            key = (date, p.name, a.get("id", ""))
+            if not prev or key >= prev["key"]:
+                m[k] = {"key": key, "date": date, "aid": a.get("id", ""), "contacts": c}
+    _REPORT_CONTACTS = m
+    return m
+
+
+def _chans_html(items):
+    out = []
+    for ch in items:
+        t = ch.get("type", "")
+        label = esc(ch.get("label", ""))
+        value = esc(ch.get("value", ""))
+        if t == "none":
+            out.append('<span class="chan none"><span class="k">%s</span> %s</span>' % (label, value))
+            continue
+        href = ch.get("href") or "#"
+        ext = "" if href.startswith("mailto:") or href.startswith("tel:") else ' target="_blank" rel="noopener"'
+        copy = ""
+        if t in ("email", "phone"):
+            copy = ('<button class="ccopy" type="button" data-copy="%s">копировать</button>'
+                    % esc(ch.get("value", "")))
+        out.append('<span class="chan %s"><span class="k">%s</span>'
+                   '<a href="%s"%s>%s</a>%s</span>'
+                   % (esc(t), label, esc(href), ext, value, copy))
+    return "".join(out)
+
+
+def _report_contacts_html(key, up=""):
+    m = _report_contacts()
+    rec = m.get(key)
+    if not rec:
+        return ""
+    c = rec.get("contacts") or {}
+    people = c.get("people") or []
+    company = c.get("company") or []
+    rows = []
+    for p in people:
+        mark = "<em>основной</em>" if p.get("primary") else ""
+        rows.append('<div class="cperson"><div class="cname"><b>%s</b> <span>%s</span>%s</div>'
+                    '<div class="chans">%s</div></div>'
+                    % (esc(p.get("name", "")), esc(p.get("role", "")), mark,
+                       _chans_html(p.get("channels") or [])))
+    if company:
+        rows.append('<div class="cperson org"><div class="cname"><b>Корпоративные каналы</b></div>'
+                    '<div class="chans">%s</div></div>' % _chans_html(company))
+    note = c.get("note")
+    note_html = '<p class="note">%s</p>' % esc(note) if note else ""
+    link = '<p class="note">Контакты из последнего отчёта. Открыть <a href="%sd/%s-%s.html">карточку сделки за %s</a>.</p>' % (
+        up, esc(rec.get("date", "")), esc(rec.get("aid", "")), esc(_pretty_date(rec.get("date", ""))))
+    return '<div class="contacts">%s%s%s</div>' % ("".join(rows), note_html, link)
+
+
 # ---------------------------------------------------------------- справочник
 
 def body(radar=None, up=""):
@@ -334,9 +419,10 @@ def body(radar=None, up=""):
     entries = d.get("companies", [])
     evmap = _events_by_company()
     review = journal.review_items()
-    out_sum = outcomes.summary()
     new_n = sum(1 for e in entries if e.get("status") == "new")
     with_ev = sum(1 for e in entries if evmap.get(e["key"]))
+    contact_map = _report_contacts()
+    with_contacts = sum(1 for e in entries if e["key"] in contact_map)
 
     rows = []
     for e in sorted(entries, key=lambda x: x["name"].lower()):
@@ -382,60 +468,50 @@ def body(radar=None, up=""):
                        esc(it.get("origin", ""))))
     review_html = ""
     if rev:
-        review_html = ("<details class=\"card review-card\"><summary>На проверке (%d)</summary>"
-                       "<p class=\"muted\">Слабые сигналы и новые компании. В отчёт идут только после подтверждения. "
+        review_html = ("<p class=\"muted\">Слабые сигналы и новые компании. В отчёт идут только после подтверждения. "
                        "Подтвердить или отклонить: <code>journal.py confirm/reject &lt;компания&gt;</code>.</p>"
-                       "<ul class=\"review-list\">%s</ul></details>" % (len(review), "".join(rev)))
-
-    fb_rows = []
-    for r in outcomes.by_type():
-        fb_rows.append(
-            "<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d%%</td></tr>"
-            % (esc(r.get("type", "")), r.get("sent", 0), r.get("replied", 0),
-               r.get("refused", 0), r.get("rate", 0)))
-    fb_table = ""
-    if fb_rows:
-        fb_table = ("<div class=\"table-wrap\"><table class=\"cotable\"><thead><tr>"
-                    "<th>Тип сигнала</th><th>Написал</th><th>Ответили</th><th>Отказ</th><th>Отклик</th>"
-                    "</tr></thead><tbody>%s</tbody></table></div>" % "".join(fb_rows))
-    fb_html = ("<details class=\"card fb-card\"><summary>Обратная связь: диалогов %d из %d касаний</summary>"
-               "<p class=\"lead\">Отклик %d%%. Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</details>"
-               % (out_sum.get("dialogs", 0), out_sum.get("contacted", 0),
-                  out_sum.get("response_rate", 0), out_sum.get("sent", 0),
-                  out_sum.get("replied", 0), out_sum.get("refused", 0), out_sum.get("later", 0),
-                  fb_table))
+                       "<ul class=\"review-list\">%s</ul>" % "".join(rev))
+    else:
+        review_html = '<p class="muted">Очередь проверки пуста.</p>'
 
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Компании</span></div>
-<h1>Компании</h1>
-<p class="sub">В базе {total} компаний, у {withev} есть история сигналов. Ниже сначала свежие поводы, полный справочник и служебные разделы спрятаны под раскрытие.</p>
-{changes}
-<h2 class="sec">Свежие поводы<span class="hint">по последнему сигналу</span></h2>
-{att}
-{lm}
-{review}
-{fb}
-<details class="card co-all">
-  <summary>Весь справочник ({total})</summary>
-  <p><input id="co-filter" class="co-filter" placeholder="Найти компанию" autocomplete="off"></p>
+<div class="head">
+  <div><h1>Компании</h1>
+  <p class="sub">В базе {total} компаний, у {withev} есть история сигналов, по {withcontacts} есть контакты из отчётов. Поиск по названию, свежие поводы и очередь на проверку. Сигналы внутреннего контура ИИ смотрите в разделе <a href="{up}lmcraft.html">LMCraft</a>.</p></div>
+  <div class="meta"><span class="chip">новых: {new}</span><span class="chip">с контактами: {withcontacts}</span></div>
+</div>
+<div class="co-tools"><input id="co-filter" class="co-filter" placeholder="Найти компанию" autocomplete="off"></div>
+<div class="co-tabs" role="tablist">
+  <button class="on" data-cotab="dir" role="tab">Справочник ({total})</button>
+  <button data-cotab="fresh" role="tab">Свежие поводы ({recentn})</button>
+  <button data-cotab="review" role="tab">На проверке ({reviewn})</button>
+</div>
+<div class="cotab-panel" data-copanel="dir">
   <div class="table-wrap"><table class="cotable">
     <thead><tr><th>Компания</th><th>Сигналов</th><th>Последнее событие</th><th>Касание</th></tr></thead>
     <tbody>{rows}</tbody>
   </table></div>
-</details>""".format(
-        up=up, total=len(entries), new=new_n, withev=with_ev,
-        events=journal.load().get("count", len(journal.events())),
-        osent=out_sum.get("sent", 0), orep=out_sum.get("replied", 0),
-        changes=change_panel(up), att=att_html, lm=lmcraft.mini(up, ["kassir", "magnit", "lemana"], "LMCraft: компании с сигналами", "Кассир, Магнит и Лемана ПРО: публичные сигналы внутреннего контура ИИ и разбор с гипотезой."), fb=fb_html, review=review_html, rows="".join(rows)) + """<script>
+</div>
+<div class="cotab-panel" data-copanel="fresh" hidden>{att}</div>
+<div class="cotab-panel" data-copanel="review" hidden>{review}</div>""".format(
+        up=up, total=len(entries), new=new_n, withev=with_ev, withcontacts=with_contacts,
+        recentn=len(recent), reviewn=len(review),
+        att=att_html, review=review_html, rows="".join(rows)) + """<script>
 (function(){
+  var btns=[].slice.call(document.querySelectorAll('[data-cotab]'));
+  var panels=[].slice.call(document.querySelectorAll('[data-copanel]'));
+  function show(name){
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-cotab')===name);});
+    panels.forEach(function(p){p.hidden=p.getAttribute('data-copanel')!==name;});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-cotab'));});});
   var inp=document.getElementById('co-filter');
-  if(!inp) return;
-  inp.addEventListener('input',function(){
+  if(inp) inp.addEventListener('input',function(){
     var q=inp.value.trim().toLowerCase();
-    var det=inp.closest('details');
-    document.querySelectorAll('.cotable tbody tr').forEach(function(tr){
+    if(q) show('dir');
+    [].forEach.call(document.querySelectorAll('.cotable tbody tr'),function(tr){
       var ok=(!q||(tr.getAttribute('data-co')||'').indexOf(q)>=0);
       tr.style.display=ok?'':'none';
-      if(q && ok && det) det.open=true;
     });
   });
 })();
@@ -531,10 +607,10 @@ def detail(key, up="../"):
                       _pretty_date(last_date)))
     else:
         summary = "Сигналов пока нет. Компания есть в справочнике."
+    contacts = _report_contacts_html(k, up) or contacts_html(e.get("contacts"))
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}companies.html">Компании</a><span class="sep">/</span><span>{name}</span></div>
 <div class="head"><div><h1>{name}</h1><p class="sub">{summary}</p><div class="chips">{types}</div></div><div class="meta">{st} {ob}</div></div>
 {outcome}
-{lm}
 <div class="co-grid">
   <section class="card co-contacts"><h2>Контакты</h2>{contacts}</section>
   <details class="card co-tech"><summary>Служебные данные</summary>
@@ -544,6 +620,5 @@ def detail(key, up="../"):
 <h2 class="sec">История сигналов ({n})</h2>
 {hist}""".format(
         up=up, name=esc(e["name"]), summary=esc(summary), types=_type_labels(evs),
-        lm=lmcraft.mini(up, ["kassir", "magnit", "vtb"], "LMCraft: компании с сигналами", "Если у компании виден внутренний контур ИИ, ищите гипотезу и контакты в разборах Кассира, Магнита и ВТБ."),
         aliases=esc(aliases), srcs=esc(srcs), st=st, ob=outcome_badge(k), outcome=outcome,
-        contacts=contacts_html(e.get("contacts")), n=len(evs), hist=hist)
+        contacts=contacts, n=len(evs), hist=hist)

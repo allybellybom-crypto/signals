@@ -7,8 +7,6 @@ import sys
 from html import escape
 from pathlib import Path
 
-import lmcraft
-
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE / "scripts"))
 try:
@@ -158,7 +156,6 @@ def body(radar, up=""):
     market = radar.get("market", [])
     families = radar.get("role_families", [])
     series = radar.get("series", {})
-    companies = radar.get("companies", [])
 
     labels_full = {g["id"]: g.get("label", g["id"]) for g in groups}
     labels_full["other"] = "Прочее"
@@ -221,24 +218,25 @@ def body(radar, up=""):
     if outcomes_mod:
         try:
             fs = outcomes_mod.summary()
-            frows = []
-            for r in outcomes_mod.by_type():
-                frows.append("<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d%%</td></tr>"
-                             % (e(r.get("type", "")), r.get("sent", 0), r.get("replied", 0),
-                                r.get("refused", 0), r.get("rate", 0)))
-            ftable = ""
-            if frows:
-                ftable = ("<table><thead><tr><th>Тип сигнала</th><th>Написал</th><th>Ответили</th>"
-                          "<th>Отказ</th><th>Отклик</th></tr></thead><tbody>%s</tbody></table>"
-                          % "".join(frows))
-            feedback = ('<div class="an-card" style="margin-top:14px"><h3 class="an-h">Обратная связь</h3>'
-                        '<p class="an-sub">Сколько касаний дали диалог. Отметки ставятся вручную: '
-                        '<code>outcomes.py set &lt;компания&gt; &lt;sent|replied|refused|later&gt;</code>.</p>'
-                        '<p class="an-sub"><b>Диалогов: %d</b> из %d касаний, отклик %d%%. '
-                        'Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</div>'
-                        % (fs.get("dialogs", 0), fs.get("contacted", 0), fs.get("response_rate", 0),
-                           fs.get("sent", 0), fs.get("replied", 0), fs.get("refused", 0),
-                           fs.get("later", 0), ftable))
+            if fs.get("contacted", 0):
+                frows = []
+                for r in outcomes_mod.by_type():
+                    frows.append("<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d%%</td></tr>"
+                                 % (e(r.get("type", "")), r.get("sent", 0), r.get("replied", 0),
+                                    r.get("refused", 0), r.get("rate", 0)))
+                ftable = ""
+                if frows:
+                    ftable = ("<table><thead><tr><th>Тип сигнала</th><th>Написал</th><th>Ответили</th>"
+                              "<th>Отказ</th><th>Отклик</th></tr></thead><tbody>%s</tbody></table>"
+                              % "".join(frows))
+                feedback = ('<div class="an-card" style="margin-top:14px"><h3 class="an-h">Обратная связь</h3>'
+                            '<p class="an-sub">Сколько касаний дали диалог. Отметки ставятся вручную: '
+                            '<code>outcomes.py set &lt;компания&gt; &lt;sent|replied|refused|later&gt;</code>.</p>'
+                            '<p class="an-sub"><b>Диалогов: %d</b> из %d касаний, отклик %d%%. '
+                            'Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</div>'
+                            % (fs.get("dialogs", 0), fs.get("contacted", 0), fs.get("response_rate", 0),
+                               fs.get("sent", 0), fs.get("replied", 0), fs.get("refused", 0),
+                               fs.get("later", 0), ftable))
         except Exception:
             feedback = ""
 
@@ -294,10 +292,7 @@ def body(radar, up=""):
         sec("Кадровые изменения", len(people), people_block),
         sec("Лента сигналов", len(events), '<div class="an-filters">%s</div>%s' % ("".join(filter_btns), feed_block), opened=True),
     ])
-    fb_block = ""
-    if feedback:
-        fb_block = ('<details class="an-sec"><summary><span class="an-sec-t">Обратная связь</span>'
-                    '<span class="an-cnt">отметки</span></summary><div class="an-sec-b">%s</div></details>' % feedback)
+    fb_block = feedback
 
     now = """
 <div class="an-panel" data-apanel="now">
@@ -342,17 +337,7 @@ def body(radar, up=""):
             month_loyalty[m] = month_loyalty.get(m, 0) + 1
     month_rows = [{"id": "", "label": m, "count": n} for m, n in sorted(month_loyalty.items())]
 
-    by_signals = sorted(companies, key=lambda x: (x.get("signal_count", 0), x.get("last_date", "")), reverse=True)
-    def _crow(x):
-        st = x.get("status", "")
-        col = "green" if st == "в отчёте" else ("amber" if st == "второй заход" else "plain")
-        return ('<tr><td><b>%s</b></td><td>%d</td><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>'
-                % (e(x.get("company", "")), x.get("signal_count", 0), x.get("lead_count", 0),
-                   badge(st, col), e(d(x.get("last_date", ""))),
-                   chips([y["id"] for y in x.get("types", [])[:4]], labels_full, colors)))
-    company_rows = [_crow(x) for x in by_signals[:20]]
-    company_all_rows = [_crow(x) for x in by_signals]
-
+    by_signals = None
     group_table = []
     for g in groups:
         if g["id"] == "other":
@@ -384,16 +369,6 @@ def body(radar, up=""):
     <tbody>%s</tbody></table>
   </div>
 
-  <div class="an-card">
-    <h3 class="an-h">Накопление компаний</h3>
-    <p class="an-sub">Топ по общему числу сигналов за весь период наблюдения. Показывает, где история уже длинная и с кем есть о чём говорить.</p>
-    <table><thead><tr><th>Компания</th><th>Сигналов</th><th>В отчётах</th><th>Статус</th><th>Последний</th><th>Типы</th></tr></thead>
-    <tbody>%s</tbody></table>
-    <details class="an-more"><summary>Весь справочник компаний (%d)</summary>
-    <table><thead><tr><th>Компания</th><th>Сигналов</th><th>В отчётах</th><th>Статус</th><th>Последний</th><th>Типы</th></tr></thead>
-    <tbody>%s</tbody></table></details>
-  </div>
-
   <div class="an-grid">
     <div class="an-card">
       <h3 class="an-h">Лояльность по месяцам</h3>
@@ -421,8 +396,6 @@ def body(radar, up=""):
 """ % (
         stack_chart(series, labels_full, colors, order),
         "".join(group_table),
-        "".join(company_rows) or '<tr><td colspan="6" class="an-muted">Пока нет данных</td></tr>',
-        len(companies), "".join(company_all_rows) or '<tr><td colspan="6" class="an-muted">Пока нет данных</td></tr>',
         bar_rows(month_rows, labels_full, colors) if month_rows else '<div class="an-empty">Нет данных по месяцам.</div>',
         loyalty_items(changes, labels_full, colors) if changes else '<div class="an-empty">Изменений пока нет.</div>',
         "".join(comp_rows) or '<tr><td colspan="3" class="an-muted">Пока нет данных</td></tr>',
@@ -441,7 +414,7 @@ def body(radar, up=""):
 <div class="head">
   <div>
     <h1>Рынок</h1>
-    <p class="sub">Кто ищет людей, у кого меняется программа лояльности, кто клиент конкурента, где назначаются руководители. Вкладка «Сейчас» показывает момент, вкладка «Динамика» показывает накопление и тренды.</p>
+    <p class="sub">Кто ищет людей, у кого меняется программа лояльности, кто клиент конкурента, где назначаются руководители. Вкладка «Сейчас» показывает момент, вкладка «Динамика» показывает тренды. Справочник компаний живёт в разделе «Компании».</p>
   </div>
   <div class="meta"><span class="chip">обновлено %s</span><span class="chip">данных за 14 дней: %d</span></div>
 </div>
@@ -453,4 +426,4 @@ def body(radar, up=""):
 </div>
 %s
 %s
-""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), lmcraft.mini(up, ["kassir", "magnit", "vtb"], "LMCraft: компании с сигналами", "Кассир, Магнит и ВТБ: публичные сигналы внутреннего контура ИИ, гипотеза и контакты."), now, trend)
+""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), "", now, trend)
