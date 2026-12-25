@@ -40,6 +40,23 @@ TYPE_RU = {
 _SNAP = None
 _PUB = None
 _DEALS = None
+_LM = None
+
+
+def _lm_multi():
+    global _LM
+    if _LM is None:
+        _LM = {}
+        try:
+            data = json.loads((ROOT / "data" / "lmcraft.json").read_text(encoding="utf-8"))
+            for c in data.get("cards", []):
+                key = c.get("company_key")
+                text = c.get("multisignal")
+                if key and text:
+                    _LM[key] = text
+        except Exception:
+            pass
+    return _LM
 
 
 def esc(s):
@@ -828,13 +845,20 @@ def detail(key, up="../"):
     if top_deal and top_deal.get("aid"):
         deal_link = '<a class="co-deal-link" href="%sd/%s-%s.html">Карточка сделки</a>' % (
             up, esc(top_deal["report_date"]), esc(top_deal["aid"]))
+    multi = ""
+    lm_text = _lm_multi().get(k)
+    if lm_text:
+        multi = (
+            '<div class="co-hyp co-multi"><div class="co-insight-label">Мультисигнал</div>'
+            '<p>%s</p></div>'
+        ) % esc(lm_text)
     insight = (
         '<section class="co-insight">'
         '<div class="co-insight-label">Что говорят сигналы</div>'
         '<p class="co-insight-text">%s</p>'
         '<div class="co-hyp"><div class="co-insight-label">Гипотеза</div>'
-        '<p>%s</p></div>%s</section>'
-    ) % (esc(conclusion), esc(hypothesis), deal_link)
+        '<p>%s</p></div>%s%s</section>'
+    ) % (esc(conclusion), esc(hypothesis), multi, deal_link)
 
     items = [_detail_event(ev, k, up) for ev in evs]
     hist = '<div class="ev-list">%s</div>' % "".join(items) if items else '<p class="co-empty">Публичных сигналов пока нет.</p>'

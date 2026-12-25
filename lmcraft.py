@@ -14,25 +14,8 @@ def load():
     return json.loads(DATA.read_text(encoding="utf-8"))
 
 
-def _owners():
-    p = ROOT.parent / "state" / "contours.json"
-    try:
-        return json.loads(p.read_text(encoding="utf-8")).get("companies", {})
-    except Exception:
-        return {}
-
-
 def _cards(data):
-    owners = _owners()
-    out = []
-    for c in data.get("cards", []):
-        if c.get("kind") != "signals":
-            continue
-        own = c.get("contour") or owners.get(c.get("slug")) or ""
-        if own and own != "lmcraft":
-            continue
-        out.append(c)
-    return out
+    return [c for c in data.get("cards", []) if c.get("kind") == "signals"]
 
 
 def _by_slug(data):
