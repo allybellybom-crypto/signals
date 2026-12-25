@@ -14,8 +14,25 @@ def load():
     return json.loads(DATA.read_text(encoding="utf-8"))
 
 
+def _owners():
+    p = ROOT.parent / "state" / "contours.json"
+    try:
+        return json.loads(p.read_text(encoding="utf-8")).get("companies", {})
+    except Exception:
+        return {}
+
+
 def _cards(data):
-    return [c for c in data.get("cards", []) if c.get("kind") == "signals"]
+    owners = _owners()
+    out = []
+    for c in data.get("cards", []):
+        if c.get("kind") != "signals":
+            continue
+        own = c.get("contour") or owners.get(c.get("slug")) or ""
+        if own and own != "lmcraft":
+            continue
+        out.append(c)
+    return out
 
 
 def _by_slug(data):
@@ -104,6 +121,10 @@ def body(up=""):
             % (up, e(c["slug"]), _kind_badge(c), _prod_badge(c), e(c["title"]),
                e(c.get("lead", "")), e(hyp), contacts_html)
         )
+    if not blocks:
+        blocks_html = '<p class="sub">Свободных от основного контура компаний сейчас нет.</p>'
+    else:
+        blocks_html = '<div class="lm-grid">%s</div>' % "".join(blocks)
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>LMCraft</span></div>
 <div class="head"><div>
   <h1>LMCraft</h1>
@@ -114,10 +135,10 @@ def body(up=""):
   </div>
 </div></div>
 <section class="lm-sec" id="g-signals">
-  <div class="lm-grid">{blocks}</div>
+  {blocks}
 </section>""".format(
         up=up, lead=e(data.get("lead", "")), total=total, strong=strong,
-        blocks="".join(blocks),
+        blocks=blocks_html,
     )
 
 
