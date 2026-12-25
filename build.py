@@ -30,6 +30,7 @@ RADAR = ROOT / "data" / "radar.json"
 sys.path.insert(0, str(ROOT))
 import analytics
 import companies
+import lmcraft
 
 
 def registry_key(name):
@@ -115,6 +116,7 @@ def check_artifacts(reports, watch, second=None):
 def nav(up, active, wcount):
     items = [("index.html", "Сегодня"), ("analytics.html", "Рынок"),
              ("companies.html", "Компании"),
+             ("lmcraft.html", "LMCraft"),
              ("second-look.html", "Второй заход"),
              ("watch.html", "За кем следить"),
              ("sources.html", "Источники"), ("archive.html", "Архив")]
@@ -257,6 +259,7 @@ def day_body(rep, reports, up, permalink):
   </div>
 </div>
 {changes}
+{lm_mini}
 <h2 class="sec">Кому писать<span class="hint">откройте строку, внутри письмо и контакты</span></h2>
 <div class="rows">{rows}</div>
 <details class="run-more"><summary>Цифры и источники</summary>
@@ -267,7 +270,7 @@ def day_body(rep, reports, up, permalink):
 <p class="note">Постоянная ссылка на этот день: <a href="{permalink}">{permalink}</a></p>""".format(
         up=up, date=e(human_date(rep["date"])),
         h1=e("%s, %s" % (human_date(rep["date"]), WD[d.weekday()])),
-        sub=e(sub), changes=changes, chips=chips, strip=source_strip(rep, up),
+        sub=e(sub), changes=changes, lm_mini=lmcraft.mini(up), chips=chips, strip=source_strip(rep, up),
         metrics=metrics(rep), rows=rows, excluded=excluded_block(rep), pager=pager,
         permalink=e(permalink),
     )
@@ -486,12 +489,14 @@ def sources_body(rep, up):
   <p class="sub">Что отдало данные в прогоне {date}, что отдало частично и почему. Счётчики берутся из самого прогона, не из памяти.</p>
 </div></div>
 <h2 class="sec">Состояние источников</h2>
+{lm_mini}
 <table><thead><tr><th>Источник</th><th>Статус</th><th>Комментарий</th></tr></thead>
 <tbody>{rows}</tbody></table>
 <h2 class="sec">Дыры покрытия</h2>
 <div class="gap-list">{gaps}</div>
 <p class="note">Как устроен сбор: RSS СМИ, публичные Telegram-каналы, вакансии hh.ru через HTML, техдетект сайтов на ESP и рекомендательные блоки. Тендеры в контур не входят.</p>""".format(
-        up=up, date=e(human_date(rep["date"])), rows=rows, gaps=gaps or '<p class="note">Дыр нет.</p>')
+        up=up, date=e(human_date(rep["date"])), rows=rows, gaps=gaps or '<p class="note">Дыр нет.</p>',
+        lm_mini=lmcraft.mini(up, ["radar-add", "vacancy", "internal-assistant"], "LMCraft: что добавить в радар", "Отдельные запросы, источники и правила фильтрации для внутреннего контура ИИ."))
 
 
 DECISION = {
@@ -639,6 +644,7 @@ def second_look_body(second, reports, up):
   <p class="sub">{lead}</p>
   <div class="chips">{chips}</div>
 </div></div>
+{lm_mini}
 <div class="secondbox">
   <div class="sl-filters">{buttons}</div>
   {cards}
@@ -647,6 +653,7 @@ def second_look_body(second, reports, up):
 <p class="note">Обновлено {updated}. Сюда автоматически попадает всё из поля excluded дневных отчётов за текущую неделю. Разбор и альтернативный заход хранятся в <code>data/second_look.json</code>. Если разбора ещё нет, карточка появится с пометкой.</p>
 </details>""".format(
         up=up, lead=e(lead), chips="".join(chips),
+        lm_mini=lmcraft.mini(up, ["internal-assistant", "vacancy", "who-buys"], "Не подошёл под CDP? Проверьте LMCraft", "Часть кандидатов может быть сигналом про внутренний контур ИИ, а не про клиентскую базу."),
         buttons="".join(fbuttons),
         cards=(primary + more) or '<p class="note">За эту неделю записей нет.</p>',
         updated=e(second.get("updated", "")),
@@ -730,6 +737,25 @@ def main():
         page("", "second-look", wcount, "Второй заход", second_look_body(second, reports, ""),
              "Кандидаты, которые не попали в отчёт за неделю: что в них интересного и какой есть другой заход."),
         encoding="utf-8")
+    lmdata = lmcraft.load()
+    (ROOT / "lmcraft.html").write_text(
+        page("", "lmcraft", wcount, "LMCraft", lmcraft.body(""),
+             "LMCraft: сигналы, гипотезы, контакты и примеры первого касания."),
+        encoding="utf-8")
+    lmdir = ROOT / "lm"
+    lmdir.mkdir(exist_ok=True)
+    lm_wanted = set()
+    for card in lmcraft._cards(lmdata):
+        slug = card["slug"]
+        lm_wanted.add(slug + ".html")
+        (lmdir / (slug + ".html")).write_text(
+            page("../", "lmcraft", wcount, "%s, LMCraft" % card["title"],
+                 lmcraft.detail(slug, "../"),
+                 "LMCraft: %s" % card.get("lead", "")),
+            encoding="utf-8")
+    for old in lmdir.glob("*.html"):
+        if old.name not in lm_wanted:
+            old.unlink()
     if radar:
         (ROOT / "analytics.html").write_text(
             page("", "analytics", wcount, "Рынок", analytics.body(radar, ""),
@@ -762,7 +788,7 @@ def main():
              "Архив отчётов по датам."),
         encoding="utf-8")
 
-    print("собрано: index.html, %d страниц дней, %d карточек, watch, second-look, analytics, companies, sources, archive"
+    print("собрано: index.html, %d страниц дней, %d карточек, lmcraft, watch, second-look, analytics, companies, sources, archive"
           % (len(reports), sum(len(r.get("addressees", [])) for r in reports)))
 
 

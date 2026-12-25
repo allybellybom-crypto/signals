@@ -7,6 +7,8 @@ import sys
 from html import escape
 from pathlib import Path
 
+import lmcraft
+
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE / "scripts"))
 try:
@@ -443,6 +445,7 @@ def body(radar, up=""):
   </div>
   <div class="meta"><span class="chip">обновлено %s</span><span class="chip">данных за 14 дней: %d</span></div>
 </div>
+%s
 
 <div class="an-tabs" role="tablist">
   <button class="an-tab on" data-atab="now" role="tab">Сейчас</button>
@@ -450,4 +453,4 @@ def body(radar, up=""):
 </div>
 %s
 %s
-""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), now, trend)
+""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), lmcraft.mini(up, ["readiness", "who-buys", "vacancy"], "LMCraft: кто из компаний ближе к внутреннему контуру", "Проверьте компании из горячей сотни по признакам готовности и сигналам про ИИ."), now, trend)

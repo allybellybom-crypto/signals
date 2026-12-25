@@ -12,6 +12,7 @@ sys.path.insert(0, str(BASE / "scripts"))
 import registry  # noqa: E402
 import journal  # noqa: E402
 import outcomes  # noqa: E402
+import lmcraft  # noqa: E402
 
 TYPE_INFO = {
     "hiring": ("f", "вакансия", "вакансии", "вакансий"),
@@ -410,6 +411,7 @@ def body(radar=None, up=""):
 {changes}
 <h2 class="sec">Свежие поводы<span class="hint">по последнему сигналу</span></h2>
 {att}
+{lm}
 {review}
 {fb}
 <details class="card co-all">
@@ -423,7 +425,7 @@ def body(radar=None, up=""):
         up=up, total=len(entries), new=new_n, withev=with_ev,
         events=journal.load().get("count", len(journal.events())),
         osent=out_sum.get("sent", 0), orep=out_sum.get("replied", 0),
-        changes=change_panel(up), att=att_html, fb=fb_html, review=review_html, rows="".join(rows)) + """<script>
+        changes=change_panel(up), att=att_html, lm=lmcraft.mini(up, ["readiness", "who-buys", "where-contact"], "LMCraft: внутренний контур ИИ", "Проверить компанию по признакам готовности и найти вход к ИТ, ИИ или ИБ."), fb=fb_html, review=review_html, rows="".join(rows)) + """<script>
 (function(){
   var inp=document.getElementById('co-filter');
   if(!inp) return;
@@ -532,6 +534,7 @@ def detail(key, up="../"):
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}companies.html">Компании</a><span class="sep">/</span><span>{name}</span></div>
 <div class="head"><div><h1>{name}</h1><p class="sub">{summary}</p><div class="chips">{types}</div></div><div class="meta">{st} {ob}</div></div>
 {outcome}
+{lm}
 <div class="co-grid">
   <section class="card co-contacts"><h2>Контакты</h2>{contacts}</section>
   <details class="card co-tech"><summary>Служебные данные</summary>
@@ -541,5 +544,6 @@ def detail(key, up="../"):
 <h2 class="sec">История сигналов ({n})</h2>
 {hist}""".format(
         up=up, name=esc(e["name"]), summary=esc(summary), types=_type_labels(evs),
+        lm=lmcraft.mini(up, ["readiness", "where-contact", "letter-example"], "LMCraft: проверить признаки", "Своя ИТ-команда, модели, документы, безопасность и триггер. Если сходится, вход ищите через ИТ, ИИ или ИБ."),
         aliases=esc(aliases), srcs=esc(srcs), st=st, ob=outcome_badge(k), outcome=outcome,
         contacts=contacts_html(e.get("contacts")), n=len(evs), hist=hist)
