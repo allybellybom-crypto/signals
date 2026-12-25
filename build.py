@@ -786,13 +786,13 @@ def main():
         cdir = ROOT / "company"
         cdir.mkdir(exist_ok=True)
         wanted = set()
-        for ent in companies.registry.load().get("companies", []):
+        for ent in companies.public_entries():
             slug = ent.get("slug") or companies.registry.slug_for(ent["key"])
             wanted.add(slug + ".html")
             (cdir / (slug + ".html")).write_text(
                 page("../", "companies", wcount, ent["name"],
                      companies.detail(ent["key"], "../"),
-                     "История сигналов и контакты: %s." % ent["name"]),
+                     "Сигналы, вывод, гипотеза и контакты: %s." % ent["name"]),
                 encoding="utf-8")
         for old in cdir.glob("*.html"):
             if old.name not in wanted:
