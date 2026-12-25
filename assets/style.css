@@ -485,6 +485,8 @@ h1 a.h1link:hover{color:var(--blue)}
 .lm-card-lead{font-size:13px;color:#4d4a43;line-height:1.48;margin:0 0 9px}
 .lm-card-hyp{font-size:12.5px;color:var(--muted);line-height:1.45;margin:0;padding-top:8px;border-top:1px solid var(--line-soft)}
 .lm-card-hyp span{display:block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px;color:#8a8377}
+.lm-card-contacts{font-size:11.5px;color:#7b7568;line-height:1.4;margin:7px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lm-card-contacts span{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:9.5px;color:#8a8377;margin-right:4px}
 .lm-open{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;color:var(--green)}
 .lm-detail{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}
 .lm-block{margin:0;padding:16px 18px}

@@ -87,16 +87,22 @@ def body(up=""):
         hyp = c.get("hypothesis") or ""
         if len(hyp) > 190:
             hyp = hyp[:187].rstrip() + "."
+        contacts = c.get("contacts") or []
+        contacts_html = ""
+        if contacts:
+            contacts_html = ('<p class="lm-card-contacts"><span>Контакты</span>%s</p>'
+                             % e("; ".join(contacts[:2])))
         blocks.append(
             '<a class="lm-card" href="%slm/%s.html">'
             '<div class="lm-card-top">%s %s</div>'
             '<h3>%s</h3>'
             '<p class="lm-card-lead">%s</p>'
             '<p class="lm-card-hyp"><span>Гипотеза</span>%s</p>'
+            '%s'
             '<span class="lm-open">Открыть разбор</span>'
             '</a>'
             % (up, e(c["slug"]), _kind_badge(c), _prod_badge(c), e(c["title"]),
-               e(c.get("lead", "")), e(hyp))
+               e(c.get("lead", "")), e(hyp), contacts_html)
         )
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>LMCraft</span></div>
 <div class="head"><div>
