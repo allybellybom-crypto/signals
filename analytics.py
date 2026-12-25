@@ -453,4 +453,4 @@ def body(radar, up=""):
 </div>
 %s
 %s
-""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), lmcraft.mini(up, ["internal-assistant", "vacancy", "purchase"], "LMCraft: сигналы внутреннего контура", "Внутренний ассистент, найм под ИИ-инфраструктуру и закупка моделей. Внутри сигнала гипотеза и контакты."), now, trend)
+""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), lmcraft.mini(up, ["kassir", "magnit", "vtb"], "LMCraft: компании с сигналами", "Кассир, Магнит и ВТБ: публичные сигналы внутреннего контура ИИ, гипотеза и контакты."), now, trend)

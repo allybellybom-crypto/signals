@@ -39,10 +39,10 @@ def _kind_badge(card):
     return out
 
 
-def mini(up="", slugs=None, title="LMCraft: сигналы внутреннего контура", note="Управляемый доступ сотрудников к ИИ. Внутри сигнала гипотеза, контакты и первое касание."):
+def mini(up="", slugs=None, title="LMCraft: компании с сигналами", note="Публичные сигналы внутреннего контура ИИ. Внутри компании: сигнал, гипотеза, контакты и первое касание."):
     data = load()
     by = _by_slug(data)
-    chosen = [by[s] for s in (slugs or ["vacancy", "internal-assistant", "ban-external"]) if s in by]
+    chosen = [by[s] for s in (slugs or ["kassir", "magnit", "lemana"]) if s in by]
     if not chosen:
         return ""
     links = "".join(
@@ -141,6 +141,13 @@ def detail(slug, up="../"):
     contacts_html = list_block("Контакты", c.get("contacts") or [], "lm-contacts")
     doors_html = list_block("Кто адресат", c.get("doors") or [], "lm-doors")
     where_html = list_block("Где искать", c.get("where") or [], "lm-where")
+    links = c.get("links") or []
+    links_html = ""
+    if links:
+        links_html = '<section class="card lm-block lm-block-wide"><h2>Ссылки</h2><ul>%s</ul></section>' % "".join(
+            '<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (e(x.get("url")), e(x.get("label") or x.get("url")))
+            for x in links
+        )
 
     examples = []
     if c.get("example"):
@@ -166,12 +173,13 @@ def detail(slug, up="../"):
   {contacts}
   {doors}
   {where}
+  {links}
   {example}
   {check}
   {traps}
 </div>""".format(
         up=up, title=e(c["title"]), lead=e(c.get("lead", "")), badge=_kind_badge(c),
         prods=_prod_badge(c), watch=watch_html, hyp=hyp_html, contacts=contacts_html,
-        doors=doors_html, where=where_html, example=example_html,
+        doors=doors_html, where=where_html, links=links_html, example=example_html,
         check=check_html, traps=traps_html,
     )
