@@ -496,7 +496,7 @@ def sources_body(rep, up):
 <div class="gap-list">{gaps}</div>
 <p class="note">Как устроен сбор: RSS СМИ, публичные Telegram-каналы, вакансии hh.ru через HTML, техдетект сайтов на ESP и рекомендательные блоки. Тендеры в контур не входят.</p>""".format(
         up=up, date=e(human_date(rep["date"])), rows=rows, gaps=gaps or '<p class="note">Дыр нет.</p>',
-        lm_mini=lmcraft.mini(up, ["radar-add", "vacancy", "internal-assistant"], "LMCraft: что добавить в радар", "Отдельные запросы, источники и правила фильтрации для внутреннего контура ИИ."))
+        lm_mini=lmcraft.mini(up, ["speaker", "purchase", "vacancy"], "LMCraft: сигналы внутреннего контура", "Что смотреть в найме, закупках и публичных выступлениях про ИИ."))
 
 
 DECISION = {
@@ -653,7 +653,7 @@ def second_look_body(second, reports, up):
 <p class="note">Обновлено {updated}. Сюда автоматически попадает всё из поля excluded дневных отчётов за текущую неделю. Разбор и альтернативный заход хранятся в <code>data/second_look.json</code>. Если разбора ещё нет, карточка появится с пометкой.</p>
 </details>""".format(
         up=up, lead=e(lead), chips="".join(chips),
-        lm_mini=lmcraft.mini(up, ["internal-assistant", "vacancy", "who-buys"], "Не подошёл под CDP? Проверьте LMCraft", "Часть кандидатов может быть сигналом про внутренний контур ИИ, а не про клиентскую базу."),
+        lm_mini=lmcraft.mini(up, ["internal-assistant", "ban-external", "leadership-trigger"], "Не подошёл под CDP? Проверьте LMCraft", "Часть кандидатов может быть сигналом про внутренний контур ИИ, а не про клиентскую базу."),
         buttons="".join(fbuttons),
         cards=(primary + more) or '<p class="note">За эту неделю записей нет.</p>',
         updated=e(second.get("updated", "")),
@@ -740,7 +740,7 @@ def main():
     lmdata = lmcraft.load()
     (ROOT / "lmcraft.html").write_text(
         page("", "lmcraft", wcount, "LMCraft", lmcraft.body(""),
-             "LMCraft: сигналы, гипотезы, контакты и примеры первого касания."),
+             "LMCraft: сигналы внутреннего контура ИИ. Внутри сигнала гипотеза, контакты, кто адресат и первое касание."),
         encoding="utf-8")
     lmdir = ROOT / "lm"
     lmdir.mkdir(exist_ok=True)

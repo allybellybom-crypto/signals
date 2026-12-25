@@ -508,6 +508,11 @@ h1 a.h1link:hover{color:var(--blue)}
 .lm-related-links b{display:block;font-size:13px;line-height:1.3}
 .lm-related-links span{display:block;font-size:11.5px;color:var(--muted);line-height:1.4;margin-top:3px}
 .lm-about{margin-top:26px}
+.lm-prod-wrap{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;margin-left:auto}
+.lm-prod-key{font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#9a9385}
+.lm-prod{font-size:10.5px;line-height:1;padding:3px 6px;border:1px solid #d8d1c2;border-radius:4px;background:#fbf9f4;color:#4d4a43;white-space:nowrap}
+.chips .lm-prod-wrap{margin-left:0}
+.lm-mini-links em{display:block;font-style:normal;font-size:10px;color:#7c7568;margin-top:4px}
 @media(max-width:760px){
   .lm-grid,.lm-detail,.lm-mini-links,.lm-related-links{grid-template-columns:1fr}
   .lm-mini-head{flex-direction:column;gap:8px}
