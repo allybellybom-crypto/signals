@@ -302,16 +302,16 @@ def body(radar, up=""):
             month_loyalty[m] = month_loyalty.get(m, 0) + 1
     month_rows = [{"id": "", "label": m, "count": n} for m, n in sorted(month_loyalty.items())]
 
-    by_signals = sorted(companies, key=lambda x: (x.get("signal_count", 0), x.get("last_date", "")), reverse=True)[:20]
-    company_rows = []
-    for x in by_signals:
+    by_signals = sorted(companies, key=lambda x: (x.get("signal_count", 0), x.get("last_date", "")), reverse=True)
+    def _crow(x):
         st = x.get("status", "")
         col = "green" if st == "в отчёте" else ("amber" if st == "второй заход" else "plain")
-        company_rows.append(
-            '<tr><td><b>%s</b></td><td>%d</td><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>'
-            % (e(x.get("company", "")), x.get("signal_count", 0), x.get("lead_count", 0),
-               badge(st, col), e(d(x.get("last_date", ""))),
-               chips([y["id"] for y in x.get("types", [])[:4]], labels_full, colors)))
+        return ('<tr><td><b>%s</b></td><td>%d</td><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>'
+                % (e(x.get("company", "")), x.get("signal_count", 0), x.get("lead_count", 0),
+                   badge(st, col), e(d(x.get("last_date", ""))),
+                   chips([y["id"] for y in x.get("types", [])[:4]], labels_full, colors)))
+    company_rows = [_crow(x) for x in by_signals[:20]]
+    company_all_rows = [_crow(x) for x in by_signals]
 
     group_table = []
     for g in groups:
@@ -349,6 +349,9 @@ def body(radar, up=""):
     <p class="an-sub">Топ по общему числу сигналов за весь период наблюдения. Показывает, где история уже длинная и с кем есть о чём говорить.</p>
     <table><thead><tr><th>Компания</th><th>Сигналов</th><th>В отчётах</th><th>Статус</th><th>Последний</th><th>Типы</th></tr></thead>
     <tbody>%s</tbody></table>
+    <details class="an-more"><summary>Весь справочник компаний (%d)</summary>
+    <table><thead><tr><th>Компания</th><th>Сигналов</th><th>В отчётах</th><th>Статус</th><th>Последний</th><th>Типы</th></tr></thead>
+    <tbody>%s</tbody></table></details>
   </div>
 
   <div class="an-grid">
@@ -379,6 +382,7 @@ def body(radar, up=""):
         stack_chart(series, labels_full, colors, order),
         "".join(group_table),
         "".join(company_rows) or '<tr><td colspan="6" class="an-muted">Пока нет данных</td></tr>',
+        len(companies), "".join(company_all_rows) or '<tr><td colspan="6" class="an-muted">Пока нет данных</td></tr>',
         bar_rows(month_rows, labels_full, colors) if month_rows else '<div class="an-empty">Нет данных по месяцам.</div>',
         loyalty_items(changes, labels_full, colors) if changes else '<div class="an-empty">Изменений пока нет.</div>',
         "".join(comp_rows) or '<tr><td colspan="3" class="an-muted">Пока нет данных</td></tr>',

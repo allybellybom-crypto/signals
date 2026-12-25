@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 11:40",
+ "updated": "2026-12-25 11:44",
  "as_of": "2026-12-25",
  "period_start": "2026-12-08",
  "period_end": "2026-12-25",
@@ -6581,6 +6581,3659 @@
     {
      "label": "шина-сервис.рф",
      "url": "https://xn----7sbhlme4a1ahe1e.xn--p1ai/"
+    }
+   ]
+  },
+  {
+   "company": "WebZaim (ООО МКК Академическая",
+   "key": "webzaim академическая",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 8,
+   "last_date": "2026-12-14",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-14",
+    "title": "МФО WebZaim ищет CRM-маркетолога на удаленке, 201-500 сотрудников. В обязанностях прямо: помогать во внедрении и настройке CDP-платформы. В требованиях опыт CDP (Mindbox, Altcraft), ESP (Unisender, Sendsay), сегментация, триггерные цепочки, A/B.",
+    "types": [
+     "hiring",
+     "competitor",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-14",
+     "title": "МФО WebZaim ищет CRM-маркетолога на удаленке, 201-500 сотрудников. В обязанностях прямо: помогать во внедрении и настройке CDP-платформы. В требованиях опыт CDP (Mindbox, Altcraft), ESP (Unisender, Sendsay), сегментация,",
+     "types": [
+      "hiring",
+      "competitor",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Alion, зеркало вакансии",
+     "url": "https://alion.io/job/webzaim-crm-marketolog-4"
+    }
+   ]
+  },
+  {
+   "company": "Пьер Фабр Россия (Pierre Fabre)",
+   "key": "пьер фабр россия",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 7,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "24 декабря Pierre Fabre Россия открыла вакансию 140887521 «CRM-менеджер» в Москве. По описанию роль в клиентском сервисе: поддержка пользователей CRM, работа с обращениями и данными клиентов. Пьер Фабр это французская фармкомпания, в России у нее дерматологиче",
+    "types": [
+     "hiring"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "24 декабря Pierre Fabre Россия открыла вакансию 140887521 «CRM-менеджер» в Москве. По описанию роль в клиентском сервисе: поддержка пользователей CRM, работа с обращениями и данными клиентов. Пьер Фабр это французская фа",
+     "types": [
+      "hiring"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "",
+     "title": "вакансия 140887521 от 24.12 в клиентском сервисе",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://hh.ru/vacancy/140887521"
+    },
+    {
+     "label": "Пьер Фабр Россия",
+     "url": "https://www.pierre-fabre.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Inventive Retail Group",
+   "key": "inventive retail group",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 7,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
+    "types": [
+     "hiring",
+     "competitor"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
+     "types": [
+      "hiring",
+      "competitor"
+     ],
+     "origin": "watch",
+     "status": "client"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Novakid",
+   "key": "novakid",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 7,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-10",
+    "title": "Открыта вакансия CRM Manager / CRM-маркетолог, Москва, зарплата в объявлении 1500, валюта не указана. Платформа в заголовке не названа.",
+    "types": [
+     "hiring"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "открыта вакансия CRM Manager, Москва",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Открыта вакансия CRM Manager / CRM-маркетолог, Москва, зарплата в объявлении 1500, валюта не указана. Платформа в заголовке не названа.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://ryazan.hh.ru/vacancy/140320861"
+    }
+   ]
+  },
+  {
+   "company": "99 БАЛЛОВ",
+   "key": "99 баллов",
+   "status": "не взяли",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 2,
+   "watch_count": 0,
+   "hot_score": 7,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "loyalty",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "малый бизнес, зарплата 55-65 тыс, бюджет CRM не читается",
+    "types": [
+     "loyalty"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "малый бизнес, зарплата 55-65 тыс, бюджет CRM не читается",
+     "types": [
+      "loyalty"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "микрозаймы, малый штат, найм одного специалиста без закупки",
+     "types": [
+      "loyalty"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Giper.fm (ООО Гипер)",
+   "key": "giper fm",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "24 декабря Oborot.ru сообщил, что Giper.fm получила контроль над брендом товаров для дома Moroshka по лицензионному договору. Ассортимент нетипичный для компании: ершики, мыльницы, зеркала, шторки, дозаторы жидкого мыла, сиденья для унитаза, пледы, подушки, по",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "24 декабря Oborot.ru сообщил, что Giper.fm получила контроль над брендом товаров для дома Moroshka по лицензионному договору. Ассортимент нетипичный для компании: ершики, мыльницы, зеркала, шторки, дозаторы жидкого мыла,",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "",
+     "title": "получила контроль над брендом товаров для дома по лицензионному договору",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": [
+    {
+     "label": "Oborot.ru",
+     "url": "https://oborot.ru/news/yorshiki-mylnicy-i-shtorki-krupnejshij-prodavec-bytovoj-tehniki-na-marketplejsah-poluchil-kontrol-nad-brendom-moroshka-i286506.html"
+    },
+    {
+     "label": "giper.fm, о компании",
+     "url": "https://giper.fm/company"
+    }
+   ]
+  },
+  {
+   "company": "Hoff",
+   "key": "hoff",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-10",
+    "title": "Hoff вышел на маркетплейс М.Видео: более 4 тыс. позиций, заказы принимают в Москве, Санкт-Петербурге, Екатеринбурге и Краснодаре.",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "09.12 старт продаж на чужой площадке, 4 тыс. позиций",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Hoff вышел на маркетплейс М.Видео: более 4 тыс. позиций, заказы принимают в Москве, Санкт-Петербурге, Екатеринбурге и Краснодаре.",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "RB.ru",
+     "url": "https://rb.ru/news/mebel-hoff-poyavilas-na-marketplejse-mvideo-zakazy-mozhno-oformit-v-chetyryoh-gorodah-rossii/"
+    }
+   ]
+  },
+  {
+   "company": "MODI",
+   "key": "modi",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "title": "Retail.ru 21.12.2026: сеть MODI в 2026 году открыла 12 новых магазинов и довела число точек до 240. Компания расширяет федеральную сеть и выходит в новые регионы, комментирует директор по маркетингу и коммуникациям Максим Кирьянов. Сеть продаёт товары для дома",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Retail.ru 21.12.2026: 12 новых магазинов за 2026, 240 точек, выход в новые регионы.",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Retail.ru 21.12.2026: сеть MODI в 2026 году открыла 12 новых магазинов и довела число точек до 240. Компания расширяет федеральную сеть и выходит в новые регионы, комментирует директор по маркетингу и коммуникациям Макси",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Retail.ru",
+     "url": "https://www.retail.ru/news/v-2026-m-godu-set-modi-uvelichilas-do-240-magazinov-21-dekabrya-2026-285910/"
+    }
+   ]
+  },
+  {
+   "company": "Почта России",
+   "key": "почта россии",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "title": "Retail.ru 21.12.2026: по данным Почты России, в 2026 году 70% клиентов отправляли посылки с доставкой по номеру телефона. Получателю не нужен паспорт, номер подтверждается в приложении или по коду из сообщения. Почта России называет сервис одним из самых востр",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Retail.ru 21.12.2026: 70% клиентов отправляли посылки с доставкой по номеру телефона.",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Retail.ru 21.12.2026: по данным Почты России, в 2026 году 70% клиентов отправляли посылки с доставкой по номеру телефона. Получателю не нужен паспорт, номер подтверждается в приложении или по коду из сообщения. Почта Рос",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Retail.ru",
+     "url": "https://www.retail.ru/news/pochta-rossii-v-2026-m-godu-70-klientov-otpravlyali-posylki-s-dostavkoy-po-nomer-21-dekabrya-2026-285872/"
+    }
+   ]
+  },
+  {
+   "company": "ВкусВилл",
+   "key": "вкусвилл",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "title": "ВкусВилл запустил подразделение по робототехнике и автоматизации ритейла, общепита и логистики. Новые технологии планируется внедрять в пяти сферах: фабрики-кухни, где готовят продукцию, доставка последней мили, дарксторы, торговые точки и распределительные це",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "22.12 запуск подразделения по робототехнике и автоматизации ритейла, общепита и логистики",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "ВкусВилл запустил подразделение по робототехнике и автоматизации ритейла, общепита и логистики. Новые технологии планируется внедрять в пяти сферах: фабрики-кухни, где готовят продукцию, доставка последней мили, даркстор",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Oborot.ru",
+     "url": "https://oborot.ru/news/vkusvill-zapustil-podrazdelenie-po-robototehnike-i-avtomatizacii-ritejla-obshhepita-i-logistiki-i286351.html"
+    }
+   ]
+  },
+  {
+   "company": "Лемана ПРО (Lemana Pro)",
+   "key": "лемана про",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "title": "Лемана ПРО внедряет нейросети в важнейшие бизнес-процессы: ИИ-инкубатор рисует покупателям целостные интерьеры кухонь, ванных и кладовок исключительно из товаров сети. Речь идёт о массовом внедрении технологий на основе искусственного интеллекта в ключевые про",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "23.12 ИИ-инкубатор рисует интерьеры кухонь, ванных и кладовок из товаров сети",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "Лемана ПРО внедряет нейросети в важнейшие бизнес-процессы: ИИ-инкубатор рисует покупателям целостные интерьеры кухонь, ванных и кладовок исключительно из товаров сети. Речь идёт о массовом внедрении технологий на основе ",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Oborot.ru",
+     "url": "https://oborot.ru/news/zachem-diy-ritejleru-ii-inkubator-i-mnogo-tokenov-nejroseti-risuyut-pokupatelyam-lemana-pro-kuhni-vannye-i-kladovki-i285220.html"
+    }
+   ]
+  },
+  {
+   "company": "КуулКлевер (МясновЪ",
+   "key": "куулклевер мясновъ",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-10",
+    "title": "Открыта вакансия Team Lead CRM, руководитель группы CRM-маркетинга, Нижний Новгород. Компания управляет сетями МясновЪ и Отдохни. В заголовке вакансии конкретная платформа не названа.",
+    "types": [
+     "hiring"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "открыт найм Team Lead CRM, Нижний Новгород",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Открыта вакансия Team Lead CRM, руководитель группы CRM-маркетинга, Нижний Новгород. Компания управляет сетями МясновЪ и Отдохни. В заголовке вакансии конкретная платформа не названа.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://ryazan.hh.ru/vacancy/140128739"
+    }
+   ]
+  },
+  {
+   "company": "Finstar",
+   "key": "finstar",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "в отчёте 21.12",
+    "types": [
+     "hiring",
+     "readiness"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "в отчёте 21.12",
+     "types": [
+      "hiring",
+      "readiness"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Протеко Россия",
+   "key": "протеко россия",
+   "status": "второй заход",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 6,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/140505773"
+    },
+    {
+     "label": "Сайт и контакты",
+     "url": "https://protecogroup.com/"
+    }
+   ]
+  },
+  {
+   "company": "Банк ПСБ (Промсвязьбанк)",
+   "key": "банк псб",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "24.12 ПСБ открыл вакансию 139917468 «Аналитик центра клиентской аналитики», Москва. Постоянные задачи: оценка эффективности акционных и портфельных коммуникаций через A/B-тесты, регулярная отчетность по онбордингу, аналитика расходов на SMS. Требования: от 3 л",
+    "types": [
+     "hiring",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-24",
+     "title": "24.12 ПСБ открыл вакансию 139917468 «Аналитик центра клиентской аналитики», Москва. Постоянные задачи: оценка эффективности акционных и портфельных коммуникаций через A/B-тесты, регулярная отчетность по онбордингу, анали",
+     "types": [
+      "hiring",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://hh.ru/vacancy/139917468"
+    },
+    {
+     "label": "psbank.ru",
+     "url": "https://www.psbank.ru/"
+    }
+   ]
+  },
+  {
+   "company": "ECCO",
+   "key": "ecco",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "В квартальном дайджесте Mindbox опубликован кейс ECCO: ML-модель для СМС повысила выручку канала на 32%. В том же дайджесте кейсы «Виты» (+8,1% к частоте покупок) и «Сурсил-Орто» (+43% оптовой выручки).",
+    "types": [
+     "competitor",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-24",
+     "title": "В квартальном дайджесте Mindbox опубликован кейс ECCO: ML-модель для СМС повысила выручку канала на 32%. В том же дайджесте кейсы «Виты» (+8,1% к частоте покупок) и «Сурсил-Орто» (+43% оптовой выручки).",
+     "types": [
+      "competitor",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Mindbox, Telegram",
+     "url": "https://t.me/helpfulmarketing/1352"
+    },
+    {
+     "label": "Сайт ECCO",
+     "url": "https://www.ecco.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Рокетбанк",
+   "key": "рокетбанк",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "AdIndex опубликовал кейс «Рокетбанка» и «Артикс»: как вернуться на рынок и перевыполнить план на 10%. Задача: тестовый запуск, открыть определенное количество счетов за месяц, собрать ранний спрос и оценить конверсию из заявки в открытие счета. План по открыти",
+    "types": [
+     "hiring",
+     "competitor"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-24",
+     "title": "AdIndex опубликовал кейс «Рокетбанка» и «Артикс»: как вернуться на рынок и перевыполнить план на 10%. Задача: тестовый запуск, открыть определенное количество счетов за месяц, собрать ранний спрос и оценить конверсию из ",
+     "types": [
+      "hiring",
+      "competitor"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "AdIndex, Telegram",
+     "url": "https://t.me/adindex/29705"
+    },
+    {
+     "label": "Канал Рокетбанка",
+     "url": "https://t.me/rocketbank"
+    }
+   ]
+  },
+  {
+   "company": "Авито и СДЭК",
+   "key": "авито и сдэк",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-18",
+   "types": [
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-18",
+    "title": "эксперимент с авиадоставкой, к CDP и рекомендациям отношения не имеет",
+    "types": [
+     "product",
+     "readiness"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-18",
+     "title": "эксперимент с авиадоставкой, к CDP и рекомендациям отношения не имеет",
+     "types": [
+      "product",
+      "readiness"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Retail.ru: Авито и СДЭК запускают авиадоставку, 14.12.2026",
+     "url": "https://www.retail.ru/news/na-avito-poyavitsya-ekspress-dostavka-tovarov-samoletom-14-dekabrya-2026-285596/"
+    },
+    {
+     "label": "Retailtoday, Telegram: анонс пилота",
+     "url": "https://t.me/retailtoday/11238"
+    }
+   ]
+  },
+  {
+   "company": "Wildberries (RWB)",
+   "key": "wildberries",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "15 декабря Wildberries показал покупателям персональную статистику за год в приложении: покупки и экономия, баллы «Мой WB», кешбэк WB Банка, покупки в РИВ ГОШ и сервисах WB Travel. Отчёт собирает данные программы лояльности и партнёрских сервисов в один профил",
+    "types": [
+     "loyalty",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "15 декабря Wildberries показал покупателям персональную статистику за год в приложении: покупки и экономия, баллы «Мой WB», кешбэк WB Банка, покупки в РИВ ГОШ и сервисах WB Travel. Отчёт собирает данные программы лояльно",
+     "types": [
+      "loyalty",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Lenta.ru",
+     "url": "https://lenta.ru/news/2026/12/15/wildberries-pokazal-pokupatelyam-personalnuyu-statistiku-za-god/"
+    },
+    {
+     "label": "LinkedIn, Анна Пашкевич",
+     "url": "https://www.linkedin.com/in/анна-пашкевич-93011333"
+    }
+   ]
+  },
+  {
+   "company": "Coral Club",
+   "key": "coral club",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "16.12.2026 Coral Club открыл вакансию CRM-маркетолога, Москва. Coral Club работает в сегменте здоровья и wellness, продажи идут через сеть партнёров и онлайн. Вакансия означает, что компания усиливает коммуникации с клиентской и партнёрской базой.",
+    "types": [
+     "hiring",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "16.12.2026 Coral Club открыл вакансию CRM-маркетолога, Москва. Coral Club работает в сегменте здоровья и wellness, продажи идут через сеть партнёров и онлайн. Вакансия означает, что компания усиливает коммуникации с клие",
+     "types": [
+      "hiring",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://hh.ru/vacancy/139890789"
+    }
+   ]
+  },
+  {
+   "company": "Melon Fashion Group",
+   "key": "melon fashion group",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "pain",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "была в отчёте 10.12 с тендером на CDP, 01.12 запрос предложений закрыт 08.12, ждём итоги",
+    "types": [
+     "pain",
+     "readiness"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "была в отчёте 10.12 с тендером на CDP, 01.12 запрос предложений закрыт 08.12, ждём итоги",
+     "types": [
+      "pain",
+      "readiness"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://spb.hh.ru/vacancy/140570483"
+    },
+    {
+     "label": "Тендер на CDP",
+     "url": "https://www.bicotender.ru/it-kompiutery-sviaz/vybor-platformy-customer-data-platform-cdp-s-funkcionalnostiu-upravleniia-klientskimi-dannymi-segmentaciei-g-sankt-peterburg-tender346439019.html"
+    }
+   ]
+  },
+  {
+   "company": "Maxler",
+   "key": "maxler",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "E-commerce & CRM Manager, Москва. Вакансия оформлена на ИП, малый работодатель.",
+    "types": [
+     "hiring"
+    ],
+    "origin": "second_look"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "E-commerce & CRM Manager, Москва. Вакансия оформлена на ИП, малый работодатель.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "second_look",
+     "status": "return"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/140574593"
+    },
+    {
+     "label": "Контакты",
+     "url": "https://maxler.ru/about-us/contacts/"
+    }
+   ]
+  },
+  {
+   "company": "Промлайн",
+   "key": "промлайн",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "Промлайн открыл вакансию менеджера по развитию клиентской базы в Нижнем Новгороде (hh.ru, 14.12.2026). Задачи: звонить существующим клиентам, обновлять контакты, возвращать спящих клиентов, находить новых и передавать находки в отдел продаж. В вакансии отдельн",
+    "types": [
+     "hiring",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "Промлайн открыл вакансию менеджера по развитию клиентской базы в Нижнем Новгороде (hh.ru, 14.12.2026). Задачи: звонить существующим клиентам, обновлять контакты, возвращать спящих клиентов, находить новых и передавать на",
+     "types": [
+      "hiring",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://ryazan.hh.ru/vacancy/140091867"
+    },
+    {
+     "label": "promline-nn.ru",
+     "url": "https://promline-nn.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Тэпла производство",
+   "key": "тэпла производство",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "Тэпла открыла вакансию менеджера по продажам B2B в Тольятти (hh.ru, 16.12.2026). В задачах: работать с существующей клиентской базой на строительном рынке, привлекать новых клиентов, заносить оборудование в ТЗ заказчика и вести CRM. В вакансии открыто пять мес",
+    "types": [
+     "hiring",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "Тэпла открыла вакансию менеджера по продажам B2B в Тольятти (hh.ru, 16.12.2026). В задачах: работать с существующей клиентской базой на строительном рынке, привлекать новых клиентов, заносить оборудование в ТЗ заказчика ",
+     "types": [
+      "hiring",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://ryazan.hh.ru/vacancy/138290173"
+    },
+    {
+     "label": "teplagroup.ru",
+     "url": "https://teplagroup.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Двери Прованс (Provance)",
+   "key": "двери прованс",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "Provance открыл вакансию менеджера по оптовым продажам и развитию дилерской сети в Москве (hh.ru, 15.12.2026). В тексте: «Сейчас мы усиливаем оптовое направление», нужно работать с квалифицированной базой из CRM без холодных звонков, развивать регионы и опират",
+    "types": [
+     "hiring",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "Provance открыл вакансию менеджера по оптовым продажам и развитию дилерской сети в Москве (hh.ru, 15.12.2026). В тексте: «Сейчас мы усиливаем оптовое направление», нужно работать с квалифицированной базой из CRM без холо",
+     "types": [
+      "hiring",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://ryazan.hh.ru/vacancy/140311530"
+    },
+    {
+     "label": "dveri-provance.ru",
+     "url": "https://dveri-provance.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Gulliver Group (Gulliver",
+   "key": "gulliver group gulliver",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-14",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-14",
+    "title": "В кейсе Retail.ru Любаев рассказал, что в 2026 году группа отказалась от регулярных массовых промо в пользу индивидуальных предложений: сеть собирает данные о ребёнке (пол, возраст) и истории покупок, чтобы не давать скидку тем, кто купит и без неё. Тогда же с",
+    "types": [
+     "competitor",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-14",
+     "title": "В кейсе Retail.ru Любаев рассказал, что в 2026 году группа отказалась от регулярных массовых промо в пользу индивидуальных предложений: сеть собирает данные о ребёнке (пол, возраст) и истории покупок, чтобы не давать ски",
+     "types": [
+      "competitor",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Retail.ru, кейс 08.12.2026",
+     "url": "https://www.retail.ru/cases/chetyre-dilemmy-marketinga-perekryestok-il-de-bote-gulliver-group-i-tutu-o-vovlechenii-ii-skidkakh-i/"
+    }
+   ]
+  },
+  {
+   "company": "Туту.ру (Глобус Медиа)",
+   "key": "туту ру",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-14",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-14",
+    "title": "В кейсе Retail.ru Николаев рассказал, что за год объём коммуникаций вырос в десять раз. Команда построила внутренние сервисы: оркестратор «Маэстро», который решает, когда и в каком канале отправлять, исключает неактуальные сообщения и учитывает приоритеты; «Да",
+    "types": [
+     "hiring",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-14",
+     "title": "В кейсе Retail.ru Николаев рассказал, что за год объём коммуникаций вырос в десять раз. Команда построила внутренние сервисы: оркестратор «Маэстро», который решает, когда и в каком канале отправлять, исключает неактуальн",
+     "types": [
+      "hiring",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Retail.ru, кейс 08.12.2026",
+     "url": "https://www.retail.ru/cases/chetyre-dilemmy-marketinga-perekryestok-il-de-bote-gulliver-group-i-tutu-o-vovlechenii-ii-skidkakh-i/"
+    }
+   ]
+  },
+  {
+   "company": "MAXMA.com",
+   "key": "maxma com",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-08",
+   "types": [
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-08",
+    "title": "сами продают платформу лояльности и коммуникаций, 380 сетей. Конкурент, а не клиент. Переведён в наблюдение как источник их клиентской базы.",
+    "types": [
+     "loyalty",
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-08",
+     "title": "сами продают платформу лояльности и коммуникаций, 380 сетей. Конкурент, а не клиент. Переведён в наблюдение как источник их клиентской базы.",
+     "types": [
+      "loyalty",
+      "competitor"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "18 вакансий малого бизнеса",
+   "key": "18 вакансий малого бизнеса",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-08",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-08",
+    "title": "Флаувау, Сушиселл, Технопарк Офис, ЦифрА, Densure, Matrius и подобные: нет масштаба базы, цикл сделки не окупает подготовку.",
+    "types": [
+     "hiring",
+     "business"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-08",
+     "title": "Флаувау, Сушиселл, Технопарк Офис, ЦифрА, Densure, Matrius и подобные: нет масштаба базы, цикл сделки не окупает подготовку.",
+     "types": [
+      "hiring",
+      "business"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "ВинЛаб",
+   "key": "винлаб",
+   "status": "второй заход",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 5,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "клиент Mindbox, вторая карточка той же темы после Kassir.ru, при лимите 10 отдано адресату с подтвержденным руководителем маркетинга",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "клиент Mindbox, вторая карточка той же темы после Kassir.ru, при лимите 10 отдано адресату с подтвержденным руководителем маркетинга",
+     "types": [
+      "competitor"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    },
+    {
+     "date": "",
+     "title": "клиент Mindbox, участник эфира 08.12, отсеян при лимите 10 карточек",
+     "types": [
+      "competitor"
+     ],
+     "origin": "watch",
+     "status": "client"
+    }
+   ],
+   "links": [
+    {
+     "label": "Mindbox: анонс эфира 08.12.2026",
+     "url": "https://mindbox.ru/journal/events/todo2027/"
+    },
+    {
+     "label": "Telegram, helpfulmarketing: разбор эфира",
+     "url": "https://t.me/helpfulmarketing/1357"
+    }
+   ]
+  },
+  {
+   "company": "АкадемСити",
+   "key": "академсити",
+   "status": "второй заход",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 5,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-15",
+    "title": "Клиент Mindbox, уже в карте конкурента и в watch.json, повторный первый контакт не нужен",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
+     "types": [
+      "competitor"
+     ],
+     "origin": "watch",
+     "status": "client"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "Клиент Mindbox, уже в карте конкурента и в watch.json, повторный первый контакт не нужен",
+     "types": [
+      "competitor"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/140473905"
+    },
+    {
+     "label": "Сайт и контакты",
+     "url": "https://academcity.ru/"
+    }
+   ]
+  },
+  {
+   "company": "КИОН",
+   "key": "кион",
+   "status": "второй заход",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 5,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "people",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-18",
+    "title": "назначение генпродюсера Ильи Буреца касается контента, а не клиентских данных и CRM",
+    "types": [
+     "people"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "18.12.2026 Илья Бурец назначен генеральным продюсером, должность восстановлена",
+     "types": [
+      "people"
+     ],
+     "origin": "watch",
+     "status": "event"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "назначение генпродюсера Ильи Буреца касается контента, а не клиентских данных и CRM",
+     "types": [
+      "people"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "RB.ru: новый генеральный продюсер КИОН, 18.12.2026",
+     "url": "https://rb.ru/news/onlajn-kinoteatr-kion-naznachil-novogo-generalnogo-prodyusera-v-2025-godu-dolzhnost-uprazdnili/"
+    },
+    {
+     "label": "КИОН: сайт",
+     "url": "https://kion.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Ваша №1 х Таблетка.ру",
+   "key": "ваша 1 х таблетка ру",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 5,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "CRM & Digital-маркетолог, Москва. Аптечная сеть и онлайн-аптека.",
+    "types": [
+     "business"
+    ],
+    "origin": "second_look"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "CRM & Digital-маркетолог, Москва. Аптечная сеть и онлайн-аптека.",
+     "types": [
+      "business"
+     ],
+     "origin": "second_look",
+     "status": "return"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/136361228"
+    },
+    {
+     "label": "Вакансия: директор по e-commerce",
+     "url": "https://hh.ru/vacancy/136502220"
+    }
+   ]
+  },
+  {
+   "company": "Магнит Плюс и Т2",
+   "key": "магнит плюс и т2",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "Партнёрство с Т2: профиль клиента создаётся автоматически, база растёт за счёт абонентов оператора. Адресат отчёта 11.12.",
+    "types": [
+     "business"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Партнёрство с Т2: профиль клиента создаётся автоматически, база растёт за счёт абонентов оператора. Адресат отчёта 11.12.",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Домклик",
+   "key": "домклик",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
+    "types": [
+     "hiring"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Точка",
+   "key": "точка",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "09.12 запуск площадки на 150 млн позиций",
+    "types": [
+     "business"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "09.12 запуск площадки на 150 млн позиций",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Монетка",
+   "key": "монетка",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "в отчёте 21.12",
+    "types": [
+     "business"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "в отчёте 21.12",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "WB Chat",
+   "key": "wb chat",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "в отчёте 21.12",
+    "types": [
+     "business"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "в отчёте 21.12",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Аптечная сеть Вита",
+   "key": "аптечная сеть вита",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.",
+    "types": [
+     "competitor"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.",
+     "types": [
+      "competitor"
+     ],
+     "origin": "watch",
+     "status": "client"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "НЭП",
+   "key": "нэп",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-21",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "title": "B2B-проектирование, не ICP, Битрикс24, один CRM-маркетолог",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-21",
+     "title": "B2B-проектирование, не ICP, Битрикс24, один CRM-маркетолог",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh: вакансия 140710651, CRM-маркетолог B2B",
+     "url": "https://hh.ru/vacancy/140710651"
+    },
+    {
+     "label": "nep.expert/about: реквизиты и генеральный директор",
+     "url": "https://www.nep.expert/about/"
+    }
+   ]
+  },
+  {
+   "company": "МПРТОРГ",
+   "key": "мпрторг",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "16.12.2026 сеть МПРТОРГ открыла вакансию CRM-маркетолога в Ростове-на-Дону. МПРТОРГ развивает магазины постоянных распродаж. Вакансия предполагает построение коммуникаций с базой покупателей, которой у сети может не быть в системном виде.",
+    "types": [
+     "hiring"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "16.12.2026 сеть МПРТОРГ открыла вакансию CRM-маркетолога в Ростове-на-Дону. МПРТОРГ развивает магазины постоянных распродаж. Вакансия предполагает построение коммуникаций с базой покупателей, которой у сети может не быть",
+     "types": [
+      "hiring"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://hh.ru/vacancy/140569691"
+    }
+   ]
+  },
+  {
+   "company": "Центр психологии Психология Просто",
+   "key": "центр психологии психология просто",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "17.12.2026 центр «Психология Просто» открыл вакансию «Продуктовый маркетолог / CRM-маркетолог (EdTech, Mental Health)» в Москве, доход до 120 000 рублей. Компания работает на стыке образования и психологии, продвигает программы и работу с действующей базой пол",
+    "types": [
+     "hiring"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "17.12.2026 центр «Психология Просто» открыл вакансию «Продуктовый маркетолог / CRM-маркетолог (EdTech, Mental Health)» в Москве, доход до 120 000 рублей. Компания работает на стыке образования и психологии, продвигает пр",
+     "types": [
+      "hiring"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru",
+     "url": "https://hh.ru/vacancy/140583228"
+    }
+   ]
+  },
+  {
+   "company": "Команда мечты",
+   "key": "команда мечты",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "3 декабря 2026 года в Ульяновске открылась стоматология сети «Команда мечты». Сеть работает в 22 городах, у неё более 20 клиник и 100 тысяч пациентов. В декабре сеть открыла вакансию маркетолога на всю сеть: в задачах реклама, аналитика, сайт и работа с врачам",
+    "types": [
+     "hiring"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "3 декабря 2026 года в Ульяновске открылась стоматология сети «Команда мечты». Сеть работает в 22 городах, у неё более 20 клиник и 100 тысяч пациентов. В декабре сеть открыла вакансию маркетолога на всю сеть: в задачах ре",
+     "types": [
+      "hiring"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Улпресса",
+     "url": "https://ulpressa.ru/2026/12/08/s-planom-lecheniya-i-profilaktikoj-federalnaya-komanda-mechty-otkryla-stomatologiyu-v-ulyanovske/"
+    },
+    {
+     "label": "komandamechty.ru",
+     "url": "https://komandamechty.ru/ulyanovsk/"
+    }
+   ]
+  },
+  {
+   "company": "Промед",
+   "key": "промед",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "16 декабря 2026 года в Волжском открылась клиника ЭКО «Промед» на проспекте Ленина, 347. Это первый центр репродукции и женского здоровья в городе и в Заволжье. ООО «Промед» зарегистрировано в Волжском в 2016 году. По данным отчётности за 2025 год, выручка 106",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "16 декабря 2026 года в Волжском открылась клиника ЭКО «Промед» на проспекте Ленина, 347. Это первый центр репродукции и женского здоровья в городе и в Заволжье. ООО «Промед» зарегистрировано в Волжском в 2016 году. По да",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Высота 102",
+     "url": "https://v102.ru/news/167729.html"
+    },
+    {
+     "label": "Checko, ООО «Промед»",
+     "url": "https://checko.ru/company/promed-1163443071483"
+    }
+   ]
+  },
+  {
+   "company": "Gussi Coffee",
+   "key": "gussi coffee",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "30 ноября 2026 года «Континент Сибирь» сообщил, что омская сеть Gussi Coffee открыла первую франчайзинговую кофейню в Красноярске, в жилом комплексе на улице Караульной. Сеть основана в 2021 году Наталией Сушко, сейчас у неё более 70 кофеен в 23 городах России",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "30 ноября 2026 года «Континент Сибирь» сообщил, что омская сеть Gussi Coffee открыла первую франчайзинговую кофейню в Красноярске, в жилом комплексе на улице Караульной. Сеть основана в 2021 году Наталией Сушко, сейчас у",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Континент Сибирь",
+     "url": "https://ksonline.ru/627534/osnovannaya-v-omske-krupnaya-set-kofeen-vyshla-v-krasnoyarsk"
+    },
+    {
+     "label": "gussi.ru",
+     "url": "https://gussi.ru/"
+    }
+   ]
+  },
+  {
+   "company": "АсАвто",
+   "key": "асавто",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "10 декабря 2026 года в Астрахани открылся новый дилерский центр JELAND на улице Николая Островского, 148, литер 9. Группа «АсАвто» раньше была известна астраханцам как «Автоград», сейчас идёт ребрендинг. В Поволжье группа работает более 16 лет, дилерские центр",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "10 декабря 2026 года в Астрахани открылся новый дилерский центр JELAND на улице Николая Островского, 148, литер 9. Группа «АсАвто» раньше была известна астраханцам как «Автоград», сейчас идёт ребрендинг. В Поволжье групп",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "АиФ Астрахань",
+     "url": "https://astrakhan.aif.ru/society/klyuchi-pod-yolku-asavto-otkryl-novyy-dilerskiy-centr-jeland-v-astrahani"
+    },
+    {
+     "label": "asavtomotors.ru",
+     "url": "https://asavtomotors.ru/"
+    }
+   ]
+  },
+  {
+   "company": "ИЛЬ ДЕ БОТЭ",
+   "key": "иль де ботэ",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-14",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-14",
+    "title": "В кейсе Retail.ru Косарева рассказала, что email остаётся основным каналом сети, мессенджеры дают меньший отклик, а ставка смещается с максимальной скидки на контент и частоту контактов. Компания тестирует контентные письма против скидочных и следит за тем, чт",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-14",
+     "title": "В кейсе Retail.ru Косарева рассказала, что email остаётся основным каналом сети, мессенджеры дают меньший отклик, а ставка смещается с максимальной скидки на контент и частоту контактов. Компания тестирует контентные пис",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Retail.ru, кейс 08.12.2026",
+     "url": "https://www.retail.ru/cases/chetyre-dilemmy-marketinga-perekryestok-il-de-bote-gulliver-group-i-tutu-o-vovlechenii-ii-skidkakh-i/"
+    },
+    {
+     "label": "Контакты, iledebeaute.ru",
+     "url": "https://iledebeaute.ru/contacts/"
+    }
+   ]
+  },
+  {
+   "company": "Додо Пицца",
+   "key": "додо пицца",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "сайт отдает только скрипт, контакты пресс-службы в открытом виде не получены",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "сайт отдает только скрипт, контакты пресс-службы в открытом виде не получены",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "dodopizza.ru: сайт компании",
+     "url": "https://dodopizza.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Мишустин",
+   "key": "мишустин",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "other",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "отраслевая статистика без компании",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-24",
+     "title": "отраслевая статистика без компании",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Озерки (Эркафарм)",
+   "key": "озерки",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "22.12 сайт и приложения холдинга «Эркафарм» лежали, больше 1000 аптек «Озерки» и «Доктор Столетов» были закрыты из-за технических неполадок. 23.12 аптеки начали открываться, часть оставалась закрытой на второй день. Причины сбоя не раскрыты.",
+    "types": [
+     "other"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-24",
+     "title": "22.12 сайт и приложения холдинга «Эркафарм» лежали, больше 1000 аптек «Озерки» и «Доктор Столетов» были закрыты из-за технических неполадок. 23.12 аптеки начали открываться, часть оставалась закрытой на второй день. Прич",
+     "types": [
+      "other"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Коммерсантъ, 22.12",
+     "url": "https://www.kommersant.ru/"
+    },
+    {
+     "label": "Ведомости, 23.12",
+     "url": "https://www.vedomosti.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Селлеры и маркетплейсы 2027",
+   "key": "селлеры и маркетплейсы 2027",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "анонс конференции, компании и события нет",
+    "types": [
+     "business"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-24",
+     "title": "анонс конференции, компании и события нет",
+     "types": [
+      "business"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Косарев Сергей Михайлович",
+   "key": "косарев сергей михайлович",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-22",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "title": "ИП, детские игрушки, малый бизнес",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-22",
+     "title": "ИП, детские игрушки, малый бизнес",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Моя Сибирь",
+   "key": "моя сибирь",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-22",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "title": "малый интернет-магазин, рассылки через Senler, нет платформенного бюджета",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-22",
+     "title": "малый интернет-магазин, рассылки через Senler, нет платформенного бюджета",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh: вакансия 140865429, CRM-маркетолог, рассылки ВКонтакте",
+     "url": "https://hh.ru/vacancy/140865429"
+    },
+    {
+     "label": "hh: работодатель 11954628, Моя Сибирь",
+     "url": "https://hh.ru/employer/11954628"
+    }
+   ]
+  },
+  {
+   "company": "Dau Relationship Marketing",
+   "key": "dau relationship marketing",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-22",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "title": "CRM-агентство, не клиент и не работодатель платформы",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-22",
+     "title": "CRM-агентство, не клиент и не работодатель платформы",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh: вакансия 140883050, руководитель отдела CRM-маркетинга",
+     "url": "https://hh.ru/vacancy/140883050"
+    },
+    {
+     "label": "hh: работодатель 3805596, Dau Relationship Marketing",
+     "url": "https://hh.ru/employer/3805596"
+    }
+   ]
+  },
+  {
+   "company": "ИП Педоненко",
+   "key": "ип педоненко",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-22",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "title": "ИП, вакансия вне ICP",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-22",
+     "title": "ИП, вакансия вне ICP",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Педоненко Надежда Владимировна",
+   "key": "педоненко надежда владимировна",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-21",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "title": "вакансию разместил частный рекрутер, заказчик не назван",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-21",
+     "title": "вакансию разместил частный рекрутер, заказчик не назван",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh: вакансия 140843555, CRM-маркетолог, Владивосток",
+     "url": "https://hh.ru/vacancy/140843555"
+    },
+    {
+     "label": "hh: профиль работодателя 13171803, частный рекрутер",
+     "url": "https://hh.ru/employer/13171803"
+    }
+   ]
+  },
+  {
+   "company": "iFuture",
+   "key": "ifuture",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-18",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-18",
+    "title": "iГейминг, вторая вакансия этой отрасли за день, уровень аналитика, не руководителя",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-18",
+     "title": "iГейминг, вторая вакансия этой отрасли за день, уровень аналитика, не руководителя",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh: вакансия 140555166, Analyst (Retention / CRM)",
+     "url": "https://hh.ru/vacancy/140555166"
+    },
+    {
+     "label": "iFuture: сайт",
+     "url": "https://spb-ifuture.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Ozon",
+   "key": "ozon",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-18",
+   "types": [
+    {
+     "id": "other",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-18",
+    "title": "сбой приложения на Android 17.12, повода для письма нет",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "новость про аренду складов, к CRM не относится",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Коммерсантъ: Ozon восстановил приложение, 17.12.2026",
+     "url": "https://www.kommersant.ru/doc/9187110"
+    },
+    {
+     "label": "Ozon: корпоративный сайт",
+     "url": "https://corp.ozon.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Аптечная сеть Ваша №1 х Таблетка.ру",
+   "key": "аптечная сеть ваша 1 х таблетка ру",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "фарма, лимит hh и приоритет у Максавита",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "фарма, лимит hh и приоритет у Максавита",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "УК Колизеум",
+   "key": "ук колизеум",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "киберспорт, вне ICP",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "киберспорт, вне ICP",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/140562015"
+    },
+    {
+     "label": "Вакансия: продукт персональных предложений",
+     "url": "https://hh.ru/vacancy/139529931"
+    }
+   ]
+  },
+  {
+   "company": "Maxler через ИП",
+   "key": "maxler через ип",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "вакансия оформлена на ИП, малый работодатель",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "вакансия оформлена на ИП, малый работодатель",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Сколиолоджик",
+   "key": "сколиолоджик",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "1 декабря 2026 года в Хабаровске начала работу первая клиника сети «Сколиолоджик» в Дальневосточном федеральном округе. Клиники сети работают с 2005 года в Санкт-Петербурге, Москве, Новосибирске и Ростове-на-Дону. Это протезно-ортопедический центр с собственны",
+    "types": [
+     "other"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "1 декабря 2026 года в Хабаровске начала работу первая клиника сети «Сколиолоджик» в Дальневосточном федеральном округе. Клиники сети работают с 2005 года в Санкт-Петербурге, Москве, Новосибирске и Ростове-на-Дону. Это пр",
+     "types": [
+      "other"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "ХабИнфо",
+     "url": "https://habinfo.ru/articles/zdorove/25828"
+    },
+    {
+     "label": "scoliologic.ru, контакты",
+     "url": "https://scoliologic.ru/contact"
+    }
+   ]
+  },
+  {
+   "company": "T2. IT и Digital",
+   "key": "t2 it и digital",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "телеком уже в watch по Т2, сигнал слабее",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "телеком уже в watch по Т2, сигнал слабее",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://ryazan.hh.ru/vacancy/138992383"
+    },
+    {
+     "label": "Сайт подразделения",
+     "url": "https://t2.digital/"
+    }
+   ]
+  },
+  {
+   "company": "N-Market",
+   "key": "n market",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-16",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-16",
+    "title": "малый бизнес, отсеян по размеру",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-16",
+     "title": "малый бизнес, отсеян по размеру",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://ryazan.hh.ru/vacancy/140465935"
+    },
+    {
+     "label": "Контакты",
+     "url": "https://n-market.ru/contacts"
+    }
+   ]
+  },
+  {
+   "company": "OOM",
+   "key": "oom",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "агентство, не ICP",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "агентство, не ICP",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Кузьмина Наталья",
+   "key": "кузьмина наталья",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "ИП, найм в контент-продакшн",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "ИП, найм в контент-продакшн",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Швецова Олеся Валентиновна",
+   "key": "швецова олеся валентиновна",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "ИП, малый бизнес",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "ИП, малый бизнес",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Zenden",
+   "key": "zenden",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "банкротство и налоговый спор, бюджет не обсуждается",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "банкротство и налоговый спор, бюджет не обсуждается",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Ведомости и Коммерсантъ",
+   "key": "ведомости и коммерсантъ",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "Набиуллина, губернаторы, Израиль, вне ICP",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "Набиуллина, губернаторы, Израиль, вне ICP",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Densure",
+   "key": "densure",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "стоматология и БАД, вне явного ICP, кандидат в watch",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "стоматология и БАД, вне явного ICP, кандидат в watch",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Ювелирная сеть Залог Успеха",
+   "key": "ювелирная сеть залог успеха",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-10",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-10",
+    "title": "малая сеть, один найм без бюджета на платформу",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "title": "малая сеть, один найм без бюджета на платформу",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "ИТИНЕРО",
+   "key": "итинеро",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-10",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-10",
+    "title": "туризм вне ICP, вакансия контент-маркетолога",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "title": "туризм вне ICP, вакансия контент-маркетолога",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Mindbox",
+   "key": "mindbox",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-09",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-09",
+    "title": "единственные два кандидата после дедупа, анонс вендора, а не сигнал клиента",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-09",
+     "title": "единственные два кандидата после дедупа, анонс вендора, а не сигнал клиента",
+     "types": [
+      "competitor"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "oborot_ru",
+   "key": "oborot ru",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-08",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-08",
+    "title": "имя и компания в посте не названы, сигнал слабый. Вернуться после уточнения.",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-08",
+     "title": "имя и компания в посте не названы, сигнал слабый. Вернуться после уточнения.",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Carnival Records",
+   "key": "carnival records",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-08",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-08",
+    "title": "CRM-канал ведёт менеджер Mindbox PRO, своего маркетолога нет, продавать некому.",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-08",
+     "title": "CRM-канал ведёт менеджер Mindbox PRO, своего маркетолога нет, продавать некому.",
+     "types": [
+      "competitor"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Вита",
+   "key": "вита",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-08",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-08",
+    "title": "клиенты Mindbox из вчерашнего отчёта. Держим как карту конкурента, в работу не берём.",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-08",
+     "title": "клиенты Mindbox из вчерашнего отчёта. Держим как карту конкурента, в работу не берём.",
+     "types": [
+      "competitor"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "8 постов Mindbox о вебинарах и подкастах",
+   "key": "8 постов mindbox о вебинарах и подкастах",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 3,
+   "last_date": "2026-12-08",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-08",
+    "title": "не сигнал по клиенту, промо собственных мероприятий.",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-08",
+     "title": "не сигнал по клиенту, промо собственных мероприятий.",
+     "types": [
+      "competitor"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Perfomax",
+   "key": "perfomax",
+   "status": "второй заход",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "агентство, вакансия личного помощника, не ICP и не ЛПР",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": [
+    {
+     "label": "perfomax.ru: сайт компании",
+     "url": "https://perfomax.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Минфин",
+   "key": "минфин",
+   "status": "второй заход",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "market",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "регуляторная новость без адресата в ритейле",
+    "types": [
+     "market"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": []
+  },
+  {
+   "company": "Beiersdorf",
+   "key": "beiersdorf",
+   "status": "второй заход",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-24",
+   "types": [
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "title": "работа с сетями и промо, не владелец CRM/CDP; разобрано во Втором заходе как no",
+    "types": [
+     "readiness"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": [
+    {
+     "label": "hh: вакансия 140436666, менеджер по развитию омниканального клиента",
+     "url": "https://hh.ru/vacancy/140436666"
+    },
+    {
+     "label": "beiersdorf.ru: сайт компании",
+     "url": "https://www.beiersdorf.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Иверс-Авто",
+   "key": "иверс авто",
+   "status": "второй заход",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-18",
+   "types": [
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-18",
+    "title": "оптовый поставщик автозапчастей, вне ICP, задача про 1C, WMS и склад, не про клиентские данные",
+    "types": [
+     "readiness"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": [
+    {
+     "label": "hh: вакансия 140683125, бизнес-аналитик по автоматизации и ИИ",
+     "url": "https://hh.ru/vacancy/140683125"
+    },
+    {
+     "label": "Иверс-Авто: контакты",
+     "url": "https://ivers.ru/ru/contacts/"
+    }
+   ]
+  },
+  {
+   "company": "ПромМаркет",
+   "key": "проммаркет",
+   "status": "второй заход",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-18",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-18",
+    "title": "малый смешанный холдинг, салоны и маркетплейсы без своей базы, вне ICP",
+    "types": [
+     "business"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": [
+    {
+     "label": "hh: вакансия 140653714, эксперт по ИИ и автоматизации",
+     "url": "https://hh.ru/vacancy/140653714"
+    },
+    {
+     "label": "ПромМаркет: контакты",
+     "url": "https://prommarkt.ru/contacts"
+    }
+   ]
+  },
+  {
+   "company": "Putin Team Russia",
+   "key": "putin team russia",
+   "status": "второй заход",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-17",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "общественная организация, вне ICP",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/140598606"
+    },
+    {
+     "label": "Контакты",
+     "url": "https://putin-team-russia.ru/contact-us/"
     }
    ]
   }
