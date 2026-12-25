@@ -1,6 +1,7 @@
 """Страницы компаний: справочник, история сигналов, отметка касания."""
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -12,6 +13,19 @@ import registry  # noqa: E402
 import journal  # noqa: E402
 import outcomes  # noqa: E402
 
+TYPE_INFO = {
+    "hiring": ("f", "вакансия", "вакансии", "вакансий"),
+    "loyalty": ("m", "сигнал о лояльности", "сигнала о лояльности", "сигналов о лояльности"),
+    "people": ("n", "кадровое изменение", "кадровых изменения", "кадровых изменений"),
+    "competitor": ("n", "упоминание конкурента", "упоминания конкурента", "упоминаний конкурента"),
+    "business": ("f", "новость", "новости", "новостей"),
+    "cases": ("m", "кейс", "кейса", "кейсов"),
+    "product": ("m", "продуктовый сигнал", "продуктовых сигнала", "продуктовых сигналов"),
+    "other": ("m", "сигнал", "сигнала", "сигналов"),
+}
+
+_SNAP = None
+
 
 def esc(s):
     s = "" if s is None else str(s)
@@ -21,6 +35,32 @@ def esc(s):
                  ("\u2026", "...")):
         s = s.replace(a, b)
     return s
+
+
+def plural(n, one, few, many):
+    n = abs(int(n))
+    if n % 10 == 1 and n % 100 != 11:
+        return one
+    if 2 <= n % 10 <= 4 and not (12 <= n % 100 <= 14):
+        return few
+    return many
+
+
+def _pretty_date(iso):
+    iso = iso or ""
+    if len(iso) < 10:
+        return iso
+    months = ("января", "февраля", "марта", "апреля", "мая", "июня",
+              "июля", "августа", "сентября", "октября", "ноября", "декабря")
+    try:
+        m = int(iso[5:7])
+        return "%d %s" % (int(iso[8:10]), months[m - 1])
+    except Exception:
+        return iso
+
+
+def _event_types(ev):
+    return ev.get("types") or ([ev.get("type")] if ev.get("type") else ["other"])
 
 
 def outcome_badge(key):
@@ -67,6 +107,211 @@ def _events_by_company():
     return m
 
 
+# ---------------------------------------------------------------- изменения
+
+def _snapshot(today, before_today=False):
+    entries = registry.load().get("companies", [])
+    evmap = _events_by_company()
+    comps = {}
+    for en in entries:
+        if before_today and en.get("first_seen") == today:
+            continue
+        evs = evmap.get(en["key"], [])
+        if before_today:
+            evs = [x for x in evs if x.get("date") != today]
+        types = {}
+        for ev in evs:
+            for tp in _event_types(ev):
+                types[tp] = types.get(tp, 0) + 1
+        comps[en["key"]] = {
+            "name": en["name"],
+            "slug": en.get("slug") or registry.slug_for(en["key"]),
+            "n": len(evs),
+            "types": types,
+        }
+    return {"date": today, "companies": comps}
+
+
+def _message(delta, total, tp):
+    gender, one, few, many = TYPE_INFO.get(tp, TYPE_INFO["other"])
+    if delta == 1:
+        verb = {"f": "добавилась", "m": "добавился", "n": "добавилось"}.get(gender, "добавился")
+        tail = "их уже %d" if tp == "hiring" else "теперь %d"
+        return "%s %s, %s" % (verb, one, tail % total)
+    tail = "их уже %d" if tp == "hiring" else "теперь %d"
+    return "добавились %d %s, %s" % (delta, plural(delta, one, few, many), tail % total)
+
+
+def _today_items(today, cur, base):
+    items = []
+    for key, c in cur["companies"].items():
+        b = base["companies"].get(key)
+        if not b:
+            items.append({"key": key, "name": c["name"], "slug": c["slug"],
+                          "text": ("появилась новая компания, есть первый сигнал." if c["n"] == 1
+                                   else "появилась новая компания, сигналов уже %d." % c["n"]),
+                          "priority": 0})
+            continue
+        for tp, n in (c.get("types") or {}).items():
+            old = (b.get("types") or {}).get(tp, 0)
+            if n > old:
+                items.append({"key": key, "name": c["name"], "slug": c["slug"],
+                              "text": _message(n - old, n, tp),
+                              "priority": 1 if tp == "hiring" else 2})
+    items.sort(key=lambda x: (x.get("priority", 3), x["name"].lower()))
+    return items[:12]
+
+
+def snapshot_payload():
+    global _SNAP
+    if _SNAP is not None:
+        return _SNAP
+    evs = journal.events()
+    dates = [x.get("date") for x in evs if x.get("date")]
+    today = max(dates) if dates else ""
+    cur = _snapshot(today)
+    base = _snapshot(today, before_today=True)
+    _SNAP = {"date": today, "pretty": _pretty_date(today), "snapshot": cur,
+             "today": _today_items(today, cur, base)}
+    return _SNAP
+
+
+def snapshot_script():
+    data = snapshot_payload()
+    raw = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    js = r"""
+(function(){
+  var el = document.getElementById("signals-data");
+  var panel = document.getElementById("change-panel");
+  if (!el || !panel) return;
+  var data;
+  try { data = JSON.parse(el.textContent); } catch (e) { return; }
+  if (!data || !data.snapshot) return;
+  var KEY = "signals_snap_v1";
+  var prev = null;
+  try { prev = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { prev = null; }
+  var cur = data.snapshot;
+  var base = (location.pathname.indexOf("/day/") !== -1) ? "../" : "";
+  var INFO = {
+    hiring:["f","вакансия","вакансии","вакансий"],
+    loyalty:["m","сигнал о лояльности","сигнала о лояльности","сигналов о лояльности"],
+    people:["n","кадровое изменение","кадровых изменения","кадровых изменений"],
+    competitor:["n","упоминание конкурента","упоминания конкурента","упоминаний конкурента"],
+    business:["f","новость","новости","новостей"],
+    cases:["m","кейс","кейса","кейсов"],
+    product:["m","продуктовый сигнал","продуктовых сигнала","продуктовых сигналов"],
+    other:["m","сигнал","сигнала","сигналов"]
+  };
+  function plural(n, one, few, many) {
+    n = Math.abs(n);
+    if (n % 10 === 1 && n % 100 !== 11) return one;
+    if (n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14)) return few;
+    return many;
+  }
+  function msg(delta, total, tp) {
+    var i = INFO[tp] || INFO.other;
+    var verb = delta === 1 ? (i[0] === "f" ? "добавилась" : (i[0] === "n" ? "добавилось" : "добавился")) : "";
+    var r = delta === 1 ? ("добавилась " + i[1]) : ("добавились " + delta + " " + plural(delta, i[1], i[2], i[3]));
+    return r + (tp === "hiring" ? (", их уже " + total) : (", теперь " + total));
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  var items = [];
+  var lead = "Коротко о том, что появилось в базе с прошлого визита.";
+  if (prev && prev.snapshot && prev.snapshot.companies) {
+    var old = prev.snapshot.companies;
+    Object.keys(cur.companies).forEach(function (k) {
+      var c = cur.companies[k];
+      var b = old[k];
+      if (!b) {
+        items.push({p: 0, name: c.name, slug: c.slug,
+          text: c.n === 1 ? "появилась новая компания, есть первый сигнал."
+                          : "появилась новая компания, сигналов уже " + c.n + "."});
+        return;
+      }
+      Object.keys(c.types || {}).forEach(function (tp) {
+        var n = c.types[tp] || 0;
+        var o = (b.types || {})[tp] || 0;
+        if (n > o) items.push({p: tp === "hiring" ? 1 : 2, name: c.name, slug: c.slug, text: msg(n - o, n, tp)});
+      });
+    });
+  } else {
+    (data.today || []).forEach(function (x) {
+      items.push({p: x.priority == null ? 2 : x.priority, name: x.name, slug: x.slug, text: x.text});
+    });
+    lead = "Коротко о том, что появилось в базе за сегодня.";
+  }
+  items.sort(function (a, b) {
+    if (a.p !== b.p) return a.p - b.p;
+    return String(a.name).toLowerCase().localeCompare(String(b.name).toLowerCase());
+  });
+  var list = document.getElementById("np-list");
+  var empty = document.getElementById("np-empty");
+  var more = panel.querySelector(".np-more");
+  var leadEl = document.getElementById("np-lead");
+  var dateEl = panel.querySelector(".np-date");
+  if (leadEl) leadEl.textContent = lead;
+  if (dateEl && data.pretty) dateEl.textContent = data.pretty;
+  if (list) {
+    list.innerHTML = items.slice(0, 8).map(function (x) {
+      return '<li><a href="' + base + 'company/' + encodeURIComponent(x.slug) + '.html">' +
+        esc(x.name) + '</a>: ' + esc(x.text) + '</li>';
+    }).join("");
+    list.hidden = !items.length;
+  }
+  if (empty) {
+    empty.hidden = !!items.length;
+    if (!items.length) empty.textContent = prev ? "С прошлого визита новых сигналов нет."
+                                                : "Сегодня новых компаний и сигналов нет.";
+  }
+  if (more) {
+    if (items.length > 8) { more.textContent = "Всего изменений: " + items.length + "."; more.hidden = false; }
+    else { more.hidden = true; }
+  }
+  try { localStorage.setItem(KEY, JSON.stringify({date: data.date, snapshot: cur})); } catch (e) {}
+})();
+"""
+    return ('<script id="signals-data" type="application/json">%s</script>'
+            '<script>%s</script>' % (raw, js))
+
+
+def _msg_html(it, up=""):
+    return ('<li><a href="%scompany/%s.html">%s</a>: %s</li>'
+            % (up, esc(it.get("slug", "")), esc(it.get("name", "")), esc(it.get("text", ""))))
+
+
+def change_panel(up=""):
+    data = snapshot_payload()
+    items = data.get("today") or []
+    body = "".join(_msg_html(x, up) for x in items[:8])
+    if body:
+        content = '<ul class="np-list" id="np-list">%s</ul>' % body
+        if len(items) > 8:
+            content += '<p class="np-more">Всего изменений: %d.</p>' % len(items)
+    else:
+        content = '<p class="muted" id="np-empty">Сегодня новых компаний и сигналов нет.</p>'
+    return """<section class="card new-panel" id="change-panel">
+  <div class="np-head"><h2 id="np-title">Что нового</h2><span class="np-date">%s</span></div>
+  <p class="np-lead" id="np-lead">Коротко о том, что появилось в базе за сегодня.</p>
+  %s
+</section>""" % (esc(_pretty_date(data.get("date", ""))), content)
+
+
+# ---------------------------------------------------------------- контакты
+
+def _contact_value(val, kind):
+    val = str(val)
+    if kind == "emails" and "@" in val:
+        return '<a href="mailto:%s">%s</a>' % (esc(val), esc(val))
+    if kind == "sites":
+        href = val if val.startswith("http") else "https://" + val
+        return '<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(href), esc(val))
+    if kind in ("linkedin", "telegram", "vk") and val.startswith("http"):
+        return '<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(val), esc(val))
+    return esc(val)
+
+
 def contacts_html(c):
     c = c or {}
     rows = []
@@ -75,11 +320,13 @@ def contacts_html(c):
         val = c.get(k)
         if not val:
             continue
-        if isinstance(val, list):
-            val = ", ".join(str(x) for x in val)
-        rows.append("<li><b>%s:</b> %s</li>" % (esc(label), esc(val)))
+        items = val if isinstance(val, list) else [val]
+        shown = ", ".join(_contact_value(x, k) for x in items)
+        rows.append("<li><b>%s:</b> %s</li>" % (esc(label), shown))
     return "<ul class=\"plainlist\">%s</ul>" % "".join(rows) if rows else "<p class=\"muted\">Контакты не собраны.</p>"
 
+
+# ---------------------------------------------------------------- справочник
 
 def body(radar=None, up=""):
     d = registry.load()
@@ -89,15 +336,39 @@ def body(radar=None, up=""):
     out_sum = outcomes.summary()
     new_n = sum(1 for e in entries if e.get("status") == "new")
     with_ev = sum(1 for e in entries if evmap.get(e["key"]))
+
     rows = []
     for e in sorted(entries, key=lambda x: x["name"].lower()):
         evs = evmap.get(e["key"], [])
         last = evs[0].get("date", "") if evs else ""
         badge = '<span class="badge amber">новая</span>' if e.get("status") == "new" else ""
         rows.append(
-            "<tr data-co=\"%s\"><td>%s %s</td><td>%d</td><td>%s</td><td>%s</td></tr>" % (
-                esc(e["name"].lower()), company_link(e["name"], up, e["key"]), badge,
+            "<tr data-co=\"%s\" data-ckey=\"%s\"><td>%s %s</td><td>%d</td><td>%s</td><td>%s</td></tr>" % (
+                esc(e["name"].lower()), esc(e["key"]), company_link(e["name"], up, e["key"]), badge,
                 len(evs), esc(last or "нет событий"), outcome_badge(e["key"]) or ""))
+
+    # что требует внимания: свежие сигналы и проверка
+    recent = []
+    for e in entries:
+        evs = evmap.get(e["key"], [])
+        if evs:
+            recent.append((e, evs[0], len(evs)))
+    recent.sort(key=lambda x: ((x[1].get("date") or ""), x[1].get("strength") or 0), reverse=True)
+    att = []
+    for e, ev, n in recent[:8]:
+        title = ev.get("title") or ev.get("text") or ""
+        if len(title) > 150:
+            title = title[:147].rstrip() + "."
+        badge = '<span class="badge amber">новая</span>' if e.get("status") == "new" else ""
+        att.append(
+            '<a class="att-card" href="%scompany/%s.html" data-ckey="%s">'
+            '<div class="att-top"><b>%s</b> %s %s</div>'
+            '<div class="att-sig">%s</div>'
+            '<div class="att-meta">%s, сигналов %d</div></a>' % (
+                up, esc(e.get("slug") or registry.slug_for(e["key"])), esc(e["key"]),
+                esc(e["name"]), badge, outcome_badge(e["key"]),
+                esc(title), esc(ev.get("date") or "без даты"), n))
+    att_html = '<div class="att-grid">%s</div>' % "".join(att) if att else '<p class="muted">Сигналов пока нет.</p>'
 
     rev = []
     for it in review[:60]:
@@ -110,10 +381,10 @@ def body(radar=None, up=""):
                        esc(it.get("origin", ""))))
     review_html = ""
     if rev:
-        review_html = ("<section class=\"card\" style=\"margin-bottom:18px\"><h2>На проверке (%d)</h2>"
+        review_html = ("<details class=\"card review-card\"><summary>На проверке (%d)</summary>"
                        "<p class=\"muted\">Слабые сигналы и новые компании. В отчёт идут только после подтверждения. "
                        "Подтвердить или отклонить: <code>journal.py confirm/reject &lt;компания&gt;</code>.</p>"
-                       "<ul class=\"review-list\">%s</ul></section>" % (len(review), "".join(rev)))
+                       "<ul class=\"review-list\">%s</ul></details>" % (len(review), "".join(rev)))
 
     fb_rows = []
     for r in outcomes.by_type():
@@ -126,9 +397,8 @@ def body(radar=None, up=""):
         fb_table = ("<div class=\"table-wrap\"><table class=\"cotable\"><thead><tr>"
                     "<th>Тип сигнала</th><th>Написал</th><th>Ответили</th><th>Отказ</th><th>Отклик</th>"
                     "</tr></thead><tbody>%s</tbody></table></div>" % "".join(fb_rows))
-    fb_html = ("<section class=\"card fb-card\" style=\"margin-bottom:18px\"><h2>Обратная связь</h2>"
-               "<p class=\"lead\">Диалогов: <b>%d</b> из %d касаний, отклик %d%%. "
-               "Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</section>"
+    fb_html = ("<details class=\"card fb-card\"><summary>Обратная связь: диалогов %d из %d касаний</summary>"
+               "<p class=\"lead\">Отклик %d%%. Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</details>"
                % (out_sum.get("dialogs", 0), out_sum.get("contacted", 0),
                   out_sum.get("response_rate", 0), out_sum.get("sent", 0),
                   out_sum.get("replied", 0), out_sum.get("refused", 0), out_sum.get("later", 0),
@@ -136,33 +406,66 @@ def body(radar=None, up=""):
 
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Компании</span></div>
 <h1>Компании</h1>
-<p class="lead">Единый справочник: {total} компаний, {new} новых, {withev} с сигналами. Журнал: {events} событий. Касания: {osent} написал, {orep} ответили.</p>
-{fb}
+<p class="sub">В базе {total} компаний, у {withev} есть история сигналов. Ниже сначала свежие поводы, полный справочник и служебные разделы спрятаны под раскрытие.</p>
+{changes}
+<h2 class="sec">Свежие поводы<span class="hint">по последнему сигналу</span></h2>
+{att}
 {review}
-<section class="card">
-  <details class="co-all" open><summary>Весь справочник ({total})</summary>
+{fb}
+<details class="card co-all">
+  <summary>Весь справочник ({total})</summary>
   <p><input id="co-filter" class="co-filter" placeholder="Найти компанию" autocomplete="off"></p>
   <div class="table-wrap"><table class="cotable">
     <thead><tr><th>Компания</th><th>Сигналов</th><th>Последнее событие</th><th>Касание</th></tr></thead>
     <tbody>{rows}</tbody>
   </table></div>
-  </details>
-</section>""".format(
+</details>""".format(
         up=up, total=len(entries), new=new_n, withev=with_ev,
         events=journal.load().get("count", len(journal.events())),
         osent=out_sum.get("sent", 0), orep=out_sum.get("replied", 0),
-        fb=fb_html, review=review_html, rows="".join(rows)) + """<script>
+        changes=change_panel(up), att=att_html, fb=fb_html, review=review_html, rows="".join(rows)) + """<script>
 (function(){
   var inp=document.getElementById('co-filter');
   if(!inp) return;
   inp.addEventListener('input',function(){
     var q=inp.value.trim().toLowerCase();
+    var det=inp.closest('details');
     document.querySelectorAll('.cotable tbody tr').forEach(function(tr){
-      tr.style.display=(!q||(tr.getAttribute('data-co')||'').indexOf(q)>=0)?'':'none';
+      var ok=(!q||(tr.getAttribute('data-co')||'').indexOf(q)>=0);
+      tr.style.display=ok?'':'none';
+      if(q && ok && det) det.open=true;
     });
   });
 })();
 </script>"""
+
+
+# ---------------------------------------------------------------- страница компании
+
+def _clean_body(ev):
+    title = ev.get("title") or ""
+    text = ev.get("text") or ""
+    if not text or text == title:
+        return ""
+    k = 0
+    lim = min(len(text), len(title))
+    while k < lim and text[k] == title[k]:
+        k += 1
+    if k >= 40:
+        text = text[k:].lstrip(" .,;:-\n\t")
+    return text[:600]
+
+
+def _type_labels(evs):
+    counts = {}
+    for ev in evs:
+        for tp in _event_types(ev):
+            counts[tp] = counts.get(tp, 0) + 1
+    out = []
+    for tp, n in sorted(counts.items(), key=lambda x: -x[1]):
+        gender, one, few, many = TYPE_INFO.get(tp, TYPE_INFO["other"])
+        out.append('<span class="chip">%s: %d</span>' % (esc(plural(n, one, few, many)), n))
+    return "".join(out)
 
 
 def detail(key, up="../"):
@@ -177,39 +480,66 @@ def detail(key, up="../"):
     srcs = ", ".join(e.get("sources") or []) or "нет"
     items = []
     for ev in evs:
-        links = ""
-        if ev.get("url"):
-            links = '<a href="%s" target="_blank" rel="noopener">%s</a>' % (
-                esc(ev["url"]), esc(ev.get("source") or "источник"))
+        url = ev.get("url")
+        title = ev.get("title", "")
+        if url:
+            title_html = '<a class="ev-title-link" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(url), esc(title))
+            src_btn = '<a class="src-btn" href="%s" target="_blank" rel="noopener">Открыть источник: %s</a>' % (
+                esc(url), esc(ev.get("source") or "ссылка"))
+        else:
+            title_html = '<span class="ev-title-text">%s</span>' % esc(title)
+            src_btn = '<span class="muted">Ссылки на источник нет.</span>'
+        body = _clean_body(ev)
+        body_html = '<div class="ev-text">%s</div>' % esc(body) if body else ""
         people = ""
-        if ev.get("person"):
-            people = " · %s%s" % (esc(ev.get("person")), (", " + esc(ev.get("role"))) if ev.get("role") else "")
+        if ev.get("person") and ev.get("person") != "Имя не найдено":
+            people = "%s%s" % (esc(ev.get("person")), (", " + esc(ev.get("role"))) if ev.get("role") else "")
         kinds = ", ".join(ev.get("types") or []) or ev.get("type", "")
         st_name = ev.get("review_status", "")
         st_color = "green" if st_name == "подтверждено" else ("plain" if st_name == "отклонено" else "amber")
+        tech = ['<span>уверенность %.2f</span>' % float(ev.get("confidence") or 0)]
+        if ev.get("nature"):
+            tech.append('<span>%s</span>' % esc(ev.get("nature")))
+        if ev.get("origin"):
+            tech.append('<span>%s</span>' % esc(ev.get("origin")))
+        if people:
+            tech.append('<span>%s</span>' % people)
+        if ev.get("review_note"):
+            tech.append('<span>%s</span>' % esc(ev.get("review_note")))
         items.append(
-            "<li class=\"ev-item\"><div class=\"ev-top\"><span class=\"ev-date\">%s</span> %s %s</div>"
-            "<div class=\"ev-title\">%s</div><div class=\"ev-text\">%s</div>"
-            "<div class=\"ev-meta\">%s · уверенность %.2f · %s · %s%s%s</div></li>" % (
-                esc(ev.get("date", "")), esc(kinds),
+            '<article class="ev-card"><div class="ev-top"><span class="ev-date">%s</span> %s %s</div>'
+            '<div class="ev-title">%s</div>%s'
+            '<div class="ev-actions">%s</div>'
+            '<details class="ev-tech"><summary>Детали проверки</summary><div class="ev-meta">%s</div></details></article>' % (
+                esc(ev.get("date", "") or "без даты"), esc(kinds),
                 '<span class="badge %s">%s</span>' % (st_color, esc(st_name)),
-                esc(ev.get("title", "")), esc(ev.get("text", ""))[:600],
-                links, float(ev.get("confidence") or 0), esc(ev.get("nature", "")),
-                esc(ev.get("origin", "")), people,
-                ((" · " + esc(ev.get("review_note", ""))) if ev.get("review_note") else "")))
-    hist = "<ul class=\"ev-list\">%s</ul>" % "".join(items) if items else "<p class=\"muted\">Событий пока нет.</p>"
+                title_html, body_html, src_btn, " · ".join(tech)))
+    hist = "<div class=\"ev-list\">%s</div>" % "".join(items) if items else "<p class=\"muted\">Событий пока нет.</p>"
     o = outcomes.get(k)
     outcome = ""
     if o and o.get("status"):
-        outcome = "<p><b>Касание:</b> %s (%s)%s</p>" % (
+        outcome = "<p class=\"co-outcome\"><b>Касание:</b> %s (%s)%s</p>" % (
             esc(outcomes.STATUSES.get(o.get("status"), o.get("status"))), esc(o.get("updated", "")),
             (": " + esc(o.get("note", ""))) if o.get("note") else "")
+
+    last_date = evs[0].get("date") if evs else ""
+    if evs:
+        summary = ("В истории компании %d %s. Последний появился %s."
+                   % (len(evs), plural(len(evs), "сигнал", "сигнала", "сигналов"),
+                      _pretty_date(last_date)))
+    else:
+        summary = "Сигналов пока нет. Компания есть в справочнике."
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}companies.html">Компании</a><span class="sep">/</span><span>{name}</span></div>
-<div class="head"><div><h1>{name}</h1><p class="muted">Алиасы: {aliases}. Источники: {srcs}.</p></div><div class="meta">{st} {ob}</div></div>
+<div class="head"><div><h1>{name}</h1><p class="sub">{summary}</p><div class="chips">{types}</div></div><div class="meta">{st} {ob}</div></div>
 {outcome}
-<div class="deal"><div class="deal-item"><h4>Контакты</h4>{contacts}</div></div>
-<h2>История сигналов ({n})</h2>
+<div class="co-grid">
+  <section class="card co-contacts"><h2>Контакты</h2>{contacts}</section>
+  <details class="card co-tech"><summary>Служебные данные</summary>
+    <p class="muted">Алиасы: {aliases}. Источники: {srcs}.</p>
+  </details>
+</div>
+<h2 class="sec">История сигналов ({n})</h2>
 {hist}""".format(
-        up=up, name=esc(e["name"]), aliases=esc(aliases), srcs=esc(srcs), st=st,
-        ob=outcome_badge(k), outcome=outcome, contacts=contacts_html(e.get("contacts")),
-        n=len(evs), hist=hist)
+        up=up, name=esc(e["name"]), summary=esc(summary), types=_type_labels(evs),
+        aliases=esc(aliases), srcs=esc(srcs), st=st, ob=outcome_badge(k), outcome=outcome,
+        contacts=contacts_html(e.get("contacts")), n=len(evs), hist=hist)

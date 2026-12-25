@@ -71,7 +71,9 @@ def e(v):
 
 def human_date(iso):
     d = datetime.date.fromisoformat(iso)
-    return d.strftime("%d.%m.%Y")
+    months = ("января", "февраля", "марта", "апреля", "мая", "июня",
+              "июля", "августа", "сентября", "октября", "ноября", "декабря")
+    return "%d %s %d" % (d.day, months[d.month - 1], d.year)
 
 
 def short_date(iso):
@@ -146,9 +148,11 @@ def page(up, active, wcount, title, body, desc):
   Данные в <code>data/reports/*.json</code>, список наблюдения в <code>data/watch.json</code>.
 </footer>
 </div>
+{snapshot}
 <script src="{up}assets/app.js"></script>
 </body></html>
-""".format(title=e(title), desc=e(desc), up=up, nav=nav(up, active, wcount), body=body)
+""".format(title=e(title), desc=e(desc), up=up, nav=nav(up, active, wcount), body=body,
+           snapshot=companies.snapshot_script())
 
 
 # ---------------------------------------------------------------- bits
@@ -163,17 +167,18 @@ def row(up, rep, a):
     first = sig.split(". ")[0]
     if not first.endswith("."):
         first += "."
-    return """<a class="rrow" href="{up}d/{date}-{aid}.html">
+    ckey = registry_key(a.get("company", ""))
+    return """<a class="rrow" href="{up}d/{date}-{aid}.html" data-ckey="{ckey}">
   <div>
-    <div class="who">{company} <span>{person}, {role}</span></div>
+    <div class="who"><span class="who-co">{company}</span> <span>{person}, {role}</span></div>
     <p class="what"><span class="why-lbl">Почему сейчас</span> {sig}</p>
   </div>
   <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div><div>{ob}</div></div>
 </a>""".format(
-        up=up, date=e(rep["date"]), aid=e(a.get("id", "")),
+        up=up, date=e(rep["date"]), aid=e(a.get("id", "")), ckey=e(ckey),
         company=e(a["company"]), person=e(a.get("person", "")), role=e(a.get("role", "")),
         sig=e(first), badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
-        ob=companies.chips(up, a.get("company", "")),
+        ob=companies.outcome_badge(ckey),
     )
 
 
@@ -231,23 +236,38 @@ def day_body(rep, reports, up, permalink):
     pager = '<div class="pager">%s<span></span>%s</div>' % (prev_link, next_link) if (prev_link or next_link) else ""
     chips = "".join('<span class="chip">%s</span>' % e(c) for c in rep.get("chips", []))
     d = datetime.date.fromisoformat(rep["date"])
+    n = len(addrs)
+    if up == "":
+        if n == 1:
+            sub = "Один адресат на сегодня. В карточке: повод, письмо, контакты и цепочка касаний."
+        else:
+            sub = "%d адресатов на сегодня. В карточке каждого: повод, письмо, контакты и цепочка касаний." % n
+        changes = companies.change_panel(up)
+    else:
+        if n == 1:
+            sub = "Один адресат в этот день. В карточке: повод, письмо, контакты и цепочка касаний."
+        else:
+            sub = "%d адресатов в этот день. В карточке каждого: повод, письмо, контакты и цепочка касаний." % n
+        changes = ""
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>{date}</span></div>
 <div class="head">
   <div>
     <h1>{h1}</h1>
     <p class="sub">{sub}</p>
-    <div class="chips">{chips}{strip}</div>
   </div>
 </div>
-<h2 class="sec">Кому писать<span class="hint">нажми на строку, откроется карточка с письмами</span></h2>
+{changes}
+<h2 class="sec">Кому писать<span class="hint">откройте строку, внутри письмо и контакты</span></h2>
 <div class="rows">{rows}</div>
-<details class="run-more"><summary>Цифры прогона и источники</summary>{metrics}</details>
+<details class="run-more"><summary>Цифры и источники</summary>
+<div class="run-chips">{chips}{strip}</div>{metrics}
+</details>
 {excluded}
 {pager}
 <p class="note">Постоянная ссылка на этот день: <a href="{permalink}">{permalink}</a></p>""".format(
         up=up, date=e(human_date(rep["date"])),
         h1=e("%s, %s" % (human_date(rep["date"]), WD[d.weekday()])),
-        sub=e(rep.get("summary", "")), chips=chips, strip=source_strip(rep, up),
+        sub=e(sub), changes=changes, chips=chips, strip=source_strip(rep, up),
         metrics=metrics(rep), rows=rows, excluded=excluded_block(rep), pager=pager,
         permalink=e(permalink),
     )
@@ -359,9 +379,8 @@ def deal_body(rep, a, idx, up):
 <a href="{up}day/{date}.html">{short}</a><span class="sep">/</span><span>{company}</span></div>
 <div class="head">
   <div>
-    <h1>{company}</h1>
+    <h1>{company_link}</h1>
     <p class="person"><b>{person}</b> <span>{role}</span></p>
-    <p class="note">{co_link}</p>
   </div>
   <div class="meta">{badge}<span class="badge plain">{fresh}</span> {ob}</div>
 </div>
@@ -395,6 +414,7 @@ def deal_body(rep, a, idx, up):
 
 <div class="pager">{pager}</div>""".format(
         up=up, date=e(rep["date"]), short=e(short_date(rep["date"])),
+        company_link=companies.company_link(a["company"], up, registry_key(a["company"])),
         company=e(a["company"]), person=e(a.get("person", "")), role=e(a.get("role", "")),
         badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
         sigdate=e(sig.get("date", "")), sigtext=e(sig.get("text", "")), src=src,
@@ -551,24 +571,23 @@ def second_look_body(second, reports, up):
             )
         contacts_html = "".join(contact_items)
         note = a.get("contacts_note", "")
-        useful = ""
-        if links_html or contacts_html:
-            useful = """
-  <div class="sl-useful">
-    <div><h4>Полезные ссылки</h4><ul class="sl-linklist">{links}</ul></div>
-    <div><h4>Контакты</h4><ul class="sl-contactlist">{contacts}</ul>{note}</div>
+        contacts_block = """
+  <div class="sl-contacts">
+    <h4>Контакты</h4><ul class="sl-contactlist">{contacts}</ul>{note}
   </div>""".format(
-                links=links_html or "<li>ссылок пока нет</li>",
-                contacts=contacts_html or "<li>контакт не найден</li>",
-                note='<p class="sl-cnote">%s</p>' % e(note) if note else "",
-            )
+            contacts=contacts_html or "<li>контакт не найден</li>",
+            note='<p class="sl-cnote">%s</p>' % e(note) if note else "",
+        )
+        links_details = """<details class="sl-det">
+    <summary>Ссылки и источники ({n})</summary>
+    <ul class="sl-linklist">{links}</ul>
+  </details>""".format(n=len(links), links=links_html or "<li>ссылок пока нет</li>")
         cards.append("""<article class="sl-card" data-sdecision="{decision}">
   <div class="sl-top">
     <div><div class="sl-company">{company}</div><div class="sl-meta">{dates}</div></div>
     <span class="badge {color}">{label}</span>
   </div>
   <div class="sl-signal">{signal}</div>
-  <div class="sl-why"><span class="k">Почему не взяли</span> {why}</div>
   <div class="sl-grid">
     <div><h4>Что здесь интересного</h4><p>{interesting}</p></div>
     <div><h4>Другой заход</h4><p><b>Через: {via}.</b> {approach}</p></div>
@@ -576,13 +595,17 @@ def second_look_body(second, reports, up):
   <div class="sl-foot">
     <div><span>Первый шаг</span> {step}</div>
     <div><span>Когда</span> {when}</div>
-  </div>{useful}
+  </div>{contacts}
+  <details class="sl-det">
+    <summary>Почему не взяли</summary>
+    <div class="sl-why">{why}</div>
+  </details>{links}
 </article>""".format(
             decision=e(decision), company=e(key), dates=e(dates),
             color=e(color), label=e(label), signal=e(signal), why=e(why),
             interesting=e(interesting), via=e(via), approach=e(approach),
             step=e(step or "уточняется"), when=e(when or "уточняется"),
-            useful=useful,
+            contacts=contacts_block, links=links_details,
         ))
 
     fbuttons = ['<button class="on" data-sfilter="all">все <b>%d</b></button>' % counts["all"]]
@@ -601,8 +624,15 @@ def second_look_body(second, reports, up):
     ]
     lead = ("Кандидаты, которые не попали в дневной отчёт за неделю %s - %s. "
             "Это не окончательный отказ: у части есть другой заход, другая роль или другой повод. "
-            "Повторные сигналы по одной компании сведены в одну карточку."
+            "Повторные сигналы по одной компании сведены в одну карточку. "
+            "Сначала показаны десять свежих карточек, остальные под раскрытием."
             % (short_date(ws.isoformat()), short_date(we.isoformat())))
+    primary = "".join(cards[:10])
+    rest = "".join(cards[10:])
+    more = ""
+    if rest:
+        more = ('<details class="sl-more"><summary>Показать остальные карточки (%d)</summary>%s</details>'
+                % (len(cards) - 10, rest))
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Второй заход</span></div>
 <div class="head"><div>
   <h1>Второй заход</h1>
@@ -613,9 +643,12 @@ def second_look_body(second, reports, up):
   <div class="sl-filters">{buttons}</div>
   {cards}
 </div>
-<p class="note">Обновлено {updated}. Сюда автоматически попадает всё из поля excluded дневных отчётов за текущую неделю. Разбор и альтернативный заход хранятся в <code>data/second_look.json</code>. Если разбора ещё нет, карточка появится с пометкой.</p>""".format(
+<details class="sl-about"><summary>Как устроен раздел</summary>
+<p class="note">Обновлено {updated}. Сюда автоматически попадает всё из поля excluded дневных отчётов за текущую неделю. Разбор и альтернативный заход хранятся в <code>data/second_look.json</code>. Если разбора ещё нет, карточка появится с пометкой.</p>
+</details>""".format(
         up=up, lead=e(lead), chips="".join(chips),
-        buttons="".join(fbuttons), cards="".join(cards) or '<p class="note">За эту неделю записей нет.</p>',
+        buttons="".join(fbuttons),
+        cards=(primary + more) or '<p class="note">За эту неделю записей нет.</p>',
         updated=e(second.get("updated", "")),
     )
 

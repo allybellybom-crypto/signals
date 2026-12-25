@@ -86,6 +86,8 @@
     btn.addEventListener("click", function () {
       slb.forEach(function (b) { b.classList.toggle("on", b === btn); });
       var f = btn.getAttribute("data-sfilter");
+      var slm = document.querySelector(".sl-more");
+      if (f !== "all" && slm) slm.open = true;
       slc.forEach(function (card) {
         card.hidden = !(f === "all" || card.getAttribute("data-sdecision") === f);
       });
