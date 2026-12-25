@@ -29,6 +29,17 @@ RADAR = ROOT / "data" / "radar.json"
 
 sys.path.insert(0, str(ROOT))
 import analytics
+import companies
+
+
+def registry_key(name):
+    try:
+        e = companies.registry.resolve(name)
+        if e:
+            return e["key"]
+    except Exception:
+        pass
+    return companies.registry.key_for(name)
 
 WD = ["понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"]
 
@@ -100,9 +111,10 @@ def check_artifacts(reports, watch, second=None):
 # ---------------------------------------------------------------- shell
 
 def nav(up, active, wcount):
-    items = [("index.html", "Сегодня"), ("watch.html", "За кем следить"),
+    items = [("index.html", "Сегодня"), ("analytics.html", "Рынок"),
+             ("companies.html", "Компании"),
              ("second-look.html", "Второй заход"),
-             ("analytics.html", "Аналитика"),
+             ("watch.html", "За кем следить"),
              ("sources.html", "Источники"), ("archive.html", "Архив")]
     out = []
     for href, label in items:
@@ -156,11 +168,12 @@ def row(up, rep, a):
     <div class="who">{company} <span>{person}, {role}</span></div>
     <p class="what">{sig}</p>
   </div>
-  <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div></div>
+  <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div><div>{ob}</div></div>
 </a>""".format(
         up=up, date=e(rep["date"]), aid=e(a.get("id", "")),
         company=e(a["company"]), person=e(a.get("person", "")), role=e(a.get("role", "")),
         sig=e(first), badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
+        ob=companies.chips(up, a.get("company", "")),
     )
 
 
@@ -348,8 +361,9 @@ def deal_body(rep, a, idx, up):
   <div>
     <h1>{company}</h1>
     <p class="person"><b>{person}</b> <span>{role}</span></p>
+    <p class="note">{co_link}</p>
   </div>
-  <div class="meta">{badge}<span class="badge plain">{fresh}</span></div>
+  <div class="meta">{badge}<span class="badge plain">{fresh}</span> {ob}</div>
 </div>
 
 <article class="card">
@@ -389,6 +403,8 @@ def deal_body(rep, a, idx, up):
         chain=chain or "<li><div class='day'>Д0</div><div><b>Письмо</b><p>Шаги не заданы.</p></div></li>",
         touch=touch, stop=e(deal.get("stop", "")), pager="".join(pager),
         contacts=contacts,
+        co_link=companies.history_link(a["company"], up),
+        ob=companies.outcome_badge(registry_key(a["company"])),
     )
 
 
@@ -683,9 +699,27 @@ def main():
         encoding="utf-8")
     if radar:
         (ROOT / "analytics.html").write_text(
-            page("", "analytics", wcount, "Аналитика рынка", analytics.body(radar, ""),
+            page("", "analytics", wcount, "Рынок", analytics.body(radar, ""),
                  "Журнал сигналов и справочник компаний: сейчас и в динамике."),
             encoding="utf-8")
+        (ROOT / "companies.html").write_text(
+            page("", "companies", wcount, "Компании", companies.body(radar, ""),
+                 "Единый справочник компаний, история сигналов и отметки касаний."),
+            encoding="utf-8")
+        cdir = ROOT / "company"
+        cdir.mkdir(exist_ok=True)
+        wanted = set()
+        for ent in companies.registry.load().get("companies", []):
+            slug = ent.get("slug") or companies.registry.slug_for(ent["key"])
+            wanted.add(slug + ".html")
+            (cdir / (slug + ".html")).write_text(
+                page("../", "companies", wcount, ent["name"],
+                     companies.detail(ent["key"], "../"),
+                     "История сигналов и контакты: %s." % ent["name"]),
+                encoding="utf-8")
+        for old in cdir.glob("*.html"):
+            if old.name not in wanted:
+                old.unlink()
     (ROOT / "sources.html").write_text(
         page("", "sources", wcount, "Источники и дыры", sources_body(latest, ""),
              "Состояние источников и дыры покрытия в прогоне."),
@@ -695,7 +729,7 @@ def main():
              "Архив отчётов по датам."),
         encoding="utf-8")
 
-    print("собрано: index.html, %d страниц дней, %d карточек, watch, second-look, analytics, sources, archive"
+    print("собрано: index.html, %d страниц дней, %d карточек, watch, second-look, analytics, companies, sources, archive"
           % (len(reports), sum(len(r.get("addressees", [])) for r in reports)))
 
 

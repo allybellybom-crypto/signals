@@ -399,3 +399,20 @@ footer code{background:#eae6dc;padding:1px 5px;border-radius:4px;font-size:11.5p
   .an-barcol{min-width:14px}
   .an-xlab{font-size:9px}
 }
+
+/* компании и история сигналов */
+.cotable{width:100%;border-collapse:collapse;font-size:14px}
+.cotable th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line,#e5e7eb);color:var(--muted,#6b7280);font-weight:600}
+.cotable td{padding:8px 10px;border-bottom:1px solid var(--line,#eef0f3);vertical-align:top}
+.cotable tr:hover td{background:rgba(0,0,0,.025)}
+.co-filter{width:100%;max-width:420px;padding:8px 11px;border:1px solid var(--line,#dfe3e8);border-radius:8px;font:inherit}
+.review-list{margin:8px 0 0;padding-left:18px}
+.review-list li{margin-bottom:10px}
+.ev-list{list-style:none;padding:0;margin:0 0 30px}
+.ev-item{padding:14px 0;border-bottom:1px solid var(--line,#eef0f3)}
+.ev-top{font-size:13px;color:var(--muted,#6b7280);margin-bottom:4px}
+.ev-title{font-weight:600;margin-bottom:4px}
+.ev-text{font-size:14px;color:#374151;margin-bottom:6px}
+.ev-meta{font-size:12px;color:var(--muted,#6b7280)}
+.plainlist{margin:0;padding-left:18px;font-size:14px}
+body{--line:#e5e7eb;--muted:#6b7280}
