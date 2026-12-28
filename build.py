@@ -713,6 +713,13 @@ def main():
     except Exception as ex:
         print("radar: обновление не удалось, беру прежний radar.json:", ex)
     radar = json.loads(RADAR.read_text(encoding="utf-8")) if RADAR.exists() else {}
+    try:
+        import lmcraft_radar as lmradar_mod
+        lmradar_mod.build()
+    except Exception as ex:
+        print("lmcraft_radar: обновление не удалось, беру прежний файл:", ex)
+    lmradar_path = ROOT / "data" / "lmcraft_radar.json"
+    lmradar = json.loads(lmradar_path.read_text(encoding="utf-8")) if lmradar_path.exists() else {}
 
     bad = check_artifacts(reports, watch, second)
     if bad and not force:
@@ -776,8 +783,8 @@ def main():
             old.unlink()
     if radar:
         (ROOT / "analytics.html").write_text(
-            page("", "analytics", wcount, "Рынок", analytics.body(radar, ""),
-                 "Журнал сигналов и справочник компаний: сейчас и в динамике."),
+            page("", "analytics", wcount, "Рынок", analytics.body(radar, "", lmradar),
+                 "Журнал сигналов и справочник компаний: сейчас, в динамике и отдельный контур LMCraft."),
             encoding="utf-8")
         (ROOT / "companies.html").write_text(
             page("", "companies", wcount, "Компании", companies.body(radar, ""),

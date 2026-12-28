@@ -141,7 +141,7 @@ def stack_chart(series, labels, colors, order):
     return '<div class="an-chart">%s</div><div class="an-legend">%s</div>' % ("".join(out), legend)
 
 
-def body(radar, up=""):
+def body(radar, up="", lmradar=None):
     groups = radar.get("groups", [])
     labels = {g["id"]: g.get("short") or g.get("label") for g in groups}
     colors = radar.get("group_colors", {})
@@ -156,6 +156,9 @@ def body(radar, up=""):
     market = radar.get("market", [])
     families = radar.get("role_families", [])
     series = radar.get("series", {})
+    lm = lmradar or {}
+    lmt = lm.get("totals", {})
+    lm_fresh = lm.get("fresh", [])
 
     labels_full = {g["id"]: g.get("label", g["id"]) for g in groups}
     labels_full["other"] = "Прочее"
@@ -409,12 +412,89 @@ def body(radar, up=""):
         e(radar.get("method", "")), e(radar.get("note", "")),
     )
 
+    # ------------------------------------------------------------ LMCraft
+    lm_rows = []
+    for x in lm_fresh:
+        status = x.get("status") or "candidate"
+        if status == "card":
+            st = badge("карточка", "green")
+            if x.get("card_slug"):
+                st += ' <a href="lm/%s.html">открыть</a>' % e(x["card_slug"])
+        elif status == "excluded":
+            st = badge("отклонён", "plain")
+        else:
+            st = badge("кандидат", "amber")
+        src = ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else ""
+        comp = x.get("company") or ""
+        comp_html = ("<b>%s</b>" % e(comp)) if comp else '<span class="an-muted">не определена</span>'
+        lm_rows.append(
+            '<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s %s <span class="an-muted an-small">%s</span></td></tr>'
+            % (e(d(x.get("date", ""))), comp_html, e(x.get("title", "")), src, st,
+               "" if not x.get("score") else '<span class="an-muted an-small">балл %d</span>' % x.get("score", 0),
+               e(x.get("source", "")))
+        )
+    lm_head = ("<table><thead><tr><th>Дата</th><th>Компания</th><th>Сигнал</th>"
+               "<th>Источник</th><th>Статус</th></tr></thead><tbody>%s</tbody></table>")
+    if lm_rows:
+        lm_table = lm_head % "".join(lm_rows[:25])
+        if len(lm_rows) > 25:
+            lm_table += ('<details class="an-more"><summary>Показать остальные (%d)</summary>'
+                         '<div style="overflow-x:auto">%s</div></details>'
+                         % (len(lm_rows) - 25, lm_head % "".join(lm_rows[25:])))
+    else:
+        lm_table = '<div class="an-empty">Сигналов LMCraft в журнале пока нет.</div>'
+
+    lm_prod = bar_rows(lm.get("by_product") or [], {}, {}) if (lm.get("by_product") or []) else '<div class="an-empty">Карточек пока нет.</div>'
+    lm_str = bar_rows(lm.get("by_strength") or [], {}, {}) if (lm.get("by_strength") or []) else '<div class="an-empty">Карточек пока нет.</div>'
+
+    lm_panel = """
+<div class="an-panel" data-apanel="lmcraft" hidden>
+  <div class="metrics an-metrics">
+    <div class="metric"><div class="k">Сигналов за 30 дней</div><div class="v">%d</div><div class="d">в журнале всего %d</div></div>
+    <div class="metric"><div class="k">Компаний с сигналами</div><div class="v">%d</div><div class="d">уникальных за 30 дней</div></div>
+    <div class="metric"><div class="k">Карточек</div><div class="v">%d</div><div class="d">полный разбор сделан</div></div>
+    <div class="metric"><div class="k">Сильных карточек</div><div class="v">%d</div><div class="d">сила сигнала: сильный</div></div>
+  </div>
+
+  <div class="an-grid">
+    <div class="an-card">
+      <h3 class="an-h">Карточки по продуктам</h3>
+      <p class="an-sub">Какие продукты LMCraft названы в карточках: Gateway, Workspace, Enterprise Access.</p>
+      %s
+    </div>
+    <div class="an-card">
+      <h3 class="an-h">Карточки по силе сигнала</h3>
+      <p class="an-sub">Распределение сделанных карточек по силе: сильный, средний, слабый.</p>
+      %s
+    </div>
+  </div>
+
+  <div class="an-card">
+    <h3 class="an-h">Свежие сигналы LMCraft</h3>
+    <p class="an-sub">Отдельный журнал: поиск по своим запросам и источникам. Кандидат это сигнал, из которого ещё не сделана карточка. Карточка открывается по ссылке рядом со статусом.</p>
+    %s
+  </div>
+
+  <div class="an-card">
+    <h3 class="an-h">Как считается LMCraft</h3>
+    <p class="an-sub">%s</p>
+    <p class="an-sub">%s</p>
+  </div>
+</div>
+""" % (
+        lmt.get("signals_30d", 0), lmt.get("journal_total", 0),
+        lmt.get("companies_30d", 0),
+        lmt.get("cards", 0), lmt.get("strong_cards", 0),
+        lm_prod, lm_str, lm_table,
+        e(lm.get("method", "")), e(lm.get("note", "")),
+    )
+
     return """
 <div class="crumbs"><a href="%sindex.html">Сегодня</a><span class="sep">/</span><span>Рынок</span></div>
 <div class="head">
   <div>
     <h1>Рынок</h1>
-    <p class="sub">Кто ищет людей, у кого меняется программа лояльности, кто клиент конкурента, где назначаются руководители. Вкладка «Сейчас» показывает момент, вкладка «Динамика» показывает тренды. Справочник компаний живёт в разделе «Компании».</p>
+    <p class="sub">Кто ищет людей, у кого меняется программа лояльности, кто клиент конкурента, где назначаются руководители. Вкладка «Сейчас» показывает момент, вкладка «Динамика» показывает тренды, вкладка «LMCraft» показывает отдельный журнал сигналов по внутреннему контуру ИИ. Справочник компаний живёт в разделе «Компании».</p>
   </div>
   <div class="meta"><span class="chip">обновлено %s</span><span class="chip">данных за 14 дней: %d</span></div>
 </div>
@@ -423,7 +503,9 @@ def body(radar, up=""):
 <div class="an-tabs" role="tablist">
   <button class="an-tab on" data-atab="now" role="tab">Сейчас</button>
   <button class="an-tab" data-atab="trend" role="tab">Динамика</button>
+  <button class="an-tab" data-atab="lmcraft" role="tab">LMCraft</button>
 </div>
 %s
 %s
-""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), "", now, trend)
+%s
+""" % (e(up), e(radar.get("updated", "")), t.get("events_14d", 0), "", now, trend, lm_panel)

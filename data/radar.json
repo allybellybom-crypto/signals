@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25 18:36",
+ "updated": "2026-12-28 10:15",
  "as_of": "2026-12-25",
- "period_start": "2026-12-08",
- "period_end": "2026-12-25",
+ "period_start": "2026-10-06",
+ "period_end": "2026-12-28",
  "note": "Журнал событий и справочник компаний. События из отчётов, списка наблюдения, второго захода и ежедневной ленты.",
  "groups": [
   {
@@ -56,6 +56,16 @@
    "total": 32
   },
   {
+   "id": "cases",
+   "label": "Кейсы и внедрения",
+   "short": "Кейсы",
+   "color": "#80602f",
+   "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
+   "count": 21,
+   "companies": 21,
+   "total": 24
+  },
+  {
    "id": "loyalty",
    "label": "Лояльность",
    "short": "Лояльность",
@@ -64,16 +74,6 @@
    "count": 17,
    "companies": 17,
    "total": 23
-  },
-  {
-   "id": "cases",
-   "label": "Кейсы и внедрения",
-   "short": "Кейсы",
-   "color": "#80602f",
-   "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
-   "count": 16,
-   "companies": 16,
-   "total": 18
   },
   {
    "id": "people",
@@ -113,7 +113,7 @@
    "description": "Люди, которые выступают на конференциях, форумах, вебинарах и в подкастах по CRM, клиентскому маркетингу и электронной коммерции.",
    "count": 2,
    "companies": 2,
-   "total": 2
+   "total": 4
   },
   {
    "id": "market",
@@ -155,12 +155,12 @@
   "other": "#8a857a"
  },
  "totals": {
-  "companies": 115,
-  "companies_all": 134,
-  "events": 196,
-  "active_events": 133,
-  "events_14d": 95,
-  "events_7d": 44,
+  "companies": 123,
+  "companies_all": 142,
+  "events": 204,
+  "active_events": 141,
+  "events_14d": 100,
+  "events_7d": 49,
   "hot": 6,
   "hiring": 61,
   "loyalty": 25,
@@ -6051,6 +6051,174 @@
    ]
   },
   {
+   "company": "последней миле",
+   "key": "последней миле",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 5,
+   "last_date": "2026-12-11",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "title": "Пара зарубежных партнерств. • Ocado Group и Marks & Spencer наконец договорились . Компании вели финансовый спор, касающ",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-11",
+     "title": "Пара зарубежных партнерств. • Ocado Group и Marks & Spencer наконец договорились . Компании вели финансовый спор, касающ",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "tg/retailtoday",
+     "url": "https://t.me/retailtoday/11237"
+    }
+   ]
+  },
+  {
+   "company": "Не все должны быть визионерами",
+   "key": "не все должны быть визионерами",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 5,
+   "last_date": "2026-12-01",
+   "types": [
+    {
+     "id": "speakers",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-01",
+    "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
+    "types": [
+     "speakers"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-01",
+     "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
+     "types": [
+      "speakers"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sostav",
+     "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html"
+    }
+   ]
+  },
+  {
+   "company": "Забота как часть продукта",
+   "key": "забота как часть продукта",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 5,
+   "last_date": "2026-10-06",
+   "types": [
+    {
+     "id": "speakers",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-10-06",
+    "title": "«Забота как часть продукта»: интервью с Евгенией Паленовой",
+    "types": [
+     "speakers"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-10-06",
+     "title": "«Забота как часть продукта»: интервью с Евгенией Паленовой",
+     "types": [
+      "speakers"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sostav",
+     "url": "https://www.sostav.ru/publication/intervyu-soyurano-v-sadu-87435.html"
+    }
+   ]
+  },
+  {
+   "company": "Легко собраться",
+   "key": "легко собраться",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "Кейс «Легко собраться»: как с помощью пазла напомнили о ценности небольших пожертвований",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "Кейс «Легко собраться»: как с помощью пазла напомнили о ценности небольших пожертвований",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sostav",
+     "url": "https://www.sostav.ru/publication/kejs-legko-sobratsya-89832.html"
+    }
+   ]
+  },
+  {
    "company": "Giper.fm (ООО Гипер)",
    "key": "giper fm",
    "status": "в отчёте",
@@ -6185,6 +6353,174 @@
     {
      "label": "Telegram, helpfulmarketing: разбор эфира",
      "url": "https://t.me/helpfulmarketing/1357"
+    }
+   ]
+  },
+  {
+   "company": "Ведомости",
+   "key": "ведомости",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "В России могут начать проверять творческие задания на ЕГЭ при помощи ИИ - право на апелляцию сохранится",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "В России могут начать проверять творческие задания на ЕГЭ при помощи ИИ - право на апелляцию сохранится",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "RB.ru",
+     "url": "https://rb.ru/news/v-rossii-mogut-nachat-proveryat-tvorcheskie-zadaniya-na-ege-pri-pomoshi-ii-pravo-na-apellyaciyu-sohranitsya/"
+    }
+   ]
+  },
+  {
+   "company": "Триколор",
+   "key": "триколор",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sostav",
+     "url": "https://www.sostav.ru/publication/kejs-trikolor-89745.html"
+    }
+   ]
+  },
+  {
+   "company": "Мы улучшили LLM-модель",
+   "key": "мы улучшили llm модель",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "«Мы улучшили LLM-модель», - гордится инженер проекта. Но как об этом рассказать широкой аудитории и превратить внедрение",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "«Мы улучшили LLM-модель», - гордится инженер проекта. Но как об этом рассказать широкой аудитории и превратить внедрение",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "tg/adindex",
+     "url": "https://t.me/adindex/29750"
+    }
+   ]
+  },
+  {
+   "company": "День Бренда",
+   "key": "день бренда",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "Все кейсы с конференции «День Бренда» в одной подборке Собрали выступления представителей брендов и агентств, которые",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "Все кейсы с конференции «День Бренда» в одной подборке Собрали выступления представителей брендов и агентств, которые",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "tg/adindex",
+     "url": "https://t.me/adindex/29760"
     }
    ]
   },
@@ -8820,6 +9156,20 @@
  ],
  "latest_events": [
   {
+   "date": "2026-12-28",
+   "company": "Легко собраться",
+   "title": "Кейс «Легко собраться»: как с помощью пазла напомнили о ценности небольших пожертвований",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.sostav.ru/publication/kejs-legko-sobratsya-89832.html",
+   "person": "",
+   "role": ""
+  },
+  {
    "date": "2026-12-25",
    "company": "О'Кей (ГК О'КЕЙ)",
    "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора магазина д",
@@ -9060,6 +9410,62 @@
    "url": "",
    "person": "",
    "role": "CRM-маркетолог"
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Ведомости",
+   "title": "В России могут начать проверять творческие задания на ЕГЭ при помощи ИИ - право на апелляцию сохранится",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://rb.ru/news/v-rossii-mogut-nachat-proveryat-tvorcheskie-zadaniya-na-ege-pri-pomoshi-ii-pravo-na-apellyaciyu-sohranitsya/",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Триколор",
+   "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.sostav.ru/publication/kejs-trikolor-89745.html",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Мы улучшили LLM-модель",
+   "title": "«Мы улучшили LLM-модель», - гордится инженер проекта. Но как об этом рассказать широкой аудитории и превратить внедрение",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://t.me/adindex/29750",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-25",
+   "company": "День Бренда",
+   "title": "Все кейсы с конференции «День Бренда» в одной подборке Собрали выступления представителей брендов и агентств, которые",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://t.me/adindex/29760",
+   "person": "",
+   "role": ""
   },
   {
    "date": "2026-12-25",
@@ -10591,84 +10997,12 @@
    "url": "https://ryazan.hh.ru/vacancy/139851796",
    "person": "роль без имени",
    "role": "руководитель CRM, lifecycle-маркетинг"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "Wildberries (RWB)",
-   "title": "RWB (Wildberries & Russ) открыла вакансию менеджера по работе с клиентами направления «Платформа Роста», Москва, публикация 10.12.2026. Параллельно компания заявила позицию по идентификации на маркетплейсах через Max: считает ее д",
-   "types": [
-    "hiring",
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140357415",
-   "person": "роль без имени",
-   "role": "руководитель направления по работе с клиентами, Платформа Роста"
-  },
-  {
-   "date": "2026-12-10",
-   "company": "Мэлон Фэшн Груп",
-   "title": "АО «Мэлон Фэшн Груп» (Санкт-Петербург) объявило запрос предложений на выбор платформы Customer Data Platform с функциональностью управления клиентскими данными, сегментацией, маркетинговыми коммуникациями и автоматизацией CRM-марк",
-   "types": [
-    "competitor",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.bicotender.ru/it-kompiutery-sviaz/vybor-platformy-customer-data-platform-cdp-s-funkcionalnostiu-upravleniia-klientskimi-dannymi-segmentaciei-g-sankt-peterburg-tender346439019.html",
-   "person": "Анна Тютчева",
-   "role": "директор по маркетингу"
-  },
-  {
-   "date": "2026-12-10",
-   "company": "Золотое Яблоко",
-   "title": "Бьюти-ритейлер «Золотое Яблоко» сокращает сроки вывода новых брендов и продуктов в продажу в 3 раза, чтобы быстрее реагировать на изменение спроса и эффективнее тестировать покупательский интерес. Для этого компания развивает коми",
-   "types": [
-    "product",
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.retail.ru/rbc/pressreleases/zolotoe-yabloko-uskorit-vyvod-novinok-na-polku/",
-   "person": "Никита Чепрасов",
-   "role": "директор по электронной коммерции"
-  },
-  {
-   "date": "2026-12-10",
-   "company": "КуулКлевер (МясновЪ)",
-   "title": "Открыта вакансия Team Lead CRM, руководитель группы CRM-маркетинга, Нижний Новгород. Компания управляет сетями МясновЪ и Отдохни. В заголовке вакансии конкретная платформа не названа.",
-   "types": [
-    "hiring"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140128739",
-   "person": "роль без имени",
-   "role": "коммерческий или маркетинг-директор, решает найм CRM-команды"
-  },
-  {
-   "date": "2026-12-10",
-   "company": "МКК Срочноденьги",
-   "title": "Открыта вакансия CRM/CVM Lead в Нижнем Новгороде. Вакансия попала в выдачу по запросу CDP. Конкретная платформа в заголовке не названа.",
-   "types": [
-    "hiring",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/138169042",
-   "person": "роль без имени",
-   "role": "директор по маркетингу, нанимает CRM/CVM Lead"
   }
  ],
  "series": {
   "dates": [
+   "2026-10-06",
+   "2026-12-01",
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
@@ -10682,13 +11016,16 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-28"
   ],
   "total": [
+   1,
+   1,
    4,
    3,
    10,
-   9,
+   10,
    9,
    5,
    16,
@@ -10698,9 +11035,12 @@
    14,
    4,
    10,
-   10
+   14,
+   1
   ],
   "addressees": [
+   0,
+   0,
    4,
    3,
    10,
@@ -10714,9 +11054,12 @@
    10,
    4,
    9,
-   10
+   10,
+   0
   ],
   "excluded": [
+   0,
+   0,
    6,
    3,
    5,
@@ -10730,10 +11073,13 @@
    5,
    3,
    6,
-   5
+   5,
+   0
   ],
   "by_type": {
    "hiring": [
+    0,
+    0,
     4,
     0,
     5,
@@ -10747,10 +11093,13 @@
     8,
     1,
     5,
-    6
+    6,
+    0
    ],
    "people": [
     0,
+    0,
+    0,
     1,
     0,
     1,
@@ -10763,9 +11112,12 @@
     0,
     0,
     0,
-    2
+    2,
+    0
    ],
    "loyalty": [
+    0,
+    0,
     2,
     1,
     0,
@@ -10779,9 +11131,12 @@
     3,
     0,
     2,
-    1
+    1,
+    0
    ],
    "product": [
+    0,
+    0,
     3,
     3,
     2,
@@ -10795,9 +11150,12 @@
     5,
     1,
     2,
-    2
+    2,
+    0
    ],
    "competitor": [
+    0,
+    0,
     4,
     0,
     2,
@@ -10811,9 +11169,12 @@
     5,
     1,
     4,
-    1
+    1,
+    0
    ],
    "business": [
+    0,
+    0,
     1,
     3,
     5,
@@ -10827,12 +11188,15 @@
     7,
     3,
     4,
-    8
+    8,
+    0
    ],
    "pain": [
     0,
     0,
     0,
+    0,
+    0,
     1,
     0,
     0,
@@ -10841,6 +11205,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
@@ -10851,7 +11216,10 @@
     0,
     0,
     0,
+    0,
+    0,
     1,
+    0,
     0,
     0,
     0,
@@ -10862,6 +11230,8 @@
     0
    ],
    "readiness": [
+    0,
+    0,
     2,
     1,
     2,
@@ -10875,9 +11245,12 @@
     7,
     1,
     3,
-    2
+    2,
+    0
    ],
    "speakers": [
+    1,
+    1,
     0,
     0,
     0,
@@ -10891,13 +11264,16 @@
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "cases": [
     0,
     0,
     0,
-    1,
+    0,
+    0,
+    2,
     4,
     0,
     1,
@@ -10907,9 +11283,12 @@
     1,
     0,
     5,
-    2
+    6,
+    1
    ],
    "other": [
+    0,
+    0,
     0,
     0,
     1,
@@ -10923,12 +11302,73 @@
     2,
     0,
     1,
+    0,
     0
    ]
   }
  },
  "method": "Сигнал считается событием с датой, компанией и источником. В динамике учитываются события с датой; список наблюдения без даты входит в общий итог и профили компаний.",
  "review": [
+  {
+   "id": "4522e88655c423",
+   "company": "Легко собраться",
+   "company_key": "легко собраться",
+   "date": "2026-12-28",
+   "title": "Кейс «Легко собраться»: как с помощью пазла напомнили о ценности небольших пожертвований",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
+  },
+  {
+   "id": "95b639dfedfc8e",
+   "company": "Ведомости",
+   "company_key": "ведомости",
+   "date": "2026-12-25",
+   "title": "В России могут начать проверять творческие задания на ЕГЭ при помощи ИИ - право на апелляцию сохранится",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
+  },
+  {
+   "id": "f5e34e56b7d248",
+   "company": "Триколор",
+   "company_key": "триколор",
+   "date": "2026-12-25",
+   "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
+  },
+  {
+   "id": "6a74d510a55b2f",
+   "company": "Мы улучшили LLM-модель",
+   "company_key": "мы улучшили llm модель",
+   "date": "2026-12-25",
+   "title": "«Мы улучшили LLM-модель», - гордится инженер проекта. Но как об этом рассказать широкой аудитории и превратить внедрение",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
+  },
+  {
+   "id": "24b77c7a11b6d3",
+   "company": "День Бренда",
+   "company_key": "день бренда",
+   "date": "2026-12-25",
+   "title": "Все кейсы с конференции «День Бренда» в одной подборке Собрали выступления представителей брендов и агентств, которые",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
+  },
   {
    "id": "a0371205c7f71b",
    "company": "Магнит",
@@ -10940,14 +11380,50 @@
    "confidence": 0.6,
    "reason": "нет ссылки",
    "status": "на проверке"
+  },
+  {
+   "id": "6be0434e528d89",
+   "company": "последней миле",
+   "company_key": "последней миле",
+   "date": "2026-12-11",
+   "title": "Пара зарубежных партнерств. • Ocado Group и Marks & Spencer наконец договорились . Компании вели финансовый спор, касающ",
+   "origin": "feed",
+   "strength": 3,
+   "confidence": 0.72,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
+  },
+  {
+   "id": "1c0408378dd903",
+   "company": "Не все должны быть визионерами",
+   "company_key": "не все должны быть визионерами",
+   "date": "2026-12-01",
+   "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
+   "origin": "feed",
+   "strength": 3,
+   "confidence": 0.72,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
+  },
+  {
+   "id": "7149c5d3ae0547",
+   "company": "Забота как часть продукта",
+   "company_key": "забота как часть продукта",
+   "date": "2026-10-06",
+   "title": "«Забота как часть продукта»: интервью с Евгенией Паленовой",
+   "origin": "feed",
+   "strength": 3,
+   "confidence": 0.72,
+   "reason": "новая компания, нет ссылки",
+   "status": "на проверке"
   }
  ],
  "journal": {
-  "count": 201,
+  "count": 209,
   "origins": {
+   "feed": 12,
    "report": 107,
    "excluded": 74,
-   "feed": 4,
    "second_look": 3,
    "watch": 13
   }
