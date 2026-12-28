@@ -169,13 +169,7 @@ def _tokens(s):
 
 
 def _is_dup(a, b):
-    da, db = _event_date(a), _event_date(b)
-    if da and db and da != db:
-        return False
-    ta, tb = _tokens(a.get("title") or a.get("text") or ""), _tokens(b.get("title") or b.get("text") or "")
-    if not ta or not tb:
-        return False
-    return len(ta & tb) / float(min(len(ta), len(tb))) >= 0.7
+    return journal.same_event(a, b)
 
 
 def _public_events_by_company():

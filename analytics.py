@@ -13,6 +13,10 @@ try:
     import outcomes as outcomes_mod
 except Exception:
     outcomes_mod = None
+try:
+    import companies as companies_mod
+except Exception:
+    companies_mod = None
 
 ORIGIN = {
     "report": ("в отчёте", "green"),
@@ -31,6 +35,19 @@ LOYALTY_STATUS = {
 
 def e(v):
     return escape("" if v is None else str(v), quote=True)
+
+
+def cname(name, key="", up=""):
+    """Название компании ссылкой на её страницу, если страница есть."""
+    name = "" if name is None else str(name)
+    if not name:
+        return ""
+    try:
+        if companies_mod:
+            return companies_mod.company_link(name, up, key=key or "")
+    except Exception:
+        pass
+    return e(name)
 
 
 def d(iso):
@@ -75,7 +92,7 @@ def bar_rows(rows, labels, colors, unit="", show_total=False):
     return '<div class="an-rows">%s</div>' % "".join(out)
 
 
-def loyalty_items(items, labels, colors, limit=None):
+def loyalty_items(items, labels, colors, limit=None, up=""):
     rows = items if limit is None else items[:limit]
     out = []
     for x in rows:
@@ -85,13 +102,14 @@ def loyalty_items(items, labels, colors, limit=None):
             '<div class="an-item"><div class="an-it-top"><b>%s</b> %s '
             '<span class="an-muted">%s</span>%s</div>'
             '<div class="an-quote" title="%s">%s</div></div>'
-            % (e(x["company"]), badge(st, col), e(d(x.get("date", ""))),
+            % (cname(x.get("company", ""), x.get("company_key", ""), up), badge(st, col),
+               e(d(x.get("date", ""))),
                (' <span class="an-muted">%s</span>' % link) if link else "",
                e(x.get("quote", "")), e(x.get("quote", ""))))
     return "".join(out)
 
 
-def competitor_block(groups, labels, colors):
+def competitor_block(groups, labels, colors, up=""):
     out = []
     for g in groups:
         items = g.get("items", [])
@@ -103,14 +121,16 @@ def competitor_block(groups, labels, colors):
             link = ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else ""
             body.append('<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span>%s</div>'
                         '<div class="an-quote" title="%s">%s</div></div>'
-                        % (e(x["company"]), e(d(x.get("date", ""))),
+                        % (cname(x.get("company", ""), x.get("company_key", "") or x.get("key", ""), up),
+                           e(d(x.get("date", ""))),
                            (' <span class="an-muted">%s</span>' % link) if link else "",
                            e(x.get("quote", "")), e(x.get("quote", ""))))
         if not items:
             for x in mentions[:4]:
                 body.append('<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span></div>'
                             '<div class="an-quote">%s</div></div>'
-                            % (e(x["company"]), e(d(x.get("date", ""))), e(x.get("quote", ""))))
+                            % (cname(x.get("company", ""), x.get("company_key", "") or x.get("key", ""), up),
+                               e(d(x.get("date", ""))), e(x.get("quote", ""))))
             if not body:
                 body.append('<div class="an-empty">Подтверждённых клиентов и упоминаний в ленте пока нет.</div>')
         out.append(head + "".join(body))
@@ -188,7 +208,7 @@ def body(radar, up="", lmradar=None):
             '<span class="an-muted an-right">сигналов %d, %s</span></summary>'
             '<div class="an-hist"><div class="an-hist-types">%s</div>'
             '<ul>%s</ul>%s</div></details>'
-            % (e(x.get("company", "")), badge(st, col), x.get("hot_score", 0),
+            % (cname(x.get("company", ""), x.get("key", ""), up), badge(st, col), x.get("hot_score", 0),
                x.get("signal_count", 0), e(d(x.get("last_date", ""))),
                chips([y["id"] for y in x.get("types", [])], labels_full, colors),
                "".join(hist),
@@ -205,7 +225,8 @@ def body(radar, up="", lmradar=None):
             '<span class="dt">%s</span>'
             '<div><div class="an-ev-head"><b>%s</b> %s %s %s</div>'
             '<div class="an-ev-title">%s</div></div></div>'
-            % (e(",".join(tlist)), e(dm(ev.get("date", ""))), e(ev.get("company", "") or "рынок"),
+            % (e(",".join(tlist)), e(dm(ev.get("date", ""))),
+               cname(ev.get("company", "") or "рынок", ev.get("company_key", ""), up),
                badge(st, col), chips(tlist, labels_full, colors),
                ('<span class="an-src">%s</span>' % link) if link else "",
                e(ev.get("title", ""))))
@@ -243,8 +264,8 @@ def body(radar, up="", lmradar=None):
         except Exception:
             feedback = ""
 
-    loyalty_all = loyalty_items(loyalty, labels_full, colors)
-    loyalty_block = loyalty_items(loyalty[:12], labels_full, colors)
+    loyalty_all = loyalty_items(loyalty, labels_full, colors, up=up)
+    loyalty_block = loyalty_items(loyalty[:12], labels_full, colors, up=up)
     if len(loyalty) > 12:
         loyalty_block += ('<details class="an-more"><summary>Показать все (%d)</summary>%s</details>'
                           % (len(loyalty), loyalty_all))
@@ -260,7 +281,8 @@ def body(radar, up="", lmradar=None):
         + ("".join(
             '<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span> %s</div>'
             '<div class="an-quote" title="%s">%s</div></div>'
-            % (e(x.get("company", "")), e(d(x.get("date", ""))),
+            % (cname(x.get("company", ""), x.get("company_key", "") or x.get("key", ""), up),
+               e(d(x.get("date", ""))),
                ('<a href="%s" target="_blank" rel="noopener">вакансия</a>' % e(x["url"])) if x.get("url") else "",
                e(x.get("title", "")), e(x.get("title", "")))
             for x in hiring[:8]) or '<div class="an-empty">Вакансий в ленте пока нет.</div>')
@@ -270,7 +292,8 @@ def body(radar, up="", lmradar=None):
         '<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span> %s</div>'
         '<div class="an-quote" title="%s">%s</div>'
         '<div class="an-muted an-small">%s %s</div></div>'
-        % (e(x.get("company", "")), e(d(x.get("date", ""))),
+        % (cname(x.get("company", ""), x.get("company_key", "") or x.get("key", ""), up),
+           e(d(x.get("date", ""))),
            ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else "",
            e(x.get("title", "")), e(x.get("title", "")),
            e(x.get("person", "")), e(x.get("role", "")))
@@ -290,7 +313,7 @@ def body(radar, up="", lmradar=None):
 
     sections = "".join([
         sec("Программы лояльности", t.get("loyalty", 0), loyalty_block),
-        sec("Клиенты конкурентов", t.get("competitor_clients", 0), competitor_block(groups_all, labels_full, colors)),
+        sec("Клиенты конкурентов", t.get("competitor_clients", 0), competitor_block(groups_all, labels_full, colors, up=up)),
         sec("Кто ищет людей", t.get("hiring", 0), hiring_block),
         sec("Кадровые изменения", len(people), people_block),
         sec("Лента сигналов", len(events), '<div class="an-filters">%s</div>%s' % ("".join(filter_btns), feed_block), opened=True),
@@ -400,12 +423,13 @@ def body(radar, up="", lmradar=None):
         stack_chart(series, labels_full, colors, order),
         "".join(group_table),
         bar_rows(month_rows, labels_full, colors) if month_rows else '<div class="an-empty">Нет данных по месяцам.</div>',
-        loyalty_items(changes, labels_full, colors) if changes else '<div class="an-empty">Изменений пока нет.</div>',
+        loyalty_items(changes, labels_full, colors, up=up) if changes else '<div class="an-empty">Изменений пока нет.</div>',
         "".join(comp_rows) or '<tr><td colspan="3" class="an-muted">Пока нет данных</td></tr>',
         "".join(
             '<div class="an-item"><div class="an-it-top"><b>%s</b> <span class="an-muted">%s</span> %s</div>'
             '<div class="an-quote" title="%s">%s</div></div>'
-            % (e(x.get("company", "")), e(d(x.get("date", ""))),
+            % (cname(x.get("company", ""), x.get("company_key", "") or x.get("key", ""), up),
+               e(d(x.get("date", ""))),
                ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else "",
                e(x.get("title", "")), e(x.get("title", "")))
             for x in market[:8]) or '<div class="an-empty">Пока нет событий.</div>',
@@ -426,7 +450,7 @@ def body(radar, up="", lmradar=None):
             st = badge("кандидат", "amber")
         src = ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else ""
         comp = x.get("company") or ""
-        comp_html = ("<b>%s</b>" % e(comp)) if comp else '<span class="an-muted">не определена</span>'
+        comp_html = (cname(comp, x.get("company_key", "") or x.get("key", ""), up)) if comp else '<span class="an-muted">не определена</span>'
         lm_rows.append(
             '<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s %s <span class="an-muted an-small">%s</span></td></tr>'
             % (e(d(x.get("date", ""))), comp_html, e(x.get("title", "")), src, st,
