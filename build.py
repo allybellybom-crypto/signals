@@ -72,7 +72,7 @@ def e(v):
 
 def clean_person(a):
     p = (a.get("person") or "").strip()
-    if p.lower() in ("имя не найдено", "не найдено", "имя не найдено."):
+    if p.lower() in ("имя не найдено", "не найдено", "имя не найдено.", "роль без имени"):
         return ""
     return p
 

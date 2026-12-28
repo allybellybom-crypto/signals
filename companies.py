@@ -802,7 +802,7 @@ def _detail_event(ev, key, up):
     body = _clean_body(ev)
     body_html = '<div class="ev-text">%s</div>' % esc(body) if body else ""
     person = ""
-    if ev.get("person") and ev.get("person") != "Имя не найдено":
+    if ev.get("person") and ev.get("person") not in ("Имя не найдено", "роль без имени"):
         person = '<div class="ev-person">%s%s</div>' % (
             esc(ev.get("person")),
             (", " + esc(ev.get("role"))) if ev.get("role") else "")
