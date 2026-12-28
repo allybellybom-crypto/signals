@@ -518,6 +518,16 @@ def deal_body(rep, a, idx, up):
                     for c in a.get("chain", []))
     touch = render_touch(a.get("touches", []))
     contacts = render_contacts(a)
+    mb_mark = ""
+    try:
+        mb_list = mindbox.company_badges().get(registry_key(a.get("company", ""))) or []
+        if mb_list:
+            mb_mark = '<div class="co-mb">%s<a class="co-mb-link" href="%smindbox.html">База Mindbox</a></div>' % (
+                "".join('<span class="mb-badge %s">%s</span>' % (e(cls), e(txt)) for cls, txt in mb_list),
+                up,
+            )
+    except Exception:
+        mb_mark = ""
 
     prev_a = addrs[idx - 1] if idx > 0 else None
     next_a = addrs[idx + 1] if idx + 1 < len(addrs) else None
@@ -538,6 +548,7 @@ def deal_body(rep, a, idx, up):
 <div class="head">
   <div>
     <h1>{company_link}</h1>
+    {mb_mark}
     <p class="person">{person_block}<span>{role}</span></p>
   </div>
   <div class="meta">{badge}<span class="badge plain">{fresh}</span></div>
@@ -573,6 +584,7 @@ def deal_body(rep, a, idx, up):
 <div class="pager">{pager}</div>""".format(
         up=up, date=e(rep["date"]), short=e(short_date(rep["date"])),
         company_link=companies.company_link(a["company"], up, registry_key(a["company"])),
+        mb_mark=mb_mark,
         company=e(a["company"]), person_block=("<b>%s</b> " % e(clean_person(a))) if clean_person(a) else "",
         role=e(a.get("role", "")),
         badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
