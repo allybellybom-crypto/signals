@@ -70,6 +70,17 @@ def e(v):
              .replace('"', "&quot;"))
 
 
+def clean_person(a):
+    p = (a.get("person") or "").strip()
+    if p.lower() in ("имя не найдено", "не найдено", "имя не найдено."):
+        return ""
+    return p
+
+
+def person_role(a):
+    return ", ".join(x for x in (clean_person(a), (a.get("role") or "").strip()) if x)
+
+
 def human_date(iso):
     d = datetime.date.fromisoformat(iso)
     months = ("января", "февраля", "марта", "апреля", "мая", "июня",
@@ -195,13 +206,13 @@ def row(up, rep, a):
     ckey = registry_key(a.get("company", ""))
     return """<a class="rrow" href="{up}d/{date}-{aid}.html" data-ckey="{ckey}">
   <div>
-    <div class="who"><span class="who-co">{company}</span> <span>{person}, {role}</span></div>
+    <div class="who"><span class="who-co">{company}</span> <span>{whom}</span></div>
     <p class="what"><span class="why-lbl">Почему сейчас</span> {sig}</p>
   </div>
   <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div><div>{ob}</div></div>
 </a>""".format(
         up=up, date=e(rep["date"]), aid=e(a.get("id", "")), ckey=e(ckey),
-        company=e(a["company"]), person=e(a.get("person", "")), role=e(a.get("role", "")),
+        company=e(a["company"]), whom=e(person_role(a)),
         sig=e(first), badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
         ob=companies.outcome_badge(ckey),
     )
@@ -358,9 +369,11 @@ def render_contacts(a):
     rows = []
     for p in people:
         mark = '<em>основной</em>' if p.get("primary") else ""
-        rows.append('<div class="cperson"><div class="cname"><b>%s</b> <span>%s</span>%s</div>'
+        nm = clean_person(p)
+        nm_html = ("<b>%s</b>" % e(nm)) if nm else ""
+        rows.append('<div class="cperson"><div class="cname">%s <span>%s</span>%s</div>'
                     '<div class="chans">%s</div></div>'
-                    % (e(p.get("name", "")), e(p.get("role", "")), mark, chans(p.get("channels", []))))
+                    % (nm_html, e(p.get("role", "")), mark, chans(p.get("channels", []))))
     if company:
         rows.append('<div class="cperson org"><div class="cname"><b>Корпоративные каналы</b></div>'
                     '<div class="chans">%s</div></div>' % chans(company))
@@ -377,7 +390,7 @@ def deal_body(rep, a, idx, up):
                   % (e(s.get("url", "#")), e(s.get("label", "источник")))
                   for s in sig.get("sources", []))
     people = "".join('<li><span class="who">%s</span> %s</li>'
-                     % (e(p.get("role", "")), e(p.get("name", ""))) for p in deal.get("people", []))
+                     % (e(p.get("role", "")), e(clean_person(p))) for p in deal.get("people", []))
     qual = "".join("<li>%s</li>" % e(q) for q in deal.get("qualification", []))
     chain = "".join('<li><div class="day">%s</div><div><b>%s</b><p>%s</p></div></li>'
                     % (e("Д%d" % c.get("day", 0)) if isinstance(c.get("day"), int) else e(c.get("day", "")),
@@ -405,7 +418,7 @@ def deal_body(rep, a, idx, up):
 <div class="head">
   <div>
     <h1>{company_link}</h1>
-    <p class="person"><b>{person}</b> <span>{role}</span></p>
+    <p class="person">{person_block}<span>{role}</span></p>
   </div>
   <div class="meta">{badge}<span class="badge plain">{fresh}</span> {ob}</div>
 </div>
@@ -440,7 +453,8 @@ def deal_body(rep, a, idx, up):
 <div class="pager">{pager}</div>""".format(
         up=up, date=e(rep["date"]), short=e(short_date(rep["date"])),
         company_link=companies.company_link(a["company"], up, registry_key(a["company"])),
-        company=e(a["company"]), person=e(a.get("person", "")), role=e(a.get("role", "")),
+        company=e(a["company"]), person_block=("<b>%s</b> " % e(clean_person(a))) if clean_person(a) else "",
+        role=e(a.get("role", "")),
         badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
         sigdate=e(sig.get("date", "")), sigtext=e(sig.get("text", "")), src=src,
         hyp=e(deal.get("hypothesis", "")), people=people or "<li>роли уточняются</li>",
@@ -748,9 +762,10 @@ def main():
             encoding="utf-8")
         for i, a in enumerate(rep.get("addressees", [])):
             b = deal_body(rep, a, i, "../")
+            who = clean_person(a)
             (ROOT / "d" / ("%s-%s.html" % (rep["date"], a.get("id", str(i))))).write_text(
                 page("../", "index", wcount,
-                     "%s, %s" % (a["company"], a.get("person", "")), b,
+                     ("%s, %s" % (a["company"], who)) if who else a["company"], b,
                      "Сигнал, стратегия сделки и первое касание: %s." % a["company"]),
                 encoding="utf-8")
 

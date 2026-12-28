@@ -273,7 +273,7 @@ def body(radar, up="", lmradar=None):
         % (e(x.get("company", "")), e(d(x.get("date", ""))),
            ('<a href="%s" target="_blank" rel="noopener">источник</a>' % e(x["url"])) if x.get("url") else "",
            e(x.get("title", "")), e(x.get("title", "")),
-           e(x.get("person", "") or "имя не найдено"), e(x.get("role", "")))
+           e(x.get("person", "")), e(x.get("role", "")))
         for x in people[:10]) or '<div class="an-empty">Кадровых изменений в ленте пока нет.</div>'
 
     feed_top = "".join(feed_rows[:20])

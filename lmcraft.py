@@ -15,7 +15,20 @@ def load():
 
 
 def _cards(data):
-    return [c for c in data.get("cards", []) if c.get("kind") == "signals"]
+    cards = [c for c in data.get("cards", []) if c.get("kind") == "signals"]
+    return sorted(cards, key=lambda c: c.get("added") or "", reverse=True)
+
+
+def _ru_date(s):
+    parts = str(s or "").split("-")
+    if len(parts) == 3:
+        return "%s.%s.%s" % (parts[2], parts[1], parts[0])
+    return ""
+
+
+def _date_badge(card):
+    d = _ru_date(card.get("added"))
+    return '<span class="lm-date">в отчёте с %s</span>' % e(d) if d else ""
 
 
 def _by_slug(data):
@@ -94,14 +107,14 @@ def body(up=""):
                              % e("; ".join(contacts[:2])))
         blocks.append(
             '<a class="lm-card" href="%slm/%s.html">'
-            '<div class="lm-card-top">%s %s</div>'
+            '<div class="lm-card-top">%s %s %s</div>'
             '<h3>%s</h3>'
             '<p class="lm-card-lead">%s</p>'
             '<p class="lm-card-hyp"><span>Гипотеза</span>%s</p>'
             '%s'
             '<span class="lm-open">Открыть разбор</span>'
             '</a>'
-            % (up, e(c["slug"]), _kind_badge(c), _prod_badge(c), e(c["title"]),
+            % (up, e(c["slug"]), _kind_badge(c), _date_badge(c), _prod_badge(c), e(c["title"]),
                e(c.get("lead", "")), e(hyp), contacts_html)
         )
     if not blocks:
@@ -169,7 +182,7 @@ def detail(slug, up="../"):
 <div class="head"><div>
   <h1>{title}</h1>
   <p class="sub">{lead}</p>
-  <div class="chips">{badge} {prods}</div>
+  <div class="chips">{badge} {date} {prods}</div>
 </div><div class="meta"><a class="lm-back" href="{up}lmcraft.html">Все сигналы</a></div></div>
 <div class="lm-detail">
   {watch}
@@ -183,7 +196,7 @@ def detail(slug, up="../"):
   {traps}
 </div>""".format(
         up=up, title=e(c["title"]), lead=e(c.get("lead", "")), badge=_kind_badge(c),
-        prods=_prod_badge(c), watch=watch_html, hyp=hyp_html, contacts=contacts_html,
+        date=_date_badge(c), prods=_prod_badge(c), watch=watch_html, hyp=hyp_html, contacts=contacts_html,
         doors=doors_html, where=where_html, links=links_html, example=example_html,
         check=check_html, traps=traps_html,
     )
