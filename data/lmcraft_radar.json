@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-28",
-  "journal_updated": "2026-12-28T07:06:39.478339+00:00",
+  "journal_updated": "2026-12-28",
   "totals": {
     "signals_30d": 55,
     "companies_30d": 54,
-    "cards": 4,
-    "strong_cards": 2,
+    "cards": 7,
+    "strong_cards": 5,
     "journal_total": 55,
     "excluded": 0
   },
@@ -13,24 +13,24 @@
     {
       "id": "Gateway",
       "label": "Gateway",
-      "count": 3
+      "count": 5
     },
     {
       "id": "Workspace",
       "label": "Workspace",
-      "count": 1
+      "count": 3
     },
     {
       "id": "Enterprise Access",
       "label": "Enterprise Access",
-      "count": 3
+      "count": 6
     }
   ],
   "by_strength": [
     {
       "id": "сильный",
       "label": "сильный",
-      "count": 2
+      "count": 5
     },
     {
       "id": "средний",
@@ -352,9 +352,9 @@
       "source": "hh / LLM",
       "kind": "hh",
       "score": 10,
-      "status": "candidate",
-      "card_slug": "",
-      "card_title": ""
+      "status": "card",
+      "card_slug": "mat-i-ditya",
+      "card_title": "Мать и дитя (МД Медикал)"
     },
     {
       "id": "fe13ea39392a1609",
@@ -430,9 +430,9 @@
       "source": "hh / LLM",
       "kind": "hh",
       "score": 10,
-      "status": "candidate",
-      "card_slug": "",
-      "card_title": ""
+      "status": "card",
+      "card_slug": "polyus",
+      "card_title": "Полюс (Полюс Диджитал)"
     },
     {
       "id": "7e2ab74334f662a6",
@@ -703,9 +703,9 @@
       "source": "hh / LLM",
       "kind": "hh",
       "score": 10,
-      "status": "candidate",
-      "card_slug": "",
-      "card_title": ""
+      "status": "card",
+      "card_slug": "lenta",
+      "card_title": "Лента (Lenta tech)"
     },
     {
       "id": "e119fb0e9d8ee8ed",
