@@ -440,11 +440,11 @@ def change_panel(up=""):
             content += '<p class="np-more">Всего изменений: %d.</p>' % len(items)
     else:
         content = '<p class="muted" id="np-empty">Сегодня новых компаний и сигналов нет.</p>'
-    return """<section class="card new-panel" id="change-panel">
-  <div class="np-head"><h2 id="np-title">Что нового</h2><span class="np-date">%s</span></div>
+    return """<div class="new-panel" id="change-panel">
+  <div class="np-head"><span class="np-date">%s</span></div>
   <p class="np-lead" id="np-lead">Коротко о том, что появилось в базе за сегодня.</p>
   %s
-</section>""" % (esc(_pretty_date(data.get("date", ""))), content)
+</div>""" % (esc(_pretty_date(data.get("date", ""))), content)
 
 
 # ---------------------------------------------------------------- контакты

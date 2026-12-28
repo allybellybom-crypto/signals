@@ -198,22 +198,28 @@ def deal_badge(rep, a):
     return '<span class="badge %s">%s</span>' % (color, e(label))
 
 
+def _clean_why(s):
+    s = _plain(s)
+    s = re.sub(r"\s*\([^)]*\b\d{6,}\b[^)]*\)", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
 def row(up, rep, a):
-    sig = (a.get("signal") or {}).get("text", "")
+    sig = _clean_why((a.get("signal") or {}).get("text", ""))
     first = sig.split(". ")[0]
     if not first.endswith("."):
         first += "."
     ckey = registry_key(a.get("company", ""))
     return """<a class="rrow" href="{up}d/{date}-{aid}.html" data-ckey="{ckey}">
   <div>
-    <div class="who"><span class="who-co">{company}</span> <span>{whom}</span></div>
-    <p class="what"><span class="why-lbl">Почему сейчас</span> {sig}</p>
+    <div class="who"><span class="who-co">{company}</span></div>
+    <p class="what">{sig}</p>
   </div>
-  <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div></div>
+  <div class="side"><div class="note">{fresh}</div></div>
 </a>""".format(
         up=up, date=e(rep["date"]), aid=e(a.get("id", "")), ckey=e(ckey),
-        company=e(a["company"]), whom=e(person_role(a)),
-        sig=e(first), badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
+        company=e(a["company"]), sig=e(first), fresh=e(a.get("freshness", "")),
     )
 
 
@@ -270,7 +276,8 @@ def excluded_block(rep):
     rows = "".join(
         '<div class="gap"><span class="tag">не взяли</span><div><b>%s</b> %s</div></div>'
         % (e(x.get("name", "")), e(_plain(x.get("why", "")))) for x in items)
-    return '<h2 class="sec">Что не взяли и почему</h2><div class="gap-list">%s</div>' % rows
+    return ('<details class="fold"><summary>Что не взяли и почему</summary>'
+            '<div class="gap-list">%s</div></details>' % rows)
 
 
 TYPE_RU = {
@@ -291,133 +298,82 @@ def _clip(s, n=240):
     return s[:n].rsplit(" ", 1)[0].rstrip(" ,;:-") + ". Подробнее в карточке."
 
 
+def _start_items(rep):
+    comps = rep.get("companies", [])
+    by_id = {str(a.get("id", "")): a for a in comps}
+    ov = rep.get("overview") or {}
+    raw = ov.get("start") or []
+    out, used = [], set()
+    if isinstance(raw, list):
+        for x in raw:
+            if not isinstance(x, dict):
+                continue
+            a = by_id.get(str(x.get("id", "")))
+            if not a or a.get("id") in used:
+                continue
+            why = _clean_why(x.get("why", ""))
+            if not why:
+                continue
+            out.append((a, why))
+            used.add(a.get("id"))
+            if len(out) == 3:
+                break
+    for a in comps:
+        if len(out) == 3:
+            break
+        if a.get("id") in used:
+            continue
+        sig = _clean_why((a.get("signal") or {}).get("text", ""))
+        first = sig.split(". ")[0].strip()
+        if first and not first.endswith("."):
+            first += "."
+        out.append((a, _clip(first, 140)))
+        used.add(a.get("id"))
+    return out
+
+
 def summary_block(rep):
-    """Сводка по всей базе: состояние, разрезы день/неделя/месяц, фокус и текст эксперта."""
+    """Короткий первый экран: цифры одной строкой и с чего начать."""
     try:
         evdoc = json.loads((ROOT.parent / "state" / "events.json").read_text(encoding="utf-8"))
         events = [x for x in evdoc.get("events", []) if x.get("date") and x.get("review_status", "подтверждено") != "отклонено" and x.get("origin") != "excluded"]
     except Exception:
         events = []
-    if not events:
-        return ""
-    try:
-        entries = companies.public_entries()
-    except Exception:
-        entries = []
-    cw = {}
-    for x in entries:
-        try:
-            cw[str(x.get("key", "")).lower()] = companies._contact_weight(x.get("contacts"))
-        except Exception:
-            cw[str(x.get("key", "")).lower()] = 0
-    for k in companies._report_contacts():
-        cw[k.lower()] = max(cw.get(k.lower(), 0), 1)
-    contacts = {k for k, w in cw.items() if w > 0}
-    bykey = {str(x.get("key", "")).lower(): x for x in entries}
-    contacts &= set(bykey)
     asof = datetime.date.fromisoformat(rep["date"])
 
     def window(days):
         start = asof - datetime.timedelta(days=days - 1)
         return [x for x in events if start <= datetime.date.fromisoformat(x["date"][:10]) <= asof]
 
-    def cut(days):
-        items = window(days)
-        comps = {str(x.get("company_key") or x.get("company") or "").lower() for x in items}
-        cnt = {}
-        for x in items:
-            for t in (x.get("types") or []):
-                cnt[t] = cnt.get(t, 0) + 1
-        top = ", ".join("%s (%d)" % (TYPE_RU.get(t, t), n) for t, n in sorted(cnt.items(), key=lambda p: -p[1])[:4])
-        return len(items), len(comps), top
-
-    day_n, day_c, day_t = cut(1)
-    week_n, week_c, week_t = cut(7)
-    month_n, month_c, month_t = cut(30)
-
-    with_contacts = len(contacts)
-    week_companies = {str(x.get("company_key") or x.get("company") or "").lower() for x in window(7)}
-    hot = 0
-    for k in week_companies:
-        if sum(1 for x in window(7) if str(x.get("company_key") or x.get("company") or "").lower() == k) >= 2:
-            hot += 1
-    st = rep.get("source_status", [])
-    ok_src = sum(1 for s in st if s.get("state") in ("ok", "partial"))
-    run_src = int((rep.get("run") or {}).get("sources") or 0)
-    fails = len(st) - ok_src
-
-    ov = rep.get("overview") or {}
-    def ovtext(k):
-        v = ov.get(k)
-        if isinstance(v, list):
-            v = " ".join(str(x) for x in v)
-        return '<p class="sum-text">%s</p>' % e(v) if v else ""
-
-    week = window(7)
-    score = {}
-    for x in week:
-        k = str(x.get("company_key") or x.get("company") or "").lower()
-        if not k or k not in contacts:
-            continue
-        rec = score.setdefault(k, {"n": 0, "s": 0, "last": x, "types": set()})
-        rec["n"] += 1
-        rec["s"] += int(x.get("strength") or 2)
-        rec["types"].update(x.get("types") or [])
-        if str(x.get("date", "")) >= str(rec["last"].get("date", "")):
-            rec["last"] = x
-    ranked = sorted(score.items(), key=lambda kv: (str(kv[1]["last"].get("date", "")), kv[1]["s"], cw.get(kv[0], 0), kv[1]["n"]), reverse=True)[:5]
-    focus = []
-    for k, rec in ranked:
-        ent = bykey.get(k) or {}
-        name = ent.get("name") or rec["last"].get("company") or k
-        slug = ent.get("slug") or ""
-        aid = rec["last"].get("id") or ""
-        href = "company/%s.html" % slug + ("#event-%s" % aid if aid else "")
-        link = '<a href="%s">%s</a>' % (e(href), e(name)) if slug else e(name)
-        tps = ", ".join(str(TYPE_RU.get(t, t)) for t in list(rec["types"])[:4])
-        why = _clip(rec["last"].get("title") or rec["last"].get("text") or "", 240)
-        focus.append('<li>%s <span class="sum-meta">сигналов за неделю %d, %s</span><div class="sum-why">%s</div></li>'
-                     % (link, rec["n"], e(tps), e(why)))
-    focus_html = '<ol class="sum-focus-list">%s</ol>' % "".join(focus) if focus else ""
-
-    expert = ov.get("expert") or []
-    if isinstance(expert, str):
-        expert = [expert]
-    expert_html = ""
-    if expert:
-        expert_html = ('<div class="sum-expert"><h3>Взгляд эксперта</h3><ul>%s</ul></div>'
-                       % "".join("<li>%s</li>" % e(x) for x in expert))
-
-    return """<section class="sum">
-  <div class="sum-head"><h2>Сводка по базе</h2><span class="sum-asof">на %s</span></div>
-  <div class="metrics sum-metrics">
-    <div class="metric"><div class="k">Компаний в базе</div><div class="v">%d</div><div class="d">с контактами %d</div></div>
-    <div class="metric"><div class="k">Сигналов в журнале</div><div class="v">%d</div><div class="d">подтверждённых</div></div>
-    <div class="metric"><div class="k">Сигналов за 7 дней</div><div class="v">%d</div><div class="d">компаний %d, с двумя и более %d</div></div>
-    <div class="metric"><div class="k">Источников в прогоне</div><div class="v">%d</div><div class="d">сбоев при проверке %d</div></div>
-  </div>
-  <div class="sum-cuts">
-    <article class="sum-cut"><div class="sum-k">День</div><div class="sum-big">%d</div><div class="sum-sub">сигналов, компаний %d</div>%s<div class="sum-top">%s</div></article>
-    <article class="sum-cut"><div class="sum-k">Неделя</div><div class="sum-big">%d</div><div class="sum-sub">сигналов, компаний %d</div>%s<div class="sum-top">%s</div></article>
-    <article class="sum-cut"><div class="sum-k">Месяц</div><div class="sum-big">%d</div><div class="sum-sub">сигналов, компаний %d</div>%s<div class="sum-top">%s</div></article>
-  </div>
+    day_n = len(window(1))
+    week_n = len(window(7))
+    month_n = len(window(30))
+    starts = _start_items(rep)
+    start_html = ""
+    if starts:
+        parts = []
+        for a, why in starts:
+            href = "d/%s-%s.html" % (rep["date"], a.get("id", ""))
+            name = re.sub(r"\s*\([^)]*\)", "", a.get("company", "")).strip()
+            parts.append('<a href="%s">%s</a>, %s' % (e(href), e(name), e(why)))
+        start_html = '<p class="brief-start"><span class="brief-k">С чего начать</span> %s</p>' % "; ".join(parts)
+    return """<div class="brief">
+  <p class="brief-state"><b>%d</b> компаний в отчёте. <b>%d</b> сигналов сегодня, <b>%d</b> за неделю, <b>%d</b> за месяц.</p>
   %s
-  %s
-</section>""" % (
-        e(human_date(rep["date"])), len(entries), with_contacts, len(events),
-        week_n, week_c, hot, run_src, fails,
-        day_n, day_c, ovtext("day"), e(day_t or "нет данных"),
-        week_n, week_c, ovtext("week"), e(week_t or "нет данных"),
-        month_n, month_c, ovtext("month"), e(month_t or "нет данных"),
-        ('<div class="sum-focus"><h3>С кем попробовать связаться</h3>%s</div>' % focus_html) if focus_html else "",
-        expert_html,
-    )
+</div>""" % (len(rep.get("companies", [])), day_n, week_n, month_n, start_html)
 
 
 # ---------------------------------------------------------------- pages
 
 def day_body(rep, reports, up, permalink, summary=""):
     addrs = rep.get("companies", [])
+    if up == "":
+        order = {}
+        for i, x in enumerate((rep.get("overview") or {}).get("start") or []):
+            if isinstance(x, dict) and x.get("id"):
+                order[str(x["id"])] = i
+        if order:
+            addrs = sorted(addrs, key=lambda a: order.get(a.get("id"), len(order) + 1))
     rows = "".join(row(up, rep, a) for a in addrs) or '<p class="note">Компаний в отчёте нет.</p>'
     prev_link = next_link = ""
     dates = [r["date"] for r in reports]
@@ -435,10 +391,7 @@ def day_body(rep, reports, up, permalink, summary=""):
     d = datetime.date.fromisoformat(rep["date"])
     n = len(addrs)
     if up == "":
-        if n == 1:
-            sub = "Одна компания в отчёте. В карточке: повод, письмо, контакты и план шагов."
-        else:
-            sub = "%d компаний в отчёте. В карточке каждой: повод, письмо, контакты и план шагов." % n
+        sub = "Коротко: с чего начать и что происходит у компаний дня."
         changes = companies.change_panel(up)
     else:
         if n == 1:
@@ -446,6 +399,8 @@ def day_body(rep, reports, up, permalink, summary=""):
         else:
             sub = "%d компаний в отчёте за этот день. В карточке каждой: повод, письмо, контакты и план шагов." % n
         changes = ""
+    whats_new = ('<details class="fold" id="whats-new"><summary>Что нового</summary>%s</details>'
+                 % changes) if changes else ""
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>{date}</span></div>
 <div class="head">
   <div>
@@ -454,9 +409,9 @@ def day_body(rep, reports, up, permalink, summary=""):
   </div>
 </div>
 {summary}
-{changes}
 <h2 class="sec">Компании и поводы<span class="hint">откройте строку, внутри письмо и контакты</span></h2>
 <div class="rows">{rows}</div>
+{whats_new}
 <details class="run-more"><summary>Цифры и источники</summary>
 <div class="run-chips">{chips}{strip}</div>{metrics}
 </details>
@@ -465,7 +420,7 @@ def day_body(rep, reports, up, permalink, summary=""):
 <p class="note">Постоянная ссылка на этот день: <a href="{permalink}">{permalink}</a></p>""".format(
         up=up, date=e(human_date(rep["date"])),
         h1=e("%s, %s" % (human_date(rep["date"]), WD[d.weekday()])),
-        sub=e(sub), changes=changes, chips=chips, strip=source_strip(rep, up),
+        sub=e(sub), whats_new=whats_new, chips=chips, strip=source_strip(rep, up),
         metrics=metrics(rep), rows=rows, excluded=excluded_block(rep), pager=pager,
         summary=summary,
         permalink=e(permalink),
