@@ -212,7 +212,7 @@ def _deals_by_company():
         except Exception:
             continue
         date = d.get("date") or p.stem
-        for a in d.get("addressees") or []:
+        for a in d.get("companies") or []:
             k = registry.key_for(a.get("company", ""))
             if not k:
                 continue
@@ -499,7 +499,7 @@ def _report_contacts():
         except Exception:
             continue
         date = d.get("date") or p.stem
-        for a in d.get("addressees") or []:
+        for a in d.get("companies") or []:
             c = a.get("contacts") or {}
             w = _contact_weight(c)
             if not w:

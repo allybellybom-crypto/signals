@@ -140,7 +140,7 @@
    "why": "Клиент Mindbox, уже в карте конкурента и в watch.json, повторный первый контакт не нужен"
   }
  ],
- "addressees": [
+ "companies": [
   {
    "id": "prosv-crm-platform",
    "company": "Просвещение",

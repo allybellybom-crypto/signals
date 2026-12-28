@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 12:51",
+ "updated": "2026-12-28 13:42",
  "as_of": "2026-12-28",
  "period_start": "2026-10-06",
  "period_end": "2026-12-28",
@@ -155,7 +155,7 @@
   "other": "#8a857a"
  },
  "totals": {
-  "companies": 136,
+  "companies": 118,
   "companies_all": 154,
   "events": 221,
   "active_events": 155,
@@ -167,7 +167,6 @@
   "competitor_clients": 10,
   "people": 13,
   "reports": 15,
-  "addressees": 118,
   "excluded": 82
  },
  "hot": [
@@ -12130,7 +12129,7 @@
    13,
    13
   ],
-  "addressees": [
+  "companies": [
    0,
    4,
    3,
