@@ -10,10 +10,6 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE / "scripts"))
 try:
-    import outcomes as outcomes_mod
-except Exception:
-    outcomes_mod = None
-try:
     import companies as companies_mod
 except Exception:
     companies_mod = None
@@ -239,30 +235,6 @@ def body(radar, up="", lmradar=None):
                            % (e(gid), e(labels_full.get(gid, gid))))
 
     feedback = ""
-    if outcomes_mod:
-        try:
-            fs = outcomes_mod.summary()
-            if fs.get("contacted", 0):
-                frows = []
-                for r in outcomes_mod.by_type():
-                    frows.append("<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d%%</td></tr>"
-                                 % (e(r.get("type", "")), r.get("sent", 0), r.get("replied", 0),
-                                    r.get("refused", 0), r.get("rate", 0)))
-                ftable = ""
-                if frows:
-                    ftable = ("<table><thead><tr><th>Тип сигнала</th><th>Написал</th><th>Ответили</th>"
-                              "<th>Отказ</th><th>Отклик</th></tr></thead><tbody>%s</tbody></table>"
-                              % "".join(frows))
-                feedback = ('<div class="an-card" style="margin-top:14px"><h3 class="an-h">Обратная связь</h3>'
-                            '<p class="an-sub">Сколько касаний дали диалог. Отметки ставятся вручную: '
-                            '<code>outcomes.py set &lt;компания&gt; &lt;sent|replied|refused|later&gt;</code>.</p>'
-                            '<p class="an-sub"><b>Диалогов: %d</b> из %d касаний, отклик %d%%. '
-                            'Написал: %d, ответили: %d, отказ: %d, вернуться позже: %d.</p>%s</div>'
-                            % (fs.get("dialogs", 0), fs.get("contacted", 0), fs.get("response_rate", 0),
-                               fs.get("sent", 0), fs.get("replied", 0), fs.get("refused", 0),
-                               fs.get("later", 0), ftable))
-        except Exception:
-            feedback = ""
 
     loyalty_all = loyalty_items(loyalty, labels_full, colors, up=up)
     loyalty_block = loyalty_items(loyalty[:12], labels_full, colors, up=up)
@@ -384,7 +356,7 @@ def body(radar, up="", lmradar=None):
 <div class="an-panel" data-apanel="trend" hidden>
   <div class="an-card">
     <h3 class="an-h">Сигналы по датам</h3>
-    <p class="an-sub">Все события журнала с датой: адресаты отчётов, отсеянные кандидаты, наблюдение, второй заход и лента. Цвет сегмента показывает группу сигнала.</p>
+    <p class="an-sub">Все события журнала с датой: компании из отчётов, отсеянные кандидаты, наблюдение, второй заход и лента. Цвет сегмента показывает группу сигнала.</p>
     %s
   </div>
 

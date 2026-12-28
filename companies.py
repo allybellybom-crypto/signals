@@ -1,8 +1,9 @@
-"""Страницы компаний: справочник, история сигналов, отметка касания."""
+"""Страницы компаний: справочник, история сигналов и контакты."""
 
 import json
 import re
 import sys
+from datetime import date as _date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -11,7 +12,6 @@ sys.path.insert(0, str(BASE / "scripts"))
 
 import registry  # noqa: E402
 import journal  # noqa: E402
-import outcomes  # noqa: E402
 
 TYPE_INFO = {
     "hiring": ("f", "вакансия", "вакансии", "вакансий"),
@@ -96,12 +96,7 @@ def _event_types(ev):
 
 
 def outcome_badge(key):
-    o = outcomes.get(key)
-    if not o or not o.get("status"):
-        return ""
-    label = outcomes.STATUSES.get(o.get("status"), o.get("status"))
-    color = outcomes.COLORS.get(o.get("status"), "plain")
-    return '<span class="badge %s">%s</span>' % (color, esc(label))
+    return ""
 
 
 def _entry_for(name, key=""):
@@ -115,17 +110,18 @@ def _entry_for(name, key=""):
     return None
 
 
-def company_link(name, up="", key=""):
+def company_link(name, up="", key="", anchor=""):
     e = _entry_for(name, key)
     k = e["key"] if e else (key or registry.key_for(name))
     if k not in _public_events_by_company():
         return esc(name)
     slug = (e or {}).get("slug") or registry.slug_for(k)
-    return '<a href="%scompany/%s.html">%s</a>' % (up, esc(slug), esc(name))
+    tail = ("#" + esc(anchor)) if anchor else ""
+    return '<a href="%scompany/%s.html%s">%s</a>' % (up, esc(slug), tail, esc(name))
 
 
 def chips(up="", name="", key=""):
-    out = outcome_badge(key or registry.key_for(name))
+    out = ""
     if name:
         out += ' <a class="chip" href="%scompany/%s.html">%s</a>' % (
             up, esc((registry.resolve(key or name) or {}).get("slug") or registry.slug_for(registry.key_for(name))),
@@ -632,21 +628,28 @@ def _hypothesis(evs, deal=None):
     return HYPO_BY_TYPE.get(primary, HYPO_BY_TYPE["other"])
 
 
-def _co_row(e, evs, up):
+def _co_row(e, evs, up, has_contacts=False, cutoff=""):
     last = evs[0]
     title = _short(last.get("title") or last.get("text") or "", 170)
     d = _event_date(last)
     date = _pretty_date(d) if d else "без даты"
     n = len(evs)
+    types = set()
+    for ev in evs:
+        for t in ev.get("types") or []:
+            types.add(t)
+    fresh = "1" if (cutoff and d and d >= cutoff) else "0"
     return (
-        '<a class="co-row" href="%scompany/%s.html" data-ckey="%s" data-co="%s">'
+        '<a class="co-row" href="%scompany/%s.html" data-ckey="%s" data-co="%s"'
+        ' data-types="%s" data-count="%d" data-date="%s" data-contacts="%s" data-fresh="%s">'
         '<div class="co-row-main"><div class="co-row-title"><b>%s</b></div>'
         '<div class="co-row-desc">%s</div></div>'
         '<div class="co-row-side"><span class="co-count">%d %s</span>'
         '<span class="co-date">%s</span></div></a>'
     ) % (
         up, esc(e.get("slug") or registry.slug_for(e["key"])), esc(e["key"]),
-        esc(e["name"].lower()), esc(e["name"]), esc(title), n,
+        esc(e["name"].lower()), esc(",".join(sorted(types))), n, esc(d or ""),
+        "1" if has_contacts else "0", fresh, esc(e["name"]), esc(title), n,
         plural(n, "сигнал", "сигнала", "сигналов"), esc(date))
 
 
@@ -674,9 +677,24 @@ def body(radar=None, up=""):
     review = journal.review_items()
     public_keys = set(evmap)
     contact_map = _report_contacts()
-    with_contacts = sum(1 for e in entries if e["key"] in contact_map)
-
-    dir_rows = "".join(_co_row(e, evmap[e["key"]], up) for e in sorted(entries, key=lambda x: x["name"].lower()))
+    with_contacts = sum(1 for e in entries if e["key"] in contact_map or e.get("contacts"))
+    as_of = (radar or {}).get("as_of") or ""
+    cutoff = ""
+    if as_of:
+        try:
+            cutoff = (_date.fromisoformat(as_of[:10]) - timedelta(days=14)).isoformat()
+        except Exception:
+            cutoff = ""
+    def has_c(e):
+        return e["key"] in contact_map or bool(e.get("contacts"))
+    dir_rows = "".join(_co_row(e, evmap[e["key"]], up, has_c(e), cutoff)
+                       for e in sorted(entries, key=lambda x: x["name"].lower()))
+    all_types = {}
+    for e in entries:
+        for t in {t for ev in evmap[e["key"]] for t in (ev.get("types") or [])}:
+            all_types[t] = all_types.get(t, 0) + 1
+    type_opts = "".join('<option value="%s">%s</option>' % (esc(t), esc(TYPE_RU.get(t, t)))
+                        for t, _n in sorted(all_types.items(), key=lambda x: (-x[1], x[0])))
 
     fresh = []
     for e in entries:
@@ -685,7 +703,7 @@ def body(radar=None, up=""):
             fresh.append((e, evs))
     fresh.sort(key=lambda x: ((_event_date(x[1][0]) or ""), x[1][0].get("strength") or 0), reverse=True)
     fresh = fresh[:12]
-    fresh_html = "".join(_co_row(e, evs, up) for e, evs in fresh) or '<p class="co-empty">Свежих поводов нет.</p>'
+    fresh_html = "".join(_co_row(e, evs, up, has_c(e), cutoff) for e, evs in fresh) or '<p class="co-empty">Свежих поводов нет.</p>'
 
     if review:
         review_html = "".join(_review_row(it, up, public_keys) for it in review[:60])
@@ -697,7 +715,13 @@ def body(radar=None, up=""):
   <div><h1>Компании</h1>
   <p class="sub">Компании с реальными сигналами, свежие поводы и очередь на проверку. Контакты есть по {withcontacts} компаниям из {total}. Сигналы внутреннего контура ИИ смотрите в разделе <a href="{up}lmcraft.html">LMCraft</a>.</p></div>
 </div>
-<div class="co-tools"><input id="co-filter" class="co-filter" placeholder="Найти компанию" autocomplete="off"></div>
+<div class="co-tools"><input id="co-filter" class="co-filter" placeholder="Найти компанию" autocomplete="off"><select id="co-type" class="co-type" aria-label="Тип сигнала"><option value="">Все типы</option>{type_opts}</select></div>
+<div class="co-filters">
+  <button type="button" class="on" data-cofilter="all">Все</button>
+  <button type="button" data-cofilter="contacts">С контактами</button>
+  <button type="button" data-cofilter="multi">Несколько сигналов</button>
+  <button type="button" data-cofilter="fresh">За 14 дней</button>
+</div>
 <div class="co-tabs" role="tablist">
   <button class="on" data-cotab="dir" role="tab">Справочник ({total})</button>
   <button data-cotab="fresh" role="tab">Свежие поводы ({freshn})</button>
@@ -717,36 +741,51 @@ def body(radar=None, up=""):
 </div>""".format(
         up=up, total=len(entries), withcontacts=with_contacts,
         freshn=len(fresh), reviewn=len(review),
-        dirrows=dir_rows, fresh=fresh_html, review=review_html) + """<script>
+        dirrows=dir_rows, fresh=fresh_html, review=review_html,
+        type_opts=type_opts) + """<script>
 (function(){
   var btns=[].slice.call(document.querySelectorAll('[data-cotab]'));
   var panels=[].slice.call(document.querySelectorAll('[data-copanel]'));
+  var cbtns=[].slice.call(document.querySelectorAll('[data-cofilter]'));
+  var ctype=document.getElementById('co-type');
+  var active='all';
   function show(name){
     btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-cotab')===name);});
     panels.forEach(function(p){
       p.hidden=p.getAttribute('data-copanel')!==name;
-      if(!p.hidden) filter(inp?inp.value.trim().toLowerCase():'');
+      if(!p.hidden) filter();
     });
   }
-  function filter(q){
+  function filter(){
+    var q=inp?inp.value.trim().toLowerCase():'';
+    var tp=ctype?ctype.value:'';
     panels.forEach(function(p){
       var rows=[].slice.call(p.querySelectorAll('.co-row'));
       var vis=0;
       rows.forEach(function(r){
         var ok=!q||(r.getAttribute('data-co')||'').indexOf(q)>=0;
+        if(tp) ok=ok&&(r.getAttribute('data-types')||'').split(',').indexOf(tp)>=0;
+        if(active==='contacts') ok=ok&&r.getAttribute('data-contacts')==='1';
+        if(active==='multi') ok=ok&&parseInt(r.getAttribute('data-count')||'0',10)>1;
+        if(active==='fresh') ok=ok&&r.getAttribute('data-fresh')==='1';
         r.style.display=ok?'':'none';
         if(ok) vis++;
       });
       var nm=p.querySelector('.co-nomatch');
-      if(nm) nm.hidden=!(q&&vis===0);
+      if(nm) nm.hidden=!(vis===0&&(q||tp||active!=='all'));
     });
   }
   var inp=document.getElementById('co-filter');
   if(inp) inp.addEventListener('input',function(){
-    var q=inp.value.trim().toLowerCase();
-    if(q) show('dir');
-    filter(q);
+    if(inp.value.trim()) show('dir');
+    filter();
   });
+  if(ctype) ctype.addEventListener('change',function(){show('dir');});
+  cbtns.forEach(function(b){b.addEventListener('click',function(){
+    active=b.getAttribute('data-cofilter');
+    cbtns.forEach(function(x){x.classList.toggle('on',x===b);});
+    show('dir');
+  });});
   btns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-cotab'));});});
 })();
 </script>"""
@@ -802,12 +841,15 @@ def _detail_event(ev, key, up):
             (", " + esc(ev.get("role"))) if ev.get("role") else "")
     types = _ev_types_ru(ev)
     types_html = '<span class="ev-types">%s</span>' % esc(types) if types else ""
+    raw_types = ev.get("types") or ([ev.get("type")] if ev.get("type") else [])
+    eid = ev.get("id") or ""
+    id_attr = (' id="event-%s"' % esc(eid)) if eid else ""
     d = _event_date(ev)
     date = _pretty_date(d) if d else "без даты"
     deal = _deal_for_event(key, ev)
     deal_link = ""
     if deal and deal.get("aid"):
-        deal_link = '<a class="ev-deal-link" href="%sd/%s-%s.html">Карточка сделки</a>' % (
+        deal_link = '<a class="ev-deal-link" href="%sd/%s-%s.html">Карточка в отчёте</a>' % (
             up, esc(deal["report_date"]), esc(deal["aid"]))
     srcs = ""
     if len(links) > 0:
@@ -817,10 +859,10 @@ def _detail_event(ev, key, up):
                 esc(l["url"]), esc(l.get("label") or "источник")))
         srcs = '<div class="ev-links">%s</div>' % "".join(parts)
     return (
-        '<article class="ev-card">'
+        '<article class="ev-card"%s data-types="%s">'
         '<div class="ev-head"><span class="ev-date">%s</span>%s%s</div>'
         '<div class="ev-title">%s</div>%s%s%s</article>'
-    ) % (esc(date), types_html, deal_link, title_html, body_html, person, srcs)
+    ) % (id_attr, esc(",".join(raw_types)), esc(date), types_html, deal_link, title_html, body_html, person, srcs)
 
 
 def detail(key, up="../"):
@@ -837,7 +879,7 @@ def detail(key, up="../"):
 
     deal_link = ""
     if top_deal and top_deal.get("aid"):
-        deal_link = '<a class="co-deal-link" href="%sd/%s-%s.html">Карточка сделки</a>' % (
+        deal_link = '<a class="co-deal-link" href="%sd/%s-%s.html">Карточка в отчёте</a>' % (
             up, esc(top_deal["report_date"]), esc(top_deal["aid"]))
     multi = ""
     lm_text = _lm_multi().get(k)
@@ -856,19 +898,21 @@ def detail(key, up="../"):
 
     items = [_detail_event(ev, k, up) for ev in evs]
     hist = '<div class="ev-list">%s</div>' % "".join(items) if items else '<p class="co-empty">Публичных сигналов пока нет.</p>'
-    o = outcomes.get(k)
-    outcome = ""
-    if o and o.get("status"):
-        outcome = "<p class=\"co-outcome\"><b>Касание:</b> %s (%s)%s</p>" % (
-            esc(outcomes.STATUSES.get(o.get("status"), o.get("status"))), esc(o.get("updated", "")),
-            (": " + esc(o.get("note", ""))) if o.get("note") else "")
+    tcnt = _types_ordered(evs)
+    evfilter = ""
+    if len(tcnt) > 1:
+        b = ['<button type="button" class="on" data-evfilter="">Все <span>%d</span></button>' % len(evs)]
+        for t, cnt in tcnt:
+            b.append('<button type="button" data-evfilter="%s">%s <span>%d</span></button>'
+                     % (esc(t), esc(TYPE_RU.get(t, t)), cnt))
+        evfilter = '<div class="ev-filters" data-evfilters>%s</div>' % "".join(b)
     contacts = _report_contacts_html(k, up) or contacts_html(e.get("contacts"))
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}companies.html">Компании</a><span class="sep">/</span><span>{name}</span></div>
 <div class="head"><div><h1>{name}</h1></div></div>
 {insight}
-{outcome}
 <section class="card co-contacts"><h2>Контакты</h2>{contacts}</section>
-<h2 class="sec">История сигналов ({n})</h2>
+<div class="ev-history-head"><h2 class="sec">История сигналов ({n})</h2><a class="ev-back" href="{up}analytics.html#feed">К ленте сигналов</a></div>
+{evfilter}
 {hist}""".format(
-        up=up, name=esc(e["name"]), insight=insight, outcome=outcome,
-        contacts=contacts, n=len(evs), hist=hist)
+        up=up, name=esc(e["name"]), insight=insight,
+        contacts=contacts, n=len(evs), hist=hist, evfilter=evfilter)

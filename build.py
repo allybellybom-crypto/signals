@@ -3,9 +3,9 @@
 """Собирает статический сайт из data/reports/*.json и data/watch.json.
 
 Страницы:
-  index.html                  последний отчёт, список адресатов
-  day/YYYY-MM-DD.html         страница дня
-  d/YYYY-MM-DD-slug.html      карточка адресата: сигнал, сделка, письма, логика
+  index.html                  последний отчёт, компании и поводы дня
+  day/YYYY-MM-DD.html         страница дня: компании, поводы и карточки разборов
+  d/YYYY-MM-DD-slug.html      карточка компании из отчёта: сигнал, гипотеза, письма, контакты
   watch.html                  за кем следить
   second-look.html            второй заход: всё, что не взяли за неделю
   sources.html                источники и дыры покрытия
@@ -209,12 +209,11 @@ def row(up, rep, a):
     <div class="who"><span class="who-co">{company}</span> <span>{whom}</span></div>
     <p class="what"><span class="why-lbl">Почему сейчас</span> {sig}</p>
   </div>
-  <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div><div>{ob}</div></div>
+  <div class="side">{badge}<div class="note" style="margin-top:6px">{fresh}</div></div>
 </a>""".format(
         up=up, date=e(rep["date"]), aid=e(a.get("id", "")), ckey=e(ckey),
         company=e(a["company"]), whom=e(person_role(a)),
         sig=e(first), badge=deal_badge(rep, a), fresh=e(a.get("freshness", "")),
-        ob=companies.outcome_badge(ckey),
     )
 
 
@@ -223,7 +222,7 @@ def metrics(rep):
     cells = [("материалов", m.get("materials", "-"), "собрано за прогон"),
              ("источников", m.get("sources", "-"), "отдали данные"),
              ("кандидатов", m.get("candidates", "-"), "после фильтра"),
-             ("адресатов", len(rep.get("addressees", [])), "в отчёте")]
+             ("компаний", len(rep.get("addressees", [])), "в отчёте")]
     return '<div class="metrics">%s</div>' % "".join(
         '<div class="metric"><div class="k">%s</div><div class="v">%s</div><div class="d">%s</div></div>'
         % (e(k), e(v), e(d)) for k, v, d in cells)
@@ -257,7 +256,7 @@ def excluded_block(rep):
 
 def day_body(rep, reports, up, permalink):
     addrs = rep.get("addressees", [])
-    rows = "".join(row(up, rep, a) for a in addrs) or '<p class="note">Адресатов нет.</p>'
+    rows = "".join(row(up, rep, a) for a in addrs) or '<p class="note">Компаний в отчёте нет.</p>'
     prev_link = next_link = ""
     dates = [r["date"] for r in reports]
     idx = dates.index(rep["date"])
@@ -275,15 +274,15 @@ def day_body(rep, reports, up, permalink):
     n = len(addrs)
     if up == "":
         if n == 1:
-            sub = "Один адресат на сегодня. В карточке: повод, письмо, контакты и цепочка касаний."
+            sub = "Одна компания в отчёте. В карточке: повод, письмо, контакты и план шагов."
         else:
-            sub = "%d адресатов на сегодня. В карточке каждого: повод, письмо, контакты и цепочка касаний." % n
+            sub = "%d компаний в отчёте. В карточке каждой: повод, письмо, контакты и план шагов." % n
         changes = companies.change_panel(up)
     else:
         if n == 1:
-            sub = "Один адресат в этот день. В карточке: повод, письмо, контакты и цепочка касаний."
+            sub = "Одна компания в отчёте за этот день. В карточке: повод, письмо, контакты и план шагов."
         else:
-            sub = "%d адресатов в этот день. В карточке каждого: повод, письмо, контакты и цепочка касаний." % n
+            sub = "%d компаний в отчёте за этот день. В карточке каждой: повод, письмо, контакты и план шагов." % n
         changes = ""
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>{date}</span></div>
 <div class="head">
@@ -293,7 +292,7 @@ def day_body(rep, reports, up, permalink):
   </div>
 </div>
 {changes}
-<h2 class="sec">Кому писать<span class="hint">откройте строку, внутри письмо и контакты</span></h2>
+<h2 class="sec">Компании и поводы<span class="hint">откройте строку, внутри письмо и контакты</span></h2>
 <div class="rows">{rows}</div>
 <details class="run-more"><summary>Цифры и источники</summary>
 <div class="run-chips">{chips}{strip}</div>{metrics}
@@ -403,13 +402,13 @@ def deal_body(rep, a, idx, up):
     next_a = addrs[idx + 1] if idx + 1 < len(addrs) else None
     pager = []
     if prev_a:
-        pager.append('<a class="prev" href="%sd/%s-%s.html"><span class="k">Предыдущий адресат</span>'
+        pager.append('<a class="prev" href="%sd/%s-%s.html"><span class="k">Предыдущая компания</span>'
                      '<span class="v">%s</span></a>'
                      % (up, rep["date"], prev_a.get("id", ""), e(prev_a["company"])))
-    pager.append('<a href="%sday/%s.html"><span class="k">Все адресаты дня</span>'
+    pager.append('<a href="%sday/%s.html"><span class="k">Все компании дня</span>'
                  '<span class="v">%s</span></a>' % (up, rep["date"], e(human_date(rep["date"]))))
     if next_a:
-        pager.append('<a class="next" href="%sd/%s-%s.html"><span class="k">Следующий адресат</span>'
+        pager.append('<a class="next" href="%sd/%s-%s.html"><span class="k">Следующая компания</span>'
                      '<span class="v">%s</span></a>'
                      % (up, rep["date"], next_a.get("id", ""), e(next_a["company"])))
 
@@ -420,7 +419,7 @@ def deal_body(rep, a, idx, up):
     <h1>{company_link}</h1>
     <p class="person">{person_block}<span>{role}</span></p>
   </div>
-  <div class="meta">{badge}<span class="badge plain">{fresh}</span> {ob}</div>
+  <div class="meta">{badge}<span class="badge plain">{fresh}</span></div>
 </div>
 
 <article class="card">
@@ -440,10 +439,10 @@ def deal_body(rep, a, idx, up):
   <h3 class="lbl">Контакты</h3>
   <div class="contacts">{contacts}</div>
 
-  <h3 class="lbl">Цепочка касаний</h3>
+  <h3 class="lbl">План шагов</h3>
   <ol class="chain">{chain}</ol>
 
-  <h3 class="lbl">Первое касание</h3>
+  <h3 class="lbl">Первое письмо</h3>
   {touch}
 
   <h3 class="lbl" style="margin-top:24px">Риски и стоп</h3>
@@ -463,7 +462,6 @@ def deal_body(rep, a, idx, up):
         touch=touch, stop=e(deal.get("stop", "")), pager="".join(pager),
         contacts=contacts,
         co_link=companies.history_link(a["company"], up),
-        ob=companies.outcome_badge(registry_key(a["company"])),
     )
 
 
@@ -500,7 +498,7 @@ def watch_body(watch, up):
   <div class="watch-filters">{buttons}</div>
   {rows}
 </div>
-<p class="note">Обновлено {updated}. Запись живёт, пока не наступил триггер: сработавший триггер уходит в отчёт как адресат, запись снимается или получает новый срок проверки.</p>""".format(
+<p class="note">Обновлено {updated}. Запись живёт, пока не наступил триггер: сработавший триггер попадает в дневной отчёт, запись снимается или получает новый срок проверки.</p>""".format(
         up=up, note=e(watch.get("note", "")), buttons=buttons,
         rows="".join(rows) or '<p class="note">Список пуст.</p>',
         updated=e(watch.get("updated", "")),
@@ -703,9 +701,9 @@ def archive_body(reports, up):
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><span>Архив</span></div>
 <div class="head"><div>
   <h1>Архив</h1>
-  <p class="sub">Все прогоны по датам. Внутри дня список адресатов и карточка каждого с письмами и цепочкой.</p>
+  <p class="sub">Все прогоны по датам. Внутри дня список компаний и карточка каждой с письмами и планом.</p>
 </div></div>
-<table><thead><tr><th>Дата</th><th>День</th><th>Адресатов</th><th>Компании</th></tr></thead>
+<table><thead><tr><th>Дата</th><th>День</th><th>Компаний</th><th>Компании в отчёте</th></tr></thead>
 <tbody>{rows}</tbody></table>""".format(up=up, rows=rows)
 
 
@@ -751,14 +749,14 @@ def main():
     body = day_body(latest, reports, "", "day/%s.html" % latest["date"])
     (ROOT / "index.html").write_text(
         page("", "index", wcount, "Сигналы, %s" % human_date(latest["date"]), body,
-             "Кому писать сегодня: сигналы по компаниям, стратегия сделки, первое касание."),
+             "Что в фокусе сегодня: сигналы по компаниям, разборы и первые письма."),
         encoding="utf-8")
 
     for rep in reports:
         body = day_body(rep, reports, "../", "../day/%s.html" % rep["date"])
         (ROOT / "day" / ("%s.html" % rep["date"])).write_text(
             page("../", "index", wcount, "Сигналы, %s" % human_date(rep["date"]), body,
-                 "Отчёт за %s: адресаты, сигналы, первое касание." % human_date(rep["date"])),
+                 "Отчёт за %s: компании, сигналы, первое письмо." % human_date(rep["date"])),
             encoding="utf-8")
         for i, a in enumerate(rep.get("addressees", [])):
             b = deal_body(rep, a, i, "../")
@@ -766,7 +764,7 @@ def main():
             (ROOT / "d" / ("%s-%s.html" % (rep["date"], a.get("id", str(i))))).write_text(
                 page("../", "index", wcount,
                      ("%s, %s" % (a["company"], who)) if who else a["company"], b,
-                     "Сигнал, стратегия сделки и первое касание: %s." % a["company"]),
+                     "Сигнал, гипотеза и первое письмо: %s." % a["company"]),
                 encoding="utf-8")
 
     (ROOT / "watch.html").write_text(
@@ -780,7 +778,7 @@ def main():
     lmdata = lmcraft.load()
     (ROOT / "lmcraft.html").write_text(
         page("", "lmcraft", wcount, "LMCraft", lmcraft.body(""),
-             "LMCraft: компании с сигналами внутреннего контура ИИ. Внутри: сигнал, гипотеза, контакты, кто адресат и первое касание."),
+             "LMCraft: компании с сигналами внутреннего контура ИИ. Внутри: сигнал, гипотеза, контакты и первое письмо."),
         encoding="utf-8")
     lmdir = ROOT / "lm"
     lmdir.mkdir(exist_ok=True)
@@ -803,7 +801,7 @@ def main():
             encoding="utf-8")
         (ROOT / "companies.html").write_text(
             page("", "companies", wcount, "Компании", companies.body(radar, ""),
-                 "Единый справочник компаний, история сигналов и отметки касаний."),
+                 "Единый справочник компаний, история сигналов и контакты."),
             encoding="utf-8")
         cdir = ROOT / "company"
         cdir.mkdir(exist_ok=True)

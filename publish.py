@@ -81,7 +81,7 @@ def main():
     if status == 404:
         st, body = api("POST", "/user/repos", tok, {
             "name": REPO,
-            "description": "Ежедневный отчёт по сигналам: кому писать, с каким заходом, первое касание",
+            "description": "Ежедневный отчёт по сигналам: компании, поводы и первые письма",
             "public": True,
             "has_issues": False,
             "has_wiki": False,

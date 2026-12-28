@@ -52,7 +52,7 @@ def _kind_badge(card):
     return out
 
 
-def mini(up="", slugs=None, title="LMCraft: компании с сигналами", note="Публичные сигналы внутреннего контура ИИ. Внутри компании: сигнал, гипотеза, контакты и первое касание."):
+def mini(up="", slugs=None, title="LMCraft: компании с сигналами", note="Публичные сигналы внутреннего контура ИИ. Внутри компании: сигнал, гипотеза, контакты и первое письмо."):
     data = load()
     by = _by_slug(data)
     chosen = [by[s] for s in (slugs or ["kassir", "magnit", "lemana"]) if s in by]
@@ -156,7 +156,7 @@ def detail(slug, up="../"):
     hyp = c.get("hypothesis") or ""
     hyp_html = '<section class="card lm-block lm-hyp-box"><h2>Гипотеза</h2><p>%s</p></section>' % e(hyp) if hyp else ""
     contacts_html = list_block("Контакты", c.get("contacts") or [], "lm-contacts")
-    doors_html = list_block("Кто адресат", c.get("doors") or [], "lm-doors")
+    doors_html = list_block("Кто в фокусе", c.get("doors") or [], "lm-doors")
     where_html = list_block("Где искать", c.get("where") or [], "lm-where")
     links = c.get("links") or []
     links_html = ""
@@ -172,7 +172,7 @@ def detail(slug, up="../"):
     examples.extend(c.get("examples") or [])
     example_html = ""
     if examples:
-        example_html = '<section class="card lm-block lm-block-wide"><h2>Первое касание</h2>%s</section>' % "".join(
+        example_html = '<section class="card lm-block lm-block-wide"><h2>Первое письмо</h2>%s</section>' % "".join(
             _letter(x) for x in examples)
 
     check_html = list_block("Что проверить", c.get("check") or [], "lm-check")
