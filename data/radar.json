@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 13:42",
+ "updated": "2026-12-28 14:47",
  "as_of": "2026-12-28",
  "period_start": "2026-10-06",
  "period_end": "2026-12-28",
@@ -11,9 +11,9 @@
    "short": "Найм",
    "color": "#1d5c4a",
    "description": "Открытые вакансии CRM, CDP, лояльности, маркетинга и аналитики. Компания выделяет бюджет и строит команду.",
-   "count": 63,
-   "companies": 61,
-   "total": 89
+   "count": 68,
+   "companies": 66,
+   "total": 94
   },
   {
    "id": "business",
@@ -21,9 +21,9 @@
    "short": "Рост",
    "color": "#5a6b2f",
    "description": "Ребрендинг, запуск направлений, новые рынки и регионы, сделки, инвестиции, рост сети и ассортимента.",
-   "count": 55,
-   "companies": 54,
-   "total": 77
+   "count": 59,
+   "companies": 58,
+   "total": 81
   },
   {
    "id": "readiness",
@@ -31,9 +31,9 @@
    "short": "Готовность",
    "color": "#2f6f62",
    "description": "Повторные покупки, удержание, отток, единый профиль, сегментация, качество данных и работа с базой.",
-   "count": 37,
-   "companies": 37,
-   "total": 48
+   "count": 42,
+   "companies": 42,
+   "total": 53
   },
   {
    "id": "product",
@@ -41,19 +41,9 @@
    "short": "Продукт",
    "color": "#1f5f8b",
    "description": "Новые приложения, личные кабинеты, чат-боты, каналы коммуникаций, персонализация и рекомендации.",
-   "count": 26,
-   "companies": 25,
-   "total": 38
-  },
-  {
-   "id": "loyalty",
-   "label": "Лояльность",
-   "short": "Лояльность",
-   "color": "#b06a1f",
-   "description": "Программы лояльности, баллы, кешбэк, кобренд, уровни, подписка и изменения в механиках.",
-   "count": 21,
-   "companies": 21,
-   "total": 28
+   "count": 30,
+   "companies": 29,
+   "total": 42
   },
   {
    "id": "cases",
@@ -61,9 +51,19 @@
    "short": "Кейсы",
    "color": "#80602f",
    "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
-   "count": 19,
-   "companies": 19,
-   "total": 26
+   "count": 29,
+   "companies": 28,
+   "total": 36
+  },
+  {
+   "id": "loyalty",
+   "label": "Лояльность",
+   "short": "Лояльность",
+   "color": "#b06a1f",
+   "description": "Программы лояльности, баллы, кешбэк, кобренд, уровни, подписка и изменения в механиках.",
+   "count": 24,
+   "companies": 24,
+   "total": 31
   },
   {
    "id": "competitor",
@@ -71,9 +71,9 @@
    "short": "Конкуренты",
    "color": "#8b3a2f",
    "description": "Компании, у которых подтвержден или упоминается стек конкурента, а также кейсы, спикеры и вакансии с названием платформы.",
-   "count": 18,
-   "companies": 18,
-   "total": 34
+   "count": 20,
+   "companies": 20,
+   "total": 36
   },
   {
    "id": "other",
@@ -91,9 +91,9 @@
    "short": "Боль",
    "color": "#934b2f",
    "description": "Ручные выгрузки, разрозненные данные, жалобы на программу или приложение, нехватка доступа и ожидание ИТ.",
-   "count": 5,
-   "companies": 5,
-   "total": 7
+   "count": 6,
+   "companies": 6,
+   "total": 8
   },
   {
    "id": "speakers",
@@ -121,9 +121,9 @@
    "short": "Рынок",
    "color": "#55506a",
    "description": "152-ФЗ, персональные данные, маркировка рекламы, ограничения, импортозамещение, уход вендоров и on-prem.",
-   "count": 1,
-   "companies": 1,
-   "total": 1
+   "count": 2,
+   "companies": 2,
+   "total": 2
   }
  ],
  "group_order": [
@@ -155,15 +155,15 @@
   "other": "#8a857a"
  },
  "totals": {
-  "companies": 118,
-  "companies_all": 154,
-  "events": 221,
-  "active_events": 155,
-  "events_14d": 101,
-  "events_7d": 54,
-  "hot": 5,
-  "hiring": 63,
-  "loyalty": 30,
+  "companies": 123,
+  "companies_all": 167,
+  "events": 236,
+  "active_events": 170,
+  "events_14d": 116,
+  "events_7d": 68,
+  "hot": 6,
+  "hiring": 68,
+  "loyalty": 33,
   "competitor_clients": 10,
   "people": 13,
   "reports": 15,
@@ -269,11 +269,11 @@
    "company": "Т2 (ООО Т2 Мобайл)",
    "key": "т2",
    "status": "в отчёте",
-   "signal_count": 2,
+   "signal_count": 3,
    "lead_count": 2,
    "excluded_count": 0,
    "watch_count": 0,
-   "hot_score": 21,
+   "hot_score": 25,
    "last_date": "2026-12-25",
    "types": [
     {
@@ -298,6 +298,10 @@
     },
     {
      "id": "business",
+     "count": 1
+    },
+    {
+     "id": "cases",
      "count": 1
     }
    ],
@@ -336,6 +340,15 @@
      ],
      "origin": "report",
      "status": "lead"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "К концу 2026 года «Т2» осуществила миграцию на отечественные решения во всех макрорегионах",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
     }
    ],
    "links": [
@@ -582,6 +595,57 @@
      "url": "https://www.rustore.ru/help/users/loyalty-program"
     }
    ]
+  },
+  {
+   "company": "РОСТ",
+   "key": "рост",
+   "status": "лента",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 9,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "Интернет-магазин получил рост продаж +252% и снижение ДРР на 33% благодаря предиктивной оптимизации",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Habr news",
+     "url": "https://habr.com/ru/companies/ru_mts/articles/1126020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126020"
+    }
+   ]
   }
  ],
  "companies": [
@@ -693,11 +757,11 @@
    "company": "Т2 (ООО Т2 Мобайл)",
    "key": "т2",
    "status": "в отчёте",
-   "signal_count": 2,
+   "signal_count": 3,
    "lead_count": 2,
    "excluded_count": 0,
    "watch_count": 0,
-   "hot_score": 21,
+   "hot_score": 25,
    "last_date": "2026-12-25",
    "types": [
     {
@@ -722,6 +786,10 @@
     },
     {
      "id": "business",
+     "count": 1
+    },
+    {
+     "id": "cases",
      "count": 1
     }
    ],
@@ -760,6 +828,15 @@
      ],
      "origin": "report",
      "status": "lead"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "К концу 2026 года «Т2» осуществила миграцию на отечественные решения во всех макрорегионах",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
     }
    ],
    "links": [
@@ -1157,6 +1234,158 @@
     {
      "label": "ComNews",
      "url": "https://www.comnews.ru/content/240866/2026-12-08/2026-w49/eldorado-pereehal-na-mtech"
+    }
+   ]
+  },
+  {
+   "company": "ВБРР (Всероссийский банк развития регионов)",
+   "key": "вбрр",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 14,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "pain",
+     "count": 1
+    },
+    {
+     "id": "market",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "25 декабря ВБРР открыл вакансию Campaign Manager в направление CRM (139063461). В задачах запуск кампаний в SAS MA: сегменты, стоп-факторы, приоритизация, расписание, выгрузки; push, SMS, ДБО, колл-центр и филиальная сеть; real-time триггеры, онбординг зарплат",
+    "types": [
+     "hiring",
+     "product",
+     "competitor",
+     "pain",
+     "market",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря ВБРР открыл вакансию Campaign Manager в направление CRM (139063461). В задачах запуск кампаний в SAS MA: сегменты, стоп-факторы, приоритизация, расписание, выгрузки; push, SMS, ДБО, колл-центр и филиальная сет",
+     "types": [
+      "hiring",
+      "product",
+      "competitor",
+      "pain",
+      "market",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 139063461",
+     "url": "https://hh.ru/vacancy/139063461"
+    },
+    {
+     "label": "vbrr.ru",
+     "url": "https://www.vbrr.ru/"
+    }
+   ]
+  },
+  {
+   "company": "ТЕНЕТ РУС",
+   "key": "тенет рус",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 14,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "27 декабря ТЕНЕТ РУС открыл вакансию CRM-менеджера (139479156). В задачах сегментация базы по бизнес-правилам вместе с ML-разработчиками, аудит существующих систем, жизненный цикл клиента: удержание и реактивация, интеграция CRM с другими системами, массовые и",
+    "types": [
+     "hiring",
+     "loyalty",
+     "product",
+     "competitor",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "27 декабря ТЕНЕТ РУС открыл вакансию CRM-менеджера (139479156). В задачах сегментация базы по бизнес-правилам вместе с ML-разработчиками, аудит существующих систем, жизненный цикл клиента: удержание и реактивация, интегр",
+     "types": [
+      "hiring",
+      "loyalty",
+      "product",
+      "competitor",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 139479156",
+     "url": "https://hh.ru/vacancy/139479156"
+    },
+    {
+     "label": "tenet.ru, контакты",
+     "url": "https://tenet.ru/contacts/"
     }
    ]
   },
@@ -1581,6 +1810,76 @@
     {
      "label": "toinbe.ru, контакты",
      "url": "https://toinbe.ru/contacts/"
+    }
+   ]
+  },
+  {
+   "company": "Музей Транспорта Москвы",
+   "key": "музей транспорта москвы",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 12,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "28 декабря Музей Транспорта Москвы открыл вакансию менеджера по работе с клиентами, он же менеджер программы лояльности (140343867). В задачах запуск и ежегодный пересмотр программы: уровни, клубные карты, годовые абонементы, привилегии для семей, студентов и",
+    "types": [
+     "hiring",
+     "loyalty",
+     "product",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "28 декабря Музей Транспорта Москвы открыл вакансию менеджера по работе с клиентами, он же менеджер программы лояльности (140343867). В задачах запуск и ежегодный пересмотр программы: уровни, клубные карты, годовые абонем",
+     "types": [
+      "hiring",
+      "loyalty",
+      "product",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 140343867",
+     "url": "https://hh.ru/vacancy/140343867"
+    },
+    {
+     "label": "mtmuseum.ru, контакты",
+     "url": "https://www.mtmuseum.ru/contacts/"
     }
    ]
   },
@@ -2686,6 +2985,70 @@
    ]
   },
   {
+   "company": "RMixed (MAAG, ECRU, DUB, VILET)",
+   "key": "rmixed",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 10,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "27 декабря RMixed открыл вакансию руководителя клиентского опыта (141076725). Компания объединяет fashion-бренды MAAG, ECRU, DUB и VILET и запускает полноценный e-commerce MAAG. В задачах единый клиентский опыт в онлайне и офлайне, программа лояльности, персон",
+    "types": [
+     "hiring",
+     "loyalty",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "27 декабря RMixed открыл вакансию руководителя клиентского опыта (141076725). Компания объединяет fashion-бренды MAAG, ECRU, DUB и VILET и запускает полноценный e-commerce MAAG. В задачах единый клиентский опыт в онлайне",
+     "types": [
+      "hiring",
+      "loyalty",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 141076725",
+     "url": "https://hh.ru/vacancy/141076725"
+    },
+    {
+     "label": "careers.rmixed.ru",
+     "url": "https://careers.rmixed.ru/"
+    }
+   ]
+  },
+  {
    "company": "О'Кей (ГК О'КЕЙ)",
    "key": "о кей",
    "status": "в отчёте",
@@ -2808,6 +3171,70 @@
     {
      "label": "Сайт PIMS",
      "url": "https://pimstea.com/"
+    }
+   ]
+  },
+  {
+   "company": "РуДента",
+   "key": "рудента",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 10,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "28 декабря сеть стоматологических клиник РуДента открыла вакансию маркетолога по CRM-маркетингу и автоматизации (140538316). В задачах повышение конверсии первичных обращений, удержание пациентов, повторные визиты и реактивация базы; сегментация по данным CRM",
+    "types": [
+     "hiring",
+     "product",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "28 декабря сеть стоматологических клиник РуДента открыла вакансию маркетолога по CRM-маркетингу и автоматизации (140538316). В задачах повышение конверсии первичных обращений, удержание пациентов, повторные визиты и реак",
+     "types": [
+      "hiring",
+      "product",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 140538316",
+     "url": "https://hh.ru/vacancy/140538316"
+    },
+    {
+     "label": "rudenta.ru, контакты",
+     "url": "https://rudenta.ru/contacts/"
     }
    ]
   },
@@ -3662,6 +4089,57 @@
    "links": []
   },
   {
+   "company": "РОСТ",
+   "key": "рост",
+   "status": "лента",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 9,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "Интернет-магазин получил рост продаж +252% и снижение ДРР на 33% благодаря предиктивной оптимизации",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Habr news",
+     "url": "https://habr.com/ru/companies/ru_mts/articles/1126020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126020"
+    }
+   ]
+  },
+  {
    "company": "Fix Price",
    "key": "fix price",
    "status": "в отчёте",
@@ -3906,11 +4384,11 @@
      "count": 2
     },
     {
-     "id": "product",
-     "count": 1
+     "id": "business",
+     "count": 2
     },
     {
-     "id": "business",
+     "id": "product",
      "count": 1
     }
    ],
@@ -6716,6 +7194,90 @@
    ]
   },
   {
+   "company": "Город",
+   "key": "город",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 5,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "Кейс «Папа может» и «Продажи в городе» (Sales in the City): как превратить пиар-рассылку в инфоповод Цель Мотивировать",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "Кейс «Папа может» и «Продажи в городе» (Sales in the City): как превратить пиар-рассылку в инфоповод Цель Мотивировать",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "tg/adindex",
+     "url": "https://t.me/adindex/29767"
+    }
+   ]
+  },
+  {
+   "company": "выросли",
+   "key": "выросли",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 5,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "IKEA выпустила каталог, который читает не человек, а ChatGPT #кейсывритейле В декабре 2026 года IKEA в Саудовской Аравии",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "IKEA выпустила каталог, который читает не человек, а ChatGPT #кейсывритейле В декабре 2026 года IKEA в Саудовской Аравии",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "tg/datainsight",
+     "url": "https://t.me/DataInsight/4513"
+    }
+   ]
+  },
+  {
    "company": "Моя Сибирь",
    "key": "моя сибирь",
    "status": "второй заход",
@@ -7219,6 +7781,48 @@
    "links": []
   },
   {
+   "company": "Ашан Ритейл Россия",
+   "key": "ашан ритейл россия",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "CNews",
+     "url": "https://www.cnews.ru/news/line/2026-12-28_ashan_ritejl_rossiya_avtomatizirovala"
+    }
+   ]
+  },
+  {
    "company": "Легко собраться",
    "key": "легко собраться",
    "status": "лента",
@@ -7303,6 +7907,90 @@
     {
      "label": "Пьер Фабр Россия",
      "url": "https://www.pierre-fabre.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Эфир",
+   "key": "эфир",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "Компания FreeZza внедрила СХД на базе ПО Raidix 5 в инфраструктуру облачной платформы «Эфир»",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "Компания FreeZza внедрила СХД на базе ПО Raidix 5 в инфраструктуру облачной платформы «Эфир»",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "CNews",
+     "url": "https://www.cnews.ru/news/line/2026-12-25_kompaniya_freezza_vnedrila_shd"
+    }
+   ]
+  },
+  {
+   "company": "ИНКА 4.0",
+   "key": "инка 4 0",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-25",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "«ИНКА 4.0» обновила ядро платформы для снижения затрат на внедрение и развитие MES-систем",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "«ИНКА 4.0» обновила ядро платформы для снижения затрат на внедрение и развитие MES-систем",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "CNews",
+     "url": "https://www.cnews.ru/news/line/2026-12-25_inka_40_obnovila_yadro_platformy"
     }
    ]
   },
@@ -7557,6 +8245,48 @@
    ]
   },
   {
+   "company": "Яндекса",
+   "key": "яндекса",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-23",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "title": "Россия прощается с «Алисой». Ассистенту в колонках «Яндекса» теперь можно дать любое имя",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-23",
+     "title": "Россия прощается с «Алисой». Ассистенту в колонках «Яндекса» теперь можно дать любое имя",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "CNews",
+     "url": "https://www.cnews.ru/news/top/2026-12-23_rossiya_proshchaetsya_s_alisoj"
+    }
+   ]
+  },
+  {
    "company": "MODI",
    "key": "modi",
    "status": "в отчёте",
@@ -7637,6 +8367,48 @@
     {
      "label": "Retail.ru",
      "url": "https://www.retail.ru/news/pochta-rossii-v-2026-m-godu-70-klientov-otpravlyali-posylki-s-dostavkoy-po-nomer-21-dekabrya-2026-285872/"
+    }
+   ]
+  },
+  {
+   "company": "Инк",
+   "key": "инк",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-21",
+   "types": [
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "title": "Рекламная пауза отменяется: «Инк» открывает неделю рекламного бизнеса",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-21",
+     "title": "Рекламная пауза отменяется: «Инк» открывает неделю рекламного бизнеса",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Inc Russia",
+     "url": "https://incrussia.ru/news/reklamnaya-pauza-otmenyaetsya-ink-otkryvaet-nedelyu-reklamnogo-biznesa/"
     }
    ]
   },
@@ -8732,6 +9504,26 @@
    "status_company": "в отчёте"
   },
   {
+   "company": "ТЕНЕТ РУС",
+   "company_key": "тенет рус",
+   "status": "упоминание",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "27 декабря ТЕНЕТ РУС открыл вакансию CRM-менеджера (139479156). В задачах сегментация базы по бизнес-правилам вместе с ML-разработчиками, аудит существующих систем, жизненный цикл клиента: удержание и реактивация, интеграция CRM с другими системами, массовые и",
+   "url": "https://hh.ru/vacancy/139479156",
+   "status_company": "в отчёте"
+  },
+  {
+   "company": "Музей Транспорта Москвы",
+   "company_key": "музей транспорта москвы",
+   "status": "программа",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "28 декабря Музей Транспорта Москвы открыл вакансию менеджера по работе с клиентами, он же менеджер программы лояльности (140343867). В задачах запуск и ежегодный пересмотр программы: уровни, клубные карты, годовые абонементы, привилегии для семей, студентов и ",
+   "url": "https://hh.ru/vacancy/140343867",
+   "status_company": "в отчёте"
+  },
+  {
    "company": "ИНВИТРО",
    "company_key": "инвитро",
    "status": "упоминание",
@@ -8749,6 +9541,16 @@
    "date": "2026-12-28",
    "quote": "28 декабря Uzum Technologies открыла две вакансии в управлении продуктом: Product Owner партнёрской лояльности и Product Owner digital партнёрской лояльности (141117678, 139980525, опубликованы 28.12.2026). В первой роли: стратегия и roadmap партнёрской програ",
    "url": "https://hh.ru/vacancy/141117678",
+   "status_company": "в отчёте"
+  },
+  {
+   "company": "RMixed (MAAG, ECRU, DUB, VILET)",
+   "company_key": "rmixed",
+   "status": "программа",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "27 декабря RMixed открыл вакансию руководителя клиентского опыта (141076725). Компания объединяет fashion-бренды MAAG, ECRU, DUB и VILET и запускает полноценный e-commerce MAAG. В задачах единый клиентский опыт в онлайне и офлайне, программа лояльности, персон",
+   "url": "https://hh.ru/vacancy/141076725",
    "status_company": "в отчёте"
   },
   {
@@ -9025,7 +9827,7 @@
  "competitor_groups": [
   {
    "vendor": "Mindbox",
-   "total": 34,
+   "total": 35,
    "clients": 10,
    "items": [
     {
@@ -9139,6 +9941,15 @@
      "url": ""
     },
     {
+     "company": "ВБРР (Всероссийский банк развития регионов)",
+     "date": "2026-12-28",
+     "quote": "25 декабря ВБРР открыл вакансию Campaign Manager в направление CRM (139063461). В задачах запуск кампаний в SAS MA: сегменты, стоп-факторы, приоритизация, расписание, выгрузки; push, SMS, ДБО, колл-центр и филиальная сет",
+     "confirmed": false,
+     "origin": "report",
+     "status": "lead",
+     "url": "https://hh.ru/vacancy/139063461"
+    },
+    {
      "company": "АкадемСити",
      "date": "2026-12-28",
      "quote": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
@@ -9164,15 +9975,6 @@
      "origin": "watch",
      "status": "client",
      "url": ""
-    },
-    {
-     "company": "ВинЛаб",
-     "date": "2026-12-25",
-     "quote": "клиент Mindbox, вторая карточка той же темы после Kassir.ru, при лимите 10 отдано адресату с подтвержденным руководителем маркетинга",
-     "confirmed": true,
-     "origin": "excluded",
-     "status": "excluded",
-     "url": "https://mindbox.ru/journal/events/todo2027/"
     }
    ]
   },
@@ -9253,6 +10055,23 @@
      "url": "https://alion.io/job/webzaim-crm-marketolog-4"
     }
    ]
+  },
+  {
+   "vendor": "Salesforce",
+   "total": 1,
+   "clients": 0,
+   "items": [],
+   "mentions": [
+    {
+     "company": "ТЕНЕТ РУС",
+     "date": "2026-12-28",
+     "quote": "27 декабря ТЕНЕТ РУС открыл вакансию CRM-менеджера (139479156). В задачах сегментация базы по бизнес-правилам вместе с ML-разработчиками, аудит существующих систем, жизненный цикл клиента: удержание и реактивация, интегр",
+     "confirmed": false,
+     "origin": "report",
+     "status": "lead",
+     "url": "https://hh.ru/vacancy/139479156"
+    }
+   ]
   }
  ],
  "hiring": [
@@ -9287,6 +10106,26 @@
    "url": "https://hh.ru/vacancy/141117678"
   },
   {
+   "company": "ВБРР (Всероссийский банк развития регионов)",
+   "role": "Руководитель направления CRM или директор по клиентскому маркетингу, поиск в LinkedIn по компании ВБРР",
+   "date": "2026-12-28",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "25 декабря ВБРР открыл вакансию Campaign Manager в направление CRM (139063461). В задачах запуск кампаний в SAS MA: сегменты, стоп-факторы, приоритизация, расписание, выгрузки; push, SMS, ДБО, колл-центр и филиальная сет",
+   "url": "https://hh.ru/vacancy/139063461"
+  },
+  {
+   "company": "RMixed (MAAG, ECRU, DUB, VILET)",
+   "role": "Руководитель клиентского опыта или директор по CRM и лояльности, поиск в LinkedIn по компании RMixed",
+   "date": "2026-12-28",
+   "family": "Лояльность",
+   "status": "lead",
+   "origin": "report",
+   "title": "27 декабря RMixed открыл вакансию руководителя клиентского опыта (141076725). Компания объединяет fashion-бренды MAAG, ECRU, DUB и VILET и запускает полноценный e-commerce MAAG. В задачах единый клиентский опыт в онлайне",
+   "url": "https://hh.ru/vacancy/141076725"
+  },
+  {
    "company": "РЕСО-Гарантия",
    "role": "Вице-президент по маркетингу, рекламе и PR, подтверждено пресс-разделом reso.ru",
    "date": "2026-12-28",
@@ -9315,6 +10154,36 @@
    "origin": "report",
    "title": "25 декабря образовательная платформа ТОИНБИ открыла вакансию менеджера маркетинговых проектов (141103281) в Томске, оклад от 80 000 ₽ на руки плюс премия по KPI. В департаменте маркетинга уже работают маркетолог, интерне",
    "url": "https://hh.ru/vacancy/141103281"
+  },
+  {
+   "company": "Музей Транспорта Москвы",
+   "role": "Руководитель программы лояльности или директор по развитию, поиск в LinkedIn по компании Музей Транспорта Москвы",
+   "date": "2026-12-28",
+   "family": "Лояльность",
+   "status": "lead",
+   "origin": "report",
+   "title": "28 декабря Музей Транспорта Москвы открыл вакансию менеджера по работе с клиентами, он же менеджер программы лояльности (140343867). В задачах запуск и ежегодный пересмотр программы: уровни, клубные карты, годовые абонем",
+   "url": "https://hh.ru/vacancy/140343867"
+  },
+  {
+   "company": "ТЕНЕТ РУС",
+   "role": "Директор по маркетингу или руководитель CRM и лояльности, поиск в LinkedIn по компании TENET",
+   "date": "2026-12-28",
+   "family": "Лояльность",
+   "status": "lead",
+   "origin": "report",
+   "title": "27 декабря ТЕНЕТ РУС открыл вакансию CRM-менеджера (139479156). В задачах сегментация базы по бизнес-правилам вместе с ML-разработчиками, аудит существующих систем, жизненный цикл клиента: удержание и реактивация, интегр",
+   "url": "https://hh.ru/vacancy/139479156"
+  },
+  {
+   "company": "РуДента",
+   "role": "Директор по маркетингу или руководитель клиентского маркетинга, поиск в LinkedIn по компании РуДента",
+   "date": "2026-12-28",
+   "family": "Данные и CDP",
+   "status": "lead",
+   "origin": "report",
+   "title": "28 декабря сеть стоматологических клиник РуДента открыла вакансию маркетолога по CRM-маркетингу и автоматизации (140538316). В задачах повышение конверсии первичных обращений, удержание пациентов, повторные визиты и реак",
+   "url": "https://hh.ru/vacancy/140538316"
   },
   {
    "company": "Astro7 (Aura7)",
@@ -9805,66 +10674,16 @@
    "origin": "report",
    "title": "3 декабря 2026 года в Ульяновске открылась стоматология сети «Команда мечты». Сеть работает в 22 городах, у неё более 20 клиник и 100 тысяч пациентов. В декабре сеть открыла вакансию маркетолога на всю сеть: в задачах ре",
    "url": "https://ulpressa.ru/2026/12/08/s-planom-lecheniya-i-profilaktikoj-federalnaya-komanda-mechty-otkryla-stomatologiyu-v-ulyanovske/"
-  },
-  {
-   "company": "Делимобиль",
-   "role": "Заместитель генерального директора по маркетингу",
-   "date": "2026-12-16",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "Делимобиль открыл вакансию руководителя группы CRM (hh.ru, 15.12.2026). Задачи: CRM-стратегия, долгосрочный план коммуникаций, управление командой CRM-маркетологов, омниканальные кампании, триггерные сценарии, A/B-тесты ",
-   "url": "https://ryazan.hh.ru/vacancy/139804680"
-  },
-  {
-   "company": "Клерк.Ру",
-   "role": "Генеральный директор",
-   "date": "2026-12-16",
-   "family": "Данные и CDP",
-   "status": "lead",
-   "origin": "report",
-   "title": "Клерк.Ру открыл вакансию Head of CRM (hh.ru, 15.12.2026), оклад 230 000 gross плюс KPI, удалённо. Задачи: руководство CRM-направлением, развитие Mindbox и CRM-инфраструктуры, клиентские данные, подписки, согласия, сегмен",
-   "url": "https://ryazan.hh.ru/vacancy/140480478"
-  },
-  {
-   "company": "SchoolSmart",
-   "role": "Основатель",
-   "date": "2026-12-16",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "SchoolSmart, школа для репетиторов, открыла вакансию CRM-маркетолога полного цикла (hh.ru, 15.12.2026), оклад 95 000 до 150 000. Задачи: выбор сегмента, кампании в GetCourse, работа с командой ИИ-агентов, план-факт по до",
-   "url": "https://ryazan.hh.ru/vacancy/140480633"
-  },
-  {
-   "company": "SUPERPET",
-   "role": "Сооснователь",
-   "date": "2026-12-16",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "SUPERPET, производитель натурального питания B.A.R.F. для кошек и собак, открыл вакансию CRM-маркетолога (hh.ru, 14.12.2026), 140 000 до 180 000. В описании: клиентская база с высокой долей повторных покупок, каналы emai",
-   "url": "https://ryazan.hh.ru/vacancy/139740586"
-  },
-  {
-   "company": "Промлайн",
-   "role": "Руководитель отдела продаж",
-   "date": "2026-12-16",
-   "family": "Другое",
-   "status": "lead",
-   "origin": "report",
-   "title": "Промлайн открыл вакансию менеджера по развитию клиентской базы в Нижнем Новгороде (hh.ru, 14.12.2026). Задачи: звонить существующим клиентам, обновлять контакты, возвращать спящих клиентов, находить новых и передавать на",
-   "url": "https://ryazan.hh.ru/vacancy/140091867"
   }
  ],
  "role_families": [
   {
    "family": "CRM и маркетинг",
-   "count": 51
+   "count": 52
   },
   {
    "family": "Данные и CDP",
-   "count": 18
+   "count": 19
   },
   {
    "family": "Другое",
@@ -9872,7 +10691,7 @@
   },
   {
    "family": "Лояльность",
-   "count": 8
+   "count": 11
   }
  ],
  "people": [
@@ -9996,6 +10815,13 @@
  ],
  "market": [
   {
+   "company": "ВБРР (Всероссийский банк развития регионов)",
+   "date": "2026-12-28",
+   "title": "25 декабря ВБРР открыл вакансию Campaign Manager в направление CRM (139063461). В задачах запуск кампаний в SAS MA: сегменты, стоп-факторы, приоритизация, расписание, выгрузки; push, SMS, ДБО, колл-центр и филиальная сеть; real-time триггер",
+   "url": "https://hh.ru/vacancy/139063461",
+   "origin": "report"
+  },
+  {
    "company": "Академия медицинского образования",
    "date": "2026-12-15",
    "title": "Академия медицинского образования открыла вакансию email-маркетолога в офис в центре Москвы, зарплата от 100 000 до 130 000 рублей. Задачи: запускать рассылки и автоворонки в Enkod, наладить корректную связь с CRM, вернуть неактивную аудито",
@@ -10079,6 +10905,46 @@
    "url": "https://adindex.ru/case/2026/12/21/352307.phtml",
    "person": "Кирилл Сухачев",
    "role": "руководитель интернет-маркетинга Hoff"
+  },
+  {
+   "id": "84caa45353daeb",
+   "date": "2026-12-28",
+   "company": "ВБРР (Всероссийский банк развития регионов)",
+   "company_key": "вбрр",
+   "title": "25 декабря ВБРР открыл вакансию Campaign Manager в направление CRM (139063461). В задачах запуск кампаний в SAS MA: сегменты, стоп-факторы, приоритизация, расписание, выгрузки; push, SMS, ДБО, колл-центр и филиальная сеть; real-ti",
+   "types": [
+    "hiring",
+    "product",
+    "competitor",
+    "pain",
+    "market",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/139063461",
+   "person": "",
+   "role": "Руководитель направления CRM или директор по клиентскому маркетингу, поиск в LinkedIn по компании ВБРР"
+  },
+  {
+   "id": "f12a6f46f7be45",
+   "date": "2026-12-28",
+   "company": "RMixed (MAAG, ECRU, DUB, VILET)",
+   "company_key": "rmixed",
+   "title": "27 декабря RMixed открыл вакансию руководителя клиентского опыта (141076725). Компания объединяет fashion-бренды MAAG, ECRU, DUB и VILET и запускает полноценный e-commerce MAAG. В задачах единый клиентский опыт в онлайне и офлайне",
+   "types": [
+    "hiring",
+    "loyalty",
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/141076725",
+   "person": "",
+   "role": "Руководитель клиентского опыта или директор по CRM и лояльности, поиск в LinkedIn по компании RMixed"
   },
   {
    "id": "048f7e1c70b861",
@@ -10191,6 +11057,66 @@
    "role": "директор по маркетингу PIMS"
   },
   {
+   "id": "69843d28db90f9",
+   "date": "2026-12-28",
+   "company": "Музей Транспорта Москвы",
+   "company_key": "музей транспорта москвы",
+   "title": "28 декабря Музей Транспорта Москвы открыл вакансию менеджера по работе с клиентами, он же менеджер программы лояльности (140343867). В задачах запуск и ежегодный пересмотр программы: уровни, клубные карты, годовые абонементы, прив",
+   "types": [
+    "hiring",
+    "loyalty",
+    "product",
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/140343867",
+   "person": "",
+   "role": "Руководитель программы лояльности или директор по развитию, поиск в LinkedIn по компании Музей Транспорта Москвы"
+  },
+  {
+   "id": "2b5286c1e18f52",
+   "date": "2026-12-28",
+   "company": "ТЕНЕТ РУС",
+   "company_key": "тенет рус",
+   "title": "27 декабря ТЕНЕТ РУС открыл вакансию CRM-менеджера (139479156). В задачах сегментация базы по бизнес-правилам вместе с ML-разработчиками, аудит существующих систем, жизненный цикл клиента: удержание и реактивация, интеграция CRM с",
+   "types": [
+    "hiring",
+    "loyalty",
+    "product",
+    "competitor",
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/139479156",
+   "person": "",
+   "role": "Директор по маркетингу или руководитель CRM и лояльности, поиск в LinkedIn по компании TENET"
+  },
+  {
+   "id": "e5d318e251b232",
+   "date": "2026-12-28",
+   "company": "РуДента",
+   "company_key": "рудента",
+   "title": "28 декабря сеть стоматологических клиник РуДента открыла вакансию маркетолога по CRM-маркетингу и автоматизации (140538316). В задачах повышение конверсии первичных обращений, удержание пациентов, повторные визиты и реактивация ба",
+   "types": [
+    "hiring",
+    "product",
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/140538316",
+   "person": "",
+   "role": "Директор по маркетингу или руководитель клиентского маркетинга, поиск в LinkedIn по компании РуДента"
+  },
+  {
    "id": "b0d227a41f5b3b",
    "date": "2026-12-28",
    "company": "Astro7 (Aura7)",
@@ -10287,6 +11213,22 @@
    "origin": "watch",
    "strength": 3,
    "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "a79c31a1bf7282",
+   "date": "2026-12-28",
+   "company": "Город",
+   "company_key": "город",
+   "title": "Кейс «Папа может» и «Продажи в городе» (Sales in the City): как превратить пиар-рассылку в инфоповод Цель Мотивировать",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 3,
+   "url": "https://t.me/adindex/29767",
    "person": "",
    "role": ""
   },
@@ -10463,6 +11405,38 @@
    "origin": "watch",
    "strength": 2,
    "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "c5f62402c3713a",
+   "date": "2026-12-28",
+   "company": "Ашан Ритейл Россия",
+   "company_key": "ашан ритейл россия",
+   "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.cnews.ru/news/line/2026-12-28_ashan_ritejl_rossiya_avtomatizirovala",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "34fe7b9174b42a",
+   "date": "2026-12-28",
+   "company": "РОСТ",
+   "company_key": "рост",
+   "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://habr.com/ru/companies/ru_mts/articles/1126020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126020",
    "person": "",
    "role": ""
   },
@@ -10704,6 +11678,70 @@
    "origin": "watch",
    "strength": 3,
    "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "e5ffc26d995478",
+   "date": "2026-12-25",
+   "company": "выросли",
+   "company_key": "выросли",
+   "title": "IKEA выпустила каталог, который читает не человек, а ChatGPT #кейсывритейле В декабре 2026 года IKEA в Саудовской Аравии",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 3,
+   "url": "https://t.me/DataInsight/4513",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "20ad9f6a7f7acb",
+   "date": "2026-12-25",
+   "company": "Эфир",
+   "company_key": "эфир",
+   "title": "Компания FreeZza внедрила СХД на базе ПО Raidix 5 в инфраструктуру облачной платформы «Эфир»",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.cnews.ru/news/line/2026-12-25_kompaniya_freezza_vnedrila_shd",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "c85154c9df4f68",
+   "date": "2026-12-25",
+   "company": "Т2 (ООО Т2 Мобайл)",
+   "company_key": "т2",
+   "title": "К концу 2026 года «Т2» осуществила миграцию на отечественные решения во всех макрорегионах",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.cnews.ru/news/line/2026-12-25_k_kontsu_2026_goda_t2_osushchestvila",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "7eac3a4b6d5ff1",
+   "date": "2026-12-25",
+   "company": "ИНКА 4.0",
+   "company_key": "инка 4 0",
+   "title": "«ИНКА 4.0» обновила ядро платформы для снижения затрат на внедрение и развитие MES-систем",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.cnews.ru/news/line/2026-12-25_inka_40_obnovila_yadro_platformy",
    "person": "",
    "role": ""
   },
@@ -10997,6 +12035,38 @@
    "url": "https://www.retail.ru/news/globus-spros-v-riteyle-smeshchaetsya-v-storonu-akvakultury-krevetok-i-gotovykh-r-22-dekabrya-2026-286021/",
    "person": "Имя не найдено",
    "role": "Директор по маркетингу и клиентскому опыту"
+  },
+  {
+   "id": "4800b2f9f70e9e",
+   "date": "2026-12-23",
+   "company": "РОСТ",
+   "company_key": "рост",
+   "title": "Интернет-магазин получил рост продаж +252% и снижение ДРР на 33% благодаря предиктивной оптимизации",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.cossa.ru/cases/353267/",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "df6d45173d5f0f",
+   "date": "2026-12-23",
+   "company": "Яндекса",
+   "company_key": "яндекса",
+   "title": "Россия прощается с «Алисой». Ассистенту в колонках «Яндекса» теперь можно дать любое имя",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.cnews.ru/news/top/2026-12-23_rossiya_proshchaetsya_s_alisoj",
+   "person": "",
+   "role": ""
   },
   {
    "id": "1f210a2d0815f8",
@@ -11355,6 +12425,22 @@
    "url": "https://hh.ru/vacancy/139810404",
    "person": "Елена Шкиль",
    "role": "Директор по маркетингу и коммуникациям"
+  },
+  {
+   "id": "01a635c9c44497",
+   "date": "2026-12-21",
+   "company": "Инк",
+   "company_key": "инк",
+   "title": "Рекламная пауза отменяется: «Инк» открывает неделю рекламного бизнеса",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://incrussia.ru/news/reklamnaya-pauza-otmenyaetsya-ink-otkryvaet-nedelyu-reklamnogo-biznesa/",
+   "person": "",
+   "role": ""
   },
   {
    "id": "2d6b0835324e5c",
@@ -11825,271 +12911,6 @@
    "url": "https://ryazan.hh.ru/vacancy/140480633",
    "person": "Юрий Спивак",
    "role": "Основатель"
-  },
-  {
-   "id": "156f10f2711b0a",
-   "date": "2026-12-16",
-   "company": "SUPERPET",
-   "company_key": "superpet",
-   "title": "SUPERPET, производитель натурального питания B.A.R.F. для кошек и собак, открыл вакансию CRM-маркетолога (hh.ru, 14.12.2026), 140 000 до 180 000. В описании: клиентская база с высокой долей повторных покупок, каналы email, SMS, pu",
-   "types": [
-    "hiring",
-    "loyalty",
-    "product",
-    "business",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139740586",
-   "person": "Вадим Ларионов",
-   "role": "Сооснователь"
-  },
-  {
-   "id": "bc7776ece6b966",
-   "date": "2026-12-16",
-   "company": "Промлайн",
-   "company_key": "промлайн",
-   "title": "Промлайн открыл вакансию менеджера по развитию клиентской базы в Нижнем Новгороде (hh.ru, 14.12.2026). Задачи: звонить существующим клиентам, обновлять контакты, возвращать спящих клиентов, находить новых и передавать находки в от",
-   "types": [
-    "hiring",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140091867",
-   "person": "Геннадий Пересолин",
-   "role": "Руководитель отдела продаж"
-  },
-  {
-   "id": "001423c9f8a249",
-   "date": "2026-12-16",
-   "company": "ТракМоторс",
-   "company_key": "тракмоторс",
-   "title": "ТракМоторс открыл две вакансии менеджеров по продажам B2B в Москве и Екатеринбурге (hh.ru, 16.12.2026). В задачах: работать со своей клиентской базой и расширять её, вести дебиторскую задолженность, выстраивать долгосрочные отноше",
-   "types": [
-    "hiring",
-    "loyalty",
-    "business",
-    "pain",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140541406",
-   "person": "Денис Абрамов",
-   "role": "Генеральный директор и владелец"
-  },
-  {
-   "id": "0a52ebdc12eb57",
-   "date": "2026-12-16",
-   "company": "Тэпла производство",
-   "company_key": "тэпла производство",
-   "title": "Тэпла открыла вакансию менеджера по продажам B2B в Тольятти (hh.ru, 16.12.2026). В задачах: работать с существующей клиентской базой на строительном рынке, привлекать новых клиентов, заносить оборудование в ТЗ заказчика и вести CR",
-   "types": [
-    "hiring",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/138290173",
-   "person": "Денис Кузнецов",
-   "role": "Руководитель отдела продаж"
-  },
-  {
-   "id": "ffc3762f28be7a",
-   "date": "2026-12-16",
-   "company": "Двери Прованс (Provance)",
-   "company_key": "двери прованс",
-   "title": "Provance открыл вакансию менеджера по оптовым продажам и развитию дилерской сети в Москве (hh.ru, 15.12.2026). В тексте: «Сейчас мы усиливаем оптовое направление», нужно работать с квалифицированной базой из CRM без холодных звонк",
-   "types": [
-    "hiring",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140311530",
-   "person": "Александр Соломин",
-   "role": "Владелец, ИП Соломин Александр Александрович"
-  },
-  {
-   "id": "6268a3285d6024",
-   "date": "2026-12-16",
-   "company": "Элекс",
-   "company_key": "элекс",
-   "title": "Элекс открыл четыре вакансии менеджеров по оптовым продажам в Сургуте, Федоровском, Лянторе и Барсово (hh.ru, 16.12.2026). В тексте: «Сейчас мы расширяем направление», задачи включают развивать действующих клиентов, увеличивать об",
-   "types": [
-    "hiring",
-    "business",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140542351",
-   "person": "Александр Тимченко",
-   "role": "Генеральный директор и владелец"
-  },
-  {
-   "id": "264a20b686bf5d",
-   "date": "2026-12-16",
-   "company": "Сколиолоджик",
-   "company_key": "сколиолоджик",
-   "title": "1 декабря 2026 года в Хабаровске начала работу первая клиника сети «Сколиолоджик» в Дальневосточном федеральном округе. Клиники сети работают с 2005 года в Санкт-Петербурге, Москве, Новосибирске и Ростове-на-Дону. Это протезно-орт",
-   "types": [
-    "other"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 2,
-   "url": "https://habinfo.ru/articles/zdorove/25828",
-   "person": "Григорий Леин",
-   "role": "Генеральный директор и сооснователь"
-  },
-  {
-   "id": "6d48937fc42422",
-   "date": "2026-12-16",
-   "company": "Комус",
-   "company_key": "комус",
-   "title": "эта же вакансия настроена в отчёте 08.12.2026",
-   "types": [
-    "hiring"
-   ],
-   "status": "excluded",
-   "origin": "excluded",
-   "strength": 2,
-   "url": "https://hh.ru/vacancy/139629455",
-   "person": "",
-   "role": ""
-  },
-  {
-   "id": "a0371205c7f71b",
-   "date": "2026-12-16",
-   "company": "Магнит",
-   "company_key": "магнит",
-   "title": "Пара новостей про технологии у FMCG-ритейлеров. • «Магнит» развернул Лею на всю торговую сеть. ИИ-ассистент помогает сот",
-   "types": [
-    "cases"
-   ],
-   "status": "feed",
-   "origin": "feed",
-   "strength": 2,
-   "url": "https://t.me/retailtoday/11242",
-   "person": "",
-   "role": ""
-  },
-  {
-   "id": "6db5adfc65c77f",
-   "date": "2026-12-15",
-   "company": "Земля МО",
-   "company_key": "земля мо",
-   "title": "Земля МО открыла вакансию «Эксперт по клиентскому маркетингу». Оклад 250 000 рублей плюс KPI, целевой доход до 400 000 рублей, подчинение директору по продажам. Задачи: выстраивать коммуникации с действующими клиентами через CRM, ",
-   "types": [
-    "hiring",
-    "loyalty",
-    "business",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140474537",
-   "person": "Марина Латышева",
-   "role": "Руководитель отдела маркетинга, по профилю RBC Companies"
-  },
-  {
-   "id": "d5edf34b7663f7",
-   "date": "2026-12-15",
-   "company": "Просвещение",
-   "company_key": "просвещение",
-   "title": "Просвещение ищет руководителя направления CRM-маркетинга в Москве. Задача: построение единой системы коммуникаций брендов и продуктов на единой CRM-платформе, выбор подрядчика, интеграция, настройка каскадных сценариев. В требован",
-   "types": [
-    "hiring",
-    "competitor"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/138759704",
-   "person": "Игорь Соломатин",
-   "role": "Директор по маркетингу и коммуникациям ГК «Просвещение», с мая 2026"
-  },
-  {
-   "id": "5376fba725477e",
-   "date": "2026-12-15",
-   "company": "Faberlic",
-   "company_key": "faberlic",
-   "title": "ООО «Эксперт», аккредитованный ИТ-подрядчик Faberlic, открыл вакансию CRM/email-маркетолога в отдел онлайн-маркетинга. Требуют опыт работы в Mindbox и с базами рассылок от 500 000 адресов. Задачи: CRM-стратегия, триггерные цепочки",
-   "types": [
-    "hiring",
-    "product",
-    "competitor",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/136180789",
-   "person": "Александр Спиридонов",
-   "role": "Директор по электронной коммерции Faberlic, по публикации 2024 года"
-  },
-  {
-   "id": "880de1fe37aa96",
-   "date": "2026-12-15",
-   "company": "Онлайн Фитнес (Ongym)",
-   "company_key": "онлайн фитнес",
-   "title": "Онлайн Фитнес открыл вакансию CRM-маркетолога с доходом от 200 000 рублей на испытательный срок. Задачи: повышать конверсию в первую покупку после регистрации и повторные продажи, сегментировать аудиторию, запускать цепочки в emai",
-   "types": [
-    "hiring",
-    "product",
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140461743",
-   "person": "Юлия Голубцова",
-   "role": "Генеральный директор, по данным ЕГРЮЛ"
-  },
-  {
-   "id": "b0d99e31e1e778",
-   "date": "2026-12-15",
-   "company": "Академия медицинского образования",
-   "company_key": "академия медицинского образования",
-   "title": "Академия медицинского образования открыла вакансию email-маркетолога в офис в центре Москвы, зарплата от 100 000 до 130 000 рублей. Задачи: запускать рассылки и автоворонки в Enkod, наладить корректную связь с CRM, вернуть неактив",
-   "types": [
-    "hiring",
-    "competitor",
-    "market"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139885488",
-   "person": "Дмитрий Поляков",
-   "role": "Ректор Академии медицинского образования"
-  },
-  {
-   "id": "0698b5b6fbd7de",
-   "date": "2026-12-14",
-   "company": "Праймфлора (Flor2u)",
-   "company_key": "праймфлора",
-   "title": "Интернет-магазин цветов Flor2u ищет Senior CRM маркетолога в Москве с зарплатой 230 000 - 300 000 рублей. Это верхний диапазон для CRM в e-commerce и признак, что под функцию выделен серьезный бюджет и ждут быстрый рост повторных ",
-   "types": [
-    "hiring",
-    "other"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139786752",
-   "person": "роль без имени",
-   "role": "Senior CRM маркетолог (e-commerce), вакансия от 11.12.2026"
   }
  ],
  "series": {
@@ -12122,12 +12943,12 @@
    16,
    15,
    5,
-   6,
+   7,
    14,
-   4,
+   6,
    10,
-   13,
-   13
+   17,
+   21
   ],
   "companies": [
    0,
@@ -12145,7 +12966,7 @@
    4,
    9,
    10,
-   11
+   16
   ],
   "excluded": [
    0,
@@ -12182,7 +13003,7 @@
     1,
     5,
     6,
-    7
+    12
    ],
    "people": [
     0,
@@ -12218,7 +13039,7 @@
     0,
     2,
     1,
-    5
+    8
    ],
    "product": [
     0,
@@ -12236,7 +13057,7 @@
     1,
     2,
     2,
-    6
+    10
    ],
    "competitor": [
     0,
@@ -12254,7 +13075,7 @@
     1,
     3,
     1,
-    1
+    3
    ],
    "business": [
     1,
@@ -12272,7 +13093,7 @@
     3,
     4,
     8,
-    10
+    14
    ],
    "pain": [
     0,
@@ -12290,7 +13111,7 @@
     0,
     0,
     0,
-    0
+    1
    ],
    "market": [
     0,
@@ -12308,7 +13129,7 @@
     0,
     0,
     0,
-    0
+    1
    ],
    "readiness": [
     0,
@@ -12326,7 +13147,7 @@
     1,
     3,
     2,
-    3
+    8
    ],
    "speakers": [
     1,
@@ -12357,12 +13178,12 @@
     1,
     1,
     1,
+    2,
     1,
-    1,
-    0,
+    2,
     5,
-    5,
-    4
+    9,
+    7
    ],
    "other": [
     0,
@@ -12385,13 +13206,134 @@
   }
  },
  "method": "Сигнал считается событием с датой, компанией и источником. В динамике учитываются события с датой; список наблюдения без даты входит в общий итог и профили компаний.",
- "review": [],
+ "review": [
+  {
+   "id": "a79c31a1bf7282",
+   "company": "Город",
+   "company_key": "город",
+   "date": "2026-12-28",
+   "title": "Кейс «Папа может» и «Продажи в городе» (Sales in the City): как превратить пиар-рассылку в инфоповод Цель Мотивировать",
+   "origin": "feed",
+   "strength": 3,
+   "confidence": 0.72,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "c5f62402c3713a",
+   "company": "Ашан Ритейл Россия",
+   "company_key": "ашан ритейл россия",
+   "date": "2026-12-28",
+   "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "34fe7b9174b42a",
+   "company": "РОСТ",
+   "company_key": "рост",
+   "date": "2026-12-28",
+   "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "e5ffc26d995478",
+   "company": "выросли",
+   "company_key": "выросли",
+   "date": "2026-12-25",
+   "title": "IKEA выпустила каталог, который читает не человек, а ChatGPT #кейсывритейле В декабре 2026 года IKEA в Саудовской Аравии",
+   "origin": "feed",
+   "strength": 3,
+   "confidence": 0.72,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "20ad9f6a7f7acb",
+   "company": "Эфир",
+   "company_key": "эфир",
+   "date": "2026-12-25",
+   "title": "Компания FreeZza внедрила СХД на базе ПО Raidix 5 в инфраструктуру облачной платформы «Эфир»",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "c85154c9df4f68",
+   "company": "Т2 (ООО Т2 Мобайл)",
+   "company_key": "т2",
+   "date": "2026-12-25",
+   "title": "К концу 2026 года «Т2» осуществила миграцию на отечественные решения во всех макрорегионах",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "низкая уверенность",
+   "status": "на проверке"
+  },
+  {
+   "id": "7eac3a4b6d5ff1",
+   "company": "ИНКА 4.0",
+   "company_key": "инка 4 0",
+   "date": "2026-12-25",
+   "title": "«ИНКА 4.0» обновила ядро платформы для снижения затрат на внедрение и развитие MES-систем",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "4800b2f9f70e9e",
+   "company": "РОСТ",
+   "company_key": "рост",
+   "date": "2026-12-23",
+   "title": "Интернет-магазин получил рост продаж +252% и снижение ДРР на 33% благодаря предиктивной оптимизации",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "df6d45173d5f0f",
+   "company": "Яндекса",
+   "company_key": "яндекса",
+   "date": "2026-12-23",
+   "title": "Россия прощается с «Алисой». Ассистенту в колонках «Яндекса» теперь можно дать любое имя",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
+   "id": "01a635c9c44497",
+   "company": "Инк",
+   "company_key": "инк",
+   "date": "2026-12-21",
+   "title": "Рекламная пауза отменяется: «Инк» открывает неделю рекламного бизнеса",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  }
+ ],
  "journal": {
-  "count": 221,
+  "count": 236,
   "origins": {
-   "report": 118,
+   "report": 123,
+   "feed": 20,
    "excluded": 70,
-   "feed": 10,
    "second_look": 3,
    "watch": 20
   }

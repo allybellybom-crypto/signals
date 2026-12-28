@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-28",
-  "journal_updated": "2026-12-28",
+  "journal_updated": "2026-12-28T11:37:35.814621+00:00",
   "totals": {
-    "signals_30d": 55,
-    "companies_30d": 54,
+    "signals_30d": 60,
+    "companies_30d": 58,
     "cards": 7,
     "strong_cards": 5,
-    "journal_total": 55,
+    "journal_total": 60,
     "excluded": 0
   },
   "by_product": [
@@ -77,6 +77,19 @@
       "title": "Специалист по работе с нейросетями",
       "url": "https://ryazan.hh.ru/vacancy/141117088",
       "source": "hh / нейросети",
+      "kind": "hh",
+      "score": 10,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
+      "id": "388a789b4c2616d0",
+      "date": "2026-12-28",
+      "company": "Polymedia",
+      "title": "Senior Python разработчик (AI, LLM, RAG)",
+      "url": "https://ryazan.hh.ru/vacancy/141122450",
+      "source": "hh / LLM",
       "kind": "hh",
       "score": 10,
       "status": "candidate",
@@ -305,6 +318,19 @@
       "card_title": ""
     },
     {
+      "id": "57c37ec84cab9a55",
+      "date": "2026-12-25",
+      "company": "Тюменский девелопер «Навигатор»",
+      "title": "Тюменский девелопер «Навигатор» внедрил ИИ-платформу Сбера для анализа продаж недвижимости",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnhhdExqSTNoMVljSFBQQ1M2V3R6eEFXc3E5SkFMMkRnenpROUVwZ3pGS25OMWNybjloeXROSjdaOHBrdGFzR0h2UDAyQWRzU3lJdC00YUJIUUNfVXJ3cW5DNzBaWmxTOG9zeGx4LThFTjRkQm11Ulk4VVhiZmhSem5VRnpjSzdTeHhaMUw2emNJTzhWY25nbg?oc=5",
+      "source": "Google News / Vishime.ru",
+      "kind": "news",
+      "score": 9,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
       "id": "8fe7900939491376",
       "date": "2026-12-24",
       "company": "YADRO",
@@ -500,6 +526,19 @@
       "card_title": ""
     },
     {
+      "id": "77825238ec529339",
+      "date": "2026-12-21",
+      "company": "Epic Games запретит обучать ИИ на своих играх, хотя сама активно",
+      "title": "Epic Games запретит обучать ИИ на своих играх, хотя сама активно использует нейросети",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcFhWNjVhREtGXzRGSklGejB3cTdKZlN1YXRSWmYtUlMzZnJrdU5tUzJ5djlxdDdaVE9lTnI3RGtrZ3hsLU9hRHFZRG10VnRQRFZtQzRRWUJlWUNMWWVadkFYdzU0OEtNTHpQUzN3aXJlVy1KWTVSdWh3SVRCSDN1NF8zM1N1SEYxSVRqVXlDZDJBTklJX0h0SzdFUDZGNWRlWkUzM1pJVE1GWkFvVk03UjZhZHBpWENJeDlv?oc=5",
+      "source": "Google News / Shazoo",
+      "kind": "news",
+      "score": 9,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
       "id": "924860f58c4d60b1",
       "date": "2026-12-18",
       "company": "МСУ-1",
@@ -534,6 +573,19 @@
       "source": "hh / нейросети",
       "kind": "hh",
       "score": 10,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
+      "id": "c3ae825b16bcb337",
+      "date": "2026-12-17",
+      "company": "Мосбиржа",
+      "title": "Мосбиржа запустила MCP-сервер для доступа ИИ-агентов к финансовым данным",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY3dHUVV5TFI0VjZEb2FrOVBEQ2otaGEtbl9TLUd6MzFqZnpjalo3bGdZbk5peTQ5Q2hLU2YwSlJnVFBNWGFfbXkyWGxvaFcxNmpYc1dNNUtLeVpEMVNfSVc2bUxvYUpkcEd0Q2ZFbVB1a2RRMm5TNkNyb1hDRGNJS2pvMFJ5X2t0Vk9JLUp4ZWo3VUJDNkRsWUlwMklWeGh1ODlIc3lWYnI1RzV5dnBTOVEzRU56eU1qTktVb1gxR2tLem5kV2VKLQ?oc=5",
+      "source": "Google News / RB.RU",
+      "kind": "news",
+      "score": 11,
       "status": "candidate",
       "card_slug": "",
       "card_title": ""
@@ -583,6 +635,19 @@
       "company": "Инновационные технологии",
       "title": "NLP/LLM Engineer",
       "url": "https://ryazan.hh.ru/vacancy/140603499",
+      "source": "hh / LLM",
+      "kind": "hh",
+      "score": 10,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
+      "id": "ea1ab050d8f420bb",
+      "date": "2026-12-17",
+      "company": "СалютДевайсы",
+      "title": "ML Engineer (LLM, AI Agents, RecSys)",
+      "url": "https://ryazan.hh.ru/vacancy/140627758",
       "source": "hh / LLM",
       "kind": "hh",
       "score": 10,
