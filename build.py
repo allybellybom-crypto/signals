@@ -242,13 +242,21 @@ def source_strip(rep, up):
             'разбор источников</a></div>' % ("".join(parts), up))
 
 
+def _plain(v):
+    s = str(v or "")
+    s = s.replace("адресатов", "компаний").replace("адресата", "компании")
+    s = s.replace("адресаты", "компании").replace("Адресатов", "Компаний")
+    s = s.replace("Адресаты", "Компании").replace("Адресат", "Компания")
+    return s
+
+
 def excluded_block(rep):
     items = rep.get("excluded", [])
     if not items:
         return ""
     rows = "".join(
         '<div class="gap"><span class="tag">не взяли</span><div><b>%s</b> %s</div></div>'
-        % (e(x.get("name", "")), e(x.get("why", ""))) for x in items)
+        % (e(x.get("name", "")), e(_plain(x.get("why", "")))) for x in items)
     return '<h2 class="sec">Что не взяли и почему</h2><div class="gap-list">%s</div>' % rows
 
 
@@ -269,7 +277,7 @@ def day_body(rep, reports, up, permalink):
                      '<span class="v">%s</span></a>'
                      % (up, reports[idx - 1]["date"], human_date(reports[idx - 1]["date"])))
     pager = '<div class="pager">%s<span></span>%s</div>' % (prev_link, next_link) if (prev_link or next_link) else ""
-    chips = "".join('<span class="chip">%s</span>' % e(c) for c in rep.get("chips", []))
+    chips = "".join('<span class="chip">%s</span>' % e(_plain(c)) for c in rep.get("chips", []))
     d = datetime.date.fromisoformat(rep["date"])
     n = len(addrs)
     if up == "":
