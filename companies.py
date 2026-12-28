@@ -888,6 +888,17 @@ def detail(key, up="../"):
             '<div class="co-hyp co-multi"><div class="co-insight-label">Мультисигнал</div>'
             '<p>%s</p></div>'
         ) % esc(lm_text)
+    mb_mark = ""
+    try:
+        import mindbox as _mb
+        mb_list = _mb.company_badges().get(k) or []
+        if mb_list:
+            mb_mark = '<div class="co-mb">%s<a class="co-mb-link" href="%smindbox.html">База Mindbox</a></div>' % (
+                "".join('<span class="mb-badge %s">%s</span>' % (esc(cls), esc(txt)) for cls, txt in mb_list),
+                up,
+            )
+    except Exception:
+        mb_mark = ""
     insight = (
         '<section class="co-insight">'
         '<div class="co-insight-label">Что говорят сигналы</div>'
@@ -908,11 +919,11 @@ def detail(key, up="../"):
         evfilter = '<div class="ev-filters" data-evfilters>%s</div>' % "".join(b)
     contacts = _report_contacts_html(k, up) or contacts_html(e.get("contacts"))
     return """<div class="crumbs"><a href="{up}index.html">Сегодня</a><span class="sep">/</span><a href="{up}companies.html">Компании</a><span class="sep">/</span><span>{name}</span></div>
-<div class="head"><div><h1>{name}</h1></div></div>
+<div class="head"><div><h1>{name}</h1>{mb_mark}</div></div>
 {insight}
 <section class="card co-contacts"><h2>Контакты</h2>{contacts}</section>
 <div class="ev-history-head"><h2 class="sec">История сигналов ({n})</h2><a class="ev-back" href="{up}analytics.html#feed">К ленте сигналов</a></div>
 {evfilter}
 {hist}""".format(
-        up=up, name=esc(e["name"]), insight=insight,
+        up=up, name=esc(e["name"]), insight=insight, mb_mark=mb_mark,
         contacts=contacts, n=len(evs), hist=hist, evfilter=evfilter)

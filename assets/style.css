@@ -698,3 +698,18 @@ h1 a.h1link:hover{color:var(--blue)}
   .mb-dl{width:100%;justify-content:center}
   .mb-stats{gap:6px}
 }
+.mb-badge.spf{background:#efe9f7;color:#583f7a}
+.co-mb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.co-mb-link{font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.co-mb-link:hover{color:var(--fg,#1c1812);border-color:currentColor}
+.mb-ended{margin:14px 0 18px;padding:14px 18px}
+.mb-ended summary{font-size:13px;font-weight:700;cursor:pointer}
+.mb-ended-note{margin:9px 0 8px;font-size:13px;line-height:1.55;color:var(--muted)}
+.mb-ended-list{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2px 22px}
+.mb-ended-list li{font-size:13px;line-height:1.5;padding:5px 0;border-bottom:1px solid var(--line-soft,#eee)}
+.mb-ended-list b{font-weight:600}
+.mb-own-link{font-size:12px;color:var(--muted);white-space:nowrap}
+@media(max-width:640px){
+  .mb-ended{padding:12px 14px}
+  .mb-ended-list{grid-template-columns:1fr}
+}

@@ -108,10 +108,66 @@ def _matches(item, ents, domains):
     return hits[0] if len(hits) == 1 else None
 
 
+def _clean_name(raw_name):
+    name = re.sub(r"\s+-\s+опубликован.*$", "", raw_name)
+    name = re.sub(r"\s*\(есть кейс\)\s*", "", name, flags=re.I).strip()
+    return name or raw_name
+
+
+_BADGE_CACHE = None
+
+
+def company_badges():
+    """Бейджи Mindbox для карточек компаний нашего справочника."""
+    global _BADGE_CACHE
+    if _BADGE_CACHE is not None:
+        return _BADGE_CACHE
+    out = {}
+    if not DATA.exists():
+        _BADGE_CACHE = out
+        return out
+    try:
+        data = json.loads(DATA.read_text(encoding="utf-8"))
+    except Exception:
+        _BADGE_CACHE = out
+        return out
+    ents, domains = _directory_links()
+    for it in data.get("items") or []:
+        match = _matches(it, ents, domains) if ents else None
+        if not match:
+            continue
+        rec = out.setdefault(match["key"], {"show": False, "scan": False, "spf": False, "ended": []})
+        status = it.get("status") or ""
+        if status == "active" and it.get("in_showcase"):
+            rec["show"] = True
+        if it.get("in_scanner"):
+            rec["scan"] = True
+        if it.get("spf") == 1:
+            rec["spf"] = True
+        if status == "ended":
+            end = str(it.get("date_end") or "").strip()
+            if end and end not in rec["ended"]:
+                rec["ended"].append(end)
+    badges = {}
+    for key, rec in out.items():
+        lst = []
+        if rec["show"]:
+            lst.append(("ok", "В витрине Mindbox"))
+        if rec["scan"]:
+            lst.append(("scan", "Сканер видит Mindbox"))
+        if rec["spf"]:
+            lst.append(("spf", "SPF Mindbox"))
+        for end in sorted(rec["ended"]):
+            lst.append(("warn", "Витрина: окончание %s, проверить" % end))
+        if lst:
+            badges[key] = lst
+    _BADGE_CACHE = badges
+    return badges
+
+
 def _row(it, match):
     raw_name = it.get("name") or ""
-    name = re.sub(r"\s+-\s+опубликован.*$", "", raw_name)
-    name = re.sub(r"\s*\(есть кейс\)\s*", "", name, flags=re.I).strip() or raw_name
+    name = _clean_name(raw_name)
     site = it.get("site") or ""
     status = it.get("status") or ""
     st = it.get("spf")
@@ -205,6 +261,7 @@ def body(up=""):
     for it in items:
         match = _matches(it, ents, domains) if ents else None
         prepared.append((it, match))
+    ended_pairs = []
     def sort_key(pair):
         it, match = pair
         status = it.get("status") or ""
@@ -227,6 +284,7 @@ def body(up=""):
             stats["ended"] += 1
             if it.get("date_end") == "2026":
                 stats["ended2026"] += 1
+                ended_pairs.append((it, match))
         if it.get("in_scanner") and not it.get("in_showcase"):
             stats["scanonly"] += 1
         if match:
@@ -235,6 +293,33 @@ def body(up=""):
     ind_opts = "".join('<option value="%s">%s</option>' % (e(x), e(x)) for x in inds)
     total = len(items)
     as_of = data.get("as_of") or ""
+    ended_rows = []
+    for it, match in sorted(ended_pairs, key=lambda p: (_clean_name(p[0].get("name") or "").lower())):
+        nm = _clean_name(it.get("name") or "")
+        st_site = it.get("site") or ""
+        if st_site:
+            site_part = '<a href="%s" target="_blank" rel="noopener">%s</a>' % (
+                e(st_site if st_site.startswith("http") else "https://" + st_site), e(st_site))
+        else:
+            site_part = '<span class="mb-muted">нет сайта</span>'
+        own_part = ""
+        if match:
+            slug = match.get("slug") or companies.registry.slug_for(match["key"]) if companies is not None else ""
+            if slug:
+                own_part = ' <a class="mb-own-link" href="company/%s.html">в справочнике</a>' % e(slug)
+        ended_rows.append(
+            '<li><b>%s</b> %s <span class="mb-muted">%s</span>%s</li>'
+            % (e(nm), site_part, e(it.get("industry") or "отрасль не указана"), own_part)
+        )
+    ended_block = ""
+    if ended_rows:
+        ended_block = (
+            '<details class="fold mb-ended" open>'
+            '<summary>Окончание в витрине 2026: %d компаний, проверить вручную</summary>'
+            '<p class="mb-ended-note">Год окончания в витрине не значит, что компания ушла: карточку могли просто снять. '
+            'Эти компании не попадают во «Второй заход» без ручной проверки сайта, SPF и контактов.</p>'
+            '<ul class="mb-ended-list">%s</ul></details>'
+        ) % (len(ended_rows), "".join(ended_rows))
     return Template("""<div class="crumbs"><a href="${up}analytics.html">Рынок</a><span class="sep">/</span><span>База Mindbox</span></div>
 <div class="head">
   <div><h1>База Mindbox</h1>
@@ -248,6 +333,7 @@ def body(up=""):
   <span><b>${ended}</b> окончание в витрине</span>
   <span><b>${indir}</b> есть в нашем справочнике</span>
 </div>
+${ended_block}
 <div class="co-tools mb-tools"><input id="mb-filter" class="co-filter" placeholder="Найти компанию или сайт" autocomplete="off"><select id="mb-ind" class="mb-select" aria-label="Отрасль"><option value="">Все отрасли</option>${ind_opts}</select><a class="mb-dl" href="data/mindbox.csv" download>Скачать CSV</a></div>
 <div class="co-filters mb-filters">
   <button type="button" class="on" data-mbfilter="all">Все <b>${total}</b></button>
@@ -317,6 +403,7 @@ def body(up=""):
         showonly=stats["showonly"], scanonly=stats["scanonly"], ended=stats["ended"],
         indir=stats["indir"], ind_opts=ind_opts, rows="".join(rows),
         ended2026=stats["ended2026"], endother=stats["ended"] - stats["ended2026"],
+        ended_block=ended_block,
         showcase=sum(1 for it in items if it.get("in_showcase")),
         scan=sum(1 for it in items if it.get("in_scanner")),
         spf=sum(1 for it in items if it.get("spf") == 1))
