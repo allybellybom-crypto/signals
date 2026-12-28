@@ -1,0 +1,1151 @@
+﻿name,site,industry,status,in_showcase,in_scanner,spf,spf_domain,scans,date_start,date_end,business_model,first_scan,last_scan,scan_hosts,case_url,description
+Befit,letbefit.ru,Общественное питание,active,True,True,нет,,28,,,,2026-11-28T11:45:11.715Z,2026-12-27T15:00:21.555Z,,,
+Kaspersky,kaspersky.com,"Телекоммуникации, IT",active,True,True,нет,,24,,,,2026-11-29T04:21:27.539Z,2026-12-28T02:21:29.931Z,"ics-cert.kaspersky.com, lp.kaspersky.com, usa.kaspersky.com",,
+Здравсити,zdravcity.ru,Медицина и мед. товары,active,True,True,да,zdravcity.ru,20,2020,,,2026-11-28T19:00:36.062Z,2026-12-27T21:46:00.261Z,,https://mindbox.ru/journal/cases/zdravsiti-favourite-product/,"«Здравсити» — онлайн-платформа по продаже товаров для здоровья и красоты, медицинских услуг и сервисов."
+prosv,prosv.ru,"Книги, канцтовары, подарки",active,True,True,нет,,17,,,,2026-11-28T11:33:24.249Z,2026-12-15T08:26:36.552Z,id.prosv.ru,,
+Skillbox,skillbox.ru,Общее образование,active,True,True,нет,,14,,,,2026-12-01T03:36:49.427Z,2026-12-26T02:51:02.640Z,,,
+dodopizza.com,dodopizza.ru,Общественное питание,active,True,True,нет,,8,2019,,,2026-12-20T10:44:19.820Z,2026-12-26T04:18:28.872Z,,,
+Jivo,jivo.ru,"Телекоммуникации, IT",active,True,True,да,jivo.ru,8,2020,,,2026-11-30T02:42:43.967Z,2026-12-20T00:45:08.716Z,,https://mindbox.ru/journal/cases/jivo-chat/,"Jivo — платформа для бизнес-коммуникаций: чатов для сайта, мессенджеров, приложений и прочее. Основана в России в 2012 году."
+Ispsystem,ispsystem.com,"Телекоммуникации, IT",active,True,True,да,ispsystem.com,7,,,,2026-11-30T06:25:09.750Z,2026-12-28T03:06:42.898Z,,,
+MoneyMan,moneyman.ru,"Финансы, управление, страхование, юриспруденция",active,True,True,нет,,6,,,,2026-11-30T03:48:12.709Z,2026-12-26T06:02:28.561Z,,https://mindbox.ru/journal/cases/moneyman/,"MoneyMan — сервис онлайн-займов, существует с 2011 года."
+ptsecurity,ptsecurity.com,"Телекоммуникации, IT",active,True,True,нет,,6,,,,2026-12-01T12:25:11.788Z,2026-12-25T05:02:07.984Z,,,
+insales,insales.ru,"Телекоммуникации, IT",active,True,True,да,insales.ru,5,,,,2026-11-30T05:02:15.584Z,2026-12-28T02:05:39.182Z,,,
+Intourist,intourist.ru,"Туризм, развлечения, кино, радио",active,True,True,нет,,4,,,,2026-12-04T00:29:17.716Z,2026-12-26T07:11:09.676Z,,,
+Movavi,movavika.ru,"Телекоммуникации, IT",active,True,True,нет,,4,,,,2026-11-28T22:38:15.548Z,2026-12-17T01:35:07.030Z,,https://mindbox.ru/journal/cases/movavika/,"«Мовавика» — аккредитованная ИТ‑компания, разработчик видеоредактора «Мовавика Видео»."
+Setka,setka.ru,"Телекоммуникации, IT",active,True,True,нет,,4,2026,,,2026-12-02T08:08:12.140Z,2026-12-26T18:29:52.946Z,,https://mindbox.ru/journal/cases/setka/,Сетка — карьерная социальная сеть от HeadHunter. Запущена в 2024 году.
+Timeweb Cloud,timeweb.cloud,"Телекоммуникации, IT",active,True,True,нет,,4,,,,2026-12-01T03:17:21.324Z,2026-12-24T03:01:27.788Z,,,
+А ДЕНЬГИ,adengi.ru,"Финансы, управление, страхование, юриспруденция",active,True,True,нет,,4,,,,2026-12-07T04:10:16.049Z,2026-12-20T12:50:37.391Z,ebs.adengi.ru,,
+Ingate,ingate.ru,Маркетинг,active,True,True,нет,,3,,,,2026-12-03T06:21:41.091Z,2026-12-26T04:11:02.438Z,,,
+Ivideon,ivideon.com,"Телекоммуникации, IT",active,True,True,нет,,3,,,,2026-12-04T16:47:40.250Z,2026-12-19T23:56:06.232Z,,,
+MWS,mws.ru,"Телекоммуникации, IT",active,True,True,нет,,3,,,,2026-12-02T02:11:10.469Z,2026-12-24T23:56:38.761Z,,,
+ubet,ubet.kz,"Туризм, развлечения, кино, радио",active,True,True,нет,,3,,,,2026-12-16T06:21:11.600Z,2026-12-24T03:06:35.859Z,,,
+Балбет,baltbet.ru,Спорт и фитнес,active,True,True,нет,,3,,,,2026-12-02T05:57:52.549Z,2026-12-25T03:43:38.369Z,,,
+Всемайки,vsemayki.ru,Одежда и обувь,active,True,True,нет,,3,,,,2026-12-07T01:18:09.099Z,2026-12-24T12:09:12.736Z,,,
+Клерк,klerk.ru,"Телекоммуникации, IT",active,True,True,нет,,3,2020,,,2026-11-29T01:31:31.433Z,2026-12-15T00:17:17.321Z,,,
+Максимум,xn--80aqfgda6as.xn--p1ai,"Автоиндустрия, транспорт, логистика",active,True,True,нет,,3,2021,,,2026-12-20T04:06:23.151Z,2026-12-28T05:23:46.362Z,,https://mindbox.ru/journal/cases/maksimum-whatsapp/,"Автохолдинг &laquo;Максимум&raquo; &mdash; один из крупнейших продавцов автомобилей в Санкт-Петербурге. У компании 10 дилерских центров в разных районах города. Продает как новые автомобили, так и с пробегом, а также занимается сервисным обслуживанием."
+Мокка,mokka.ru,"Финансы, управление, страхование, юриспруденция",active,True,True,нет,,3,,,,2026-12-03T05:44:05.445Z,2026-12-26T03:33:16.484Z,,https://mindbox.ru/journal/cases/mokka/,"Мокка — финтех-сервис, работающий по модели «Buy Now, Pay Later», дает рассрочку на товары и услуги."
+Нетология,netology.ru,Общее образование,active,True,True,да,netology.ru,3,2019,,,2026-12-08T04:54:50.708Z,2026-12-18T12:56:36.588Z,,https://mindbox.ru/journal/cases/netologiya-problems-page/,"Нетология &mdash; это платформа, которая обучает взрослых современным и востребованным профессиям."
+Фоксфорд,foxford.ru,Общее образование,active,True,True,нет,,3,,,,2026-12-19T06:38:48.065Z,2026-12-19T06:39:19.140Z,eng-game.foxford.ru,https://mindbox.ru/journal/cases/foxford-messengers/,"Фоксфорд — онлайн-школа для учеников, учителей и родителей. У нее много направлений, в том числе домашняя школа, колледж, дополнительное образование и курсы «Фоксфорд для учителя». 17 лет на рынке."
+boostra,boostra.ru,"Финансы, управление, страхование, юриспруденция",active,True,True,да,boostra.ru,2,,,,2026-12-25T14:57:11.687Z,2026-12-25T14:57:24.640Z,,,
+Dostavista,dostavista.ru,"Автоиндустрия, транспорт, логистика",active,True,True,да,dostavista.ru,2,2019,,,2026-11-30T05:20:28.997Z,2026-12-23T03:03:51.126Z,,https://mindbox.ru/journal/cases/dostavista/,"Dostavista — российский сервис курьерской доставки. Страны присутствия: Россия, Индия, Мексика, Индонезия, Турция, Бразилия, Южная Корея, Малайзия, Вьетнам, Филиппины. Работает с 2012 года. 2 млн доставок по всему миру за август 2020 года."
+Familia,famil.ru,Одежда и обувь,active,True,True,да,famil.ru,2,,,,2026-12-11T23:40:15.542Z,2026-12-17T02:37:17.011Z,,,
+Kaspersky,kaspersky.ru,"Телекоммуникации, IT",active,True,True,нет,,2,,,,2026-12-20T13:08:09.505Z,2026-12-24T08:44:40.489Z,,,
+maksavit,maksavit.ru,Медицина и мед. товары,active,True,True,нет,,2,,,,2026-11-30T05:22:22.698Z,2026-12-23T03:05:02.333Z,,https://mindbox.ru/journal/cases/maksavit/,"Сеть аптек «Максавит» и «36,7». На рынке с 1997 года."
+Mark Formelle,markformelle.by,Одежда и обувь,active,True,True,да,markformelle.by,2,2019,,,2026-12-08T15:40:59.682Z,2026-12-09T03:52:03.112Z,,https://mindbox.ru/journal/cases/mark-formelle/,"Mark Formelle — семейный бренд одежды, один из известнейших фешен-ретейлеров в Беларуси. Знаменит своей социальной направленностью. 20 лет на рынке."
+Pitergsm,pitergsm.ru,Техника и электроника,active,True,True,нет,,2,,,,2026-12-11T00:58:29.798Z,2026-12-11T20:48:22.032Z,,,
+Planeta,planeta.ru,"Финансы, управление, страхование, юриспруденция",active,True,True,нет,,2,,,,2026-12-10T03:26:43.939Z,2026-12-15T08:32:31.914Z,,,
+Афиша,afisha.ru,"Туризм, развлечения, кино, радио",active,True,True,да,afisha.ru,2,2020,,,2026-11-29T05:55:09.700Z,2026-12-04T12:17:31.878Z,,https://mindbox.ru/journal/cases/afisha-ltv/,"«Афиша» объединяет медиасервис Afisha.ru и мобильные приложения, издание «Афиша Daily», фестиваль «Пикник Афиши», проект «Афиша Рестораны», Eda.ru. Afisha.ru предлагает билеты на офлайн- и онлайн-события: кино, концерты, спектакли, выставки в 350 городах."
+Офисмаг,officemag.ru,"Книги, канцтовары, подарки",active,True,True,нет,,2,,,,2026-12-04T07:51:39.430Z,2026-12-27T05:35:26.757Z,,,
+Снежная королева,snowqueen.ru,Одежда и обувь,active,True,True,нет,,2,,,,2026-12-01T16:51:41.053Z,2026-12-07T02:38:57.620Z,,https://mindbox.ru/journal/cases/snezhnaya-koroleva/,Снежная Королева — российский бренд модной одежды и аксессуаров. 26 лет на рынке.
+СТС,ctc.ru,"Туризм, развлечения, кино, радио",active,True,True,да,ctc.ru,2,2022,,,2026-11-29T17:14:00.172Z,2026-11-29T23:35:42.197Z,,https://mindbox.ru/journal/cases/ctc/,CTC — российский федеральный телеканал.
+63 pokupki,63pokupki.ru,Смешанные товары и услуги,active,True,True,нет,,1,,,,2026-12-07T23:45:22.823Z,2026-12-07T23:45:22.823Z,,,
+anywayanyday.com,anywayanyday.com,"Туризм, развлечения, кино, радио",active,True,True,нет,,1,,,,2026-12-13T08:22:47.123Z,2026-12-13T08:22:47.123Z,,https://mindbox.ru/journal/cases/anywayanyday/,Anywayanyday — онлайн-сервис для покупки билетов и бронирования отелей. Работает с 2008 года.
+Dostaевский,dostaevsky.ru,Общественное питание,active,True,True,нет,,1,2019,,,2026-12-08T06:39:49.727Z,2026-12-08T06:39:49.727Z,krd.dostaevsky.ru,,
+Eduson,eduson.academy,Общее образование,active,True,True,да,eduson.academy,1,,,,2026-12-25T09:41:55.487Z,2026-12-25T09:41:55.487Z,,,
+FUN&SUN,fstravel.com,"Туризм, развлечения, кино, радио",active,True,True,нет,,1,2020,,,2026-12-03T04:49:17.899Z,2026-12-03T04:49:17.899Z,,https://mindbox.ru/journal/cases/fun-sun/,"FUN&SUN — туроператор, организующий пляжный, экскурсионный и горнолыжный отдых в России и за рубежом. До марта 2022 года был известен как TUI Россия и СНГ. Компания основана в 2009 году."
+Hollyshop,hollyshop.ru,"Косметика, гигиена, интим",active,True,True,да,hollyshop.ru,1,,,,2026-12-12T06:56:44.793Z,2026-12-12T06:56:44.793Z,,,
+HOSTKEY,hostkey.ru,"Телекоммуникации, IT",active,True,True,нет,,1,,,,2026-12-18T02:24:49.669Z,2026-12-18T02:24:49.669Z,,,
+moedelo,moedelo.org,"Финансы, управление, страхование, юриспруденция",active,True,True,нет,,1,,,,2026-12-11T06:18:31.378Z,2026-12-11T06:18:31.378Z,,,
+restoran mimi,restoran-mimi.ru,Общественное питание,active,True,True,да,restoran-mimi.ru,1,,,,2026-11-30T09:53:01.381Z,2026-11-30T09:53:01.381Z,delivery.restoran-mimi.ru,,
+Smartavia,flysmartavia.com,"Туризм, развлечения, кино, радио",active,True,True,да,flysmartavia.com,1,,,,2026-12-08T21:27:22.688Z,2026-12-08T21:27:22.688Z,,,
+TLS GROUP,tlsgroup.pro,"Телекоммуникации, IT",active,True,True,нет,,1,,,,2026-12-20T13:33:27.900Z,2026-12-20T13:33:27.900Z,,,
+TutorPlace,tutorplace.ru,Общее образование,active,True,True,нет,,1,,,,2026-12-11T03:23:25.659Z,2026-12-11T03:23:25.659Z,,,
+Ulc,ulc.by,Общее образование,active,True,True,да,ulc.by,1,,,,2026-12-20T00:41:05.995Z,2026-12-20T00:41:05.995Z,,,
+Вита,vitaexpress.ru,Медицина и мед. товары,active,True,True,да,vitaexpress.ru,1,2019,,,2026-12-26T05:12:50.011Z,2026-12-26T05:12:50.011Z,,https://mindbox.ru/journal/cases/vita-igrovaya-platforma/,«Вита» — российская сеть аптек. Основана в 1993 году.
+Детский Мир,detmir.ru,"Детские товары, материнство",active,True,True,нет,,1,2018,,,2026-11-29T19:28:48.201Z,2026-11-29T19:28:48.201Z,,https://mindbox.ru/journal/cases/detskij-mir/,"Детский мир — лидер российского рынка детских товаров по выручке и торговой площади и самый узнаваемый бренд сегмента с 75-летней историей. С 2019 года развивают новое направление Зоозавр, уже открыто более 80 розничных магазинов."
+ДКС,dkc.ru,Техника и электроника,active,True,True,нет,,1,,,,2026-12-08T07:06:29.773Z,2026-12-08T07:06:29.773Z,,,
+ИнтернетУрок,interneturok.ru,Общее образование,active,True,True,нет,,1,,,,2026-12-13T03:42:51.889Z,2026-12-13T03:42:51.889Z,,,
+Отелло,otello.ru,"Туризм, развлечения, кино, радио",active,True,True,да,otello.ru,1,,,,2026-12-04T17:28:36.829Z,2026-12-04T17:28:36.829Z,,https://mindbox.ru/journal/cases/otello/,«Отелло» — сервис 2ГИС для бронирования отелей по всему миру. Запустился в 2022 году.
+Регард,regard.ru,Техника и электроника,active,True,True,да,regard.ru,1,,,,2026-11-30T01:00:17.306Z,2026-11-30T01:00:17.306Z,,,
+Русский Экспресс,r-express.ru,"Туризм, развлечения, кино, радио",active,True,True,да,r-express.ru,1,,,,2026-12-14T13:37:04.813Z,2026-12-14T13:37:04.813Z,,https://mindbox.ru/journal/cases/r-express/,"«Русский Экспресс» — туристический холдинг, на рынке с 1996 года."
+Сбер Еаптека,eapteka.ru,Медицина и мед. товары,active,True,True,да,eapteka.ru,1,2017,,,2026-12-20T07:40:48.165Z,2026-12-20T07:40:48.165Z,,https://mindbox.ru/journal/cases/sber-eapteka/,"СБЕР ЕАПТЕКА &mdash; одна из крупнейших интернет-аптек России, продает и доставляет лекарства, товары для красоты и здоровья. Работает с 2000 года, с ноября 2020 стала частью экосистемы &laquo;Сбер&raquo; и была включена в перечень социально значимых сайтов."
+Сила ветра,silavetra.com,"Туризм, развлечения, кино, радио",active,True,True,нет,,1,,,,2026-12-14T17:48:42.063Z,2026-12-14T17:48:42.063Z,booking.silavetra.com,,
+Сравни,sravni.ru,"Финансы, управление, страхование, юриспруденция",active,True,True,нет,,1,,,,2026-12-23T03:25:30.980Z,2026-12-23T03:25:30.980Z,,,
+Сушкоф и пицца,eda1.ru,Общественное питание,active,True,True,нет,,1,,,,2026-12-26T04:53:26.842Z,2026-12-26T04:53:26.842Z,,,
+ТЕКТА,tekta.ru,Недвижимость,active,True,True,нет,,1,,,,2026-11-30T23:35:47.652Z,2026-11-30T23:35:47.652Z,,,
+ COFFEE LIKE,coffee-like.com,Общественное питание,active,True,False,нет,,0,,,,,,,,
+ Sobolev Alliance,sobolevalliance.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+05.ru,,Техника и электроника,active,True,False,,,0,2021,,,,,,,
+1001tur,1001tur.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+100балльный репетитор,100points.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+12 Storeez,,Одежда и обувь,active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/12storeez-pryamye-kommunikacii/,"12 Storeez — молодая марка женской одежды. Сестры-близнецы Марина и Ирина Голомаздины выпускают вещи, которые легко сочетать между собой, а каждый новый предмет одежды легко впишется в уже сформированный гардероб."
+1811stores,,Одежда и обувь,active,True,False,,,0,2021,,,,,,,
+1click,1click.ru,Техника и электроника,active,True,False,да,1click.ru,0,,,,,,,,
+1minox,11minoxidil.ru,"Косметика, гигиена, интим",active,True,False,да,11minoxidil.ru,0,,,,,,,,
+21vek.by,21vek.by,Смешанные товары и услуги,active,True,False,да,21vek.by,0,,,,,,,https://mindbox.ru/journal/cases/21vek-by-ai-quizes/,"21vek.by — белорусский онлайн-гипермаркет непродовольственных товаров с огромным выбором товаров для дома, работы и отдыха."
+2mood,2moodstore.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+2R-Media,,Маркетинг,active,True,False,,,0,,,,,,,,
+585Gold,zoloto585.ru,Ювелирные товары,active,True,False,да,zoloto585.ru,0,2018,,,,,,https://mindbox.ru/journal/cases/prosto-585/,"«Просто 585» — сеть ломбардов, предоставляющих займы под залог ювелирных изделий и техники. Каждый клиент становится участником программы лояльности — чем выше персональный рейтинг, тем ниже процентная ставка по займу и выше оценка залога. Работает с 2010 года."
+72dom,72dom.com,Недвижимость,active,True,False,нет,,0,,,,,,,,
+A101,a101.ru,Недвижимость,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/a101/,Группа компаний «А101» — один из ключевых девелоперов России и лидер комплексного развития территорий. Работает с 1992 года.
+abr,,Общественное питание,active,True,False,,,0,,,,,,,,
+academcity.ru,,Общее образование,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/academcity-deliverability/,"АкадемСити — учредитель нескольких компаний в сфере профессионального образования. Это 10 брендов, в том числе НСПК и НИУДПО имени К. Д. Ушинского."
+Admitad,,Маркетинг,active,True,False,,,0,2018,,,,,,,
+admortgage.com,,Недвижимость,active,True,False,,,0,2022,,,,,,,
+Age og innocence ,age-of-innocence.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+airo,airo.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Aizel,,Одежда и обувь,active,True,False,,,0,2018,,,,,,,
+Akhmadullina Dreams,akhmadullinadreams.com,Одежда и обувь,active,True,False,да,akhmadullinadreams.com,0,2020,,,,,,https://mindbox.ru/journal/cases/akhmadullina/,Akhmadullina Dreams — дизайнерская одежда модельера Алены Ахмадуллиной в среднем ценовом сегменте. Особенность: для каждой коллекции принты создают вручную.
+ALBA Group,,Общественное питание,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/alba/,
+Alexander Bogdanov,alexanderbogdanov.com,Одежда и обувь,active,True,False,да,alexanderbogdanov.com,0,2021,,,,,,,
+All we need,allweneed.ru,Одежда и обувь,active,True,False,да,allweneed.ru,0,2019,,,,,,,
+Alrosadiamond,,Ювелирные товары,active,True,False,,,0,,,,,,,,
+Alter,alter.ru,Медицина и мед. товары,active,True,False,да,alter.ru,0,,,,,,,,
+Anna Pekun,annapekun.ru,Одежда и обувь,active,True,False,да,annapekun.ru,0,,,,,,,,
+Ansaligy,,"Косметика, гигиена, интим",active,True,False,,,0,2021,,,,,,,
+Anta,,Спорт и фитнес,active,True,False,,,0,,,,,,,,
+apteka22,apteka22.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+aquanimal.ru,,Зоотовары,active,True,False,,,0,2021,,,,,,,
+Aravia,,"Косметика, гигиена, интим",active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/aravia-by-ai-quizes/,Aravia — российский производитель профессиональной косметики.
+Arcticexplorer,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+arfashion,arfashion.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/ar-fashion/,AR Fashion — официальный интернет-магазин U.S.Polo Assn.
+arlight,arlight.ru,"DIY, ремонт",active,True,False,нет,,0,,,,,,,,
+Arnica,arnica-home.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+Aromashka,,"Косметика, гигиена, интим",active,True,False,,,0,2017,,,,,,,
+Arsenal-group.com,,Недвижимость,active,True,False,,,0,2021,,,,,,,
+Art of Tea,artoftea.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+ARTE Lamp,artelamp.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Askent,askent.ru,Одежда и обувь,active,True,False,да,askent.ru,0,,,,,,,,
+asterus-development.com,,Недвижимость,active,True,False,,,0,2022,,,,,,,
+Astro7,astro7.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Atributika,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+auto.ru,auto.ru,"Автоиндустрия, транспорт, логистика",active,True,False,да,auto.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/avto-ru/,"Aвто.ру— сервис автообъявлений, который облегчает покупку и продажу машин. Здесь можно сравнить разные модели, проверить историю, оформить кредит и страховку и получить рекомендации по обслуживанию."
+aviata.kz,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+avo,avo.uz,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+AWorld,app-world.ru,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+Balance Coffee,balancecoffee.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+basicdecor.ru,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2021,,,,,,,
+Bask,,Одежда и обувь,active,True,False,,,0,2021,,,,,,,
+BAT,bat.com,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+Bausch + Lomb,,Медицина и мед. товары,active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/bauschlomb-cdp-loyalty/,"Производитель контактных линз, растворов, офтальмологических препаратов и лекарств. Основан в 1853 году."
+bayer,bayer.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+BeautyDiscount.ru mirlk.ru  shophair.ru - дубль shophair,,"Косметика, гигиена, интим",active,True,False,,,0,2017,,,,,,,
+BebaKids,bebakids.ru,"Детские товары, материнство",active,True,False,да,bebakids.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/bebakids/,BebaKids — интернет-магазин детской брендовой одежды.
+beeline cloud,,"Телекоммуникации, IT",active,True,False,,,0,,,,,,,,
+Befree,,Одежда и обувь,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/befree/,"Befree — российский бренд молодежной одежды. Принадлежит Melon Fashion Group, которая управляет брендами Zarina, Sela, Love Republic и Ìdol."
+Belfan,belfan.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+belleyou.ru,,Одежда и обувь,active,True,False,,,0,2022,,,,,,,
+BestElle,bestelle.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+BestMebelShop,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2018,,,,,,,
+betboom,betboom.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+beyosa,beyosa.ru,Смешанные товары и услуги,active,True,False,да,beyosa.ru,0,2021,,,,,,,
+bfmarafondobra,xn--80aaado9bjhcpg6b.xn--p1ai,Благотворительность,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/marafon-dobra/,Марафон добра — фонд помощи детям и молодым людям до 24 лет. Работает с 2018 года.
+biblioteka aromatov,biblioteka.shop,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Bidzaar,bidzaar.com,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+BIGtv.ru,,Техника и электроника,active,True,False,,,0,2019,,,,,,,
+BJORN LARSEN,bjornlarsen.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Black star wear,,Одежда и обувь,active,True,False,,,0,2019,,,,,,,
+BODY MOVEMENT,bodymovement.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Boggi Milano,boggi.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Bombbar,,"Продукты питания, табак",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/bombbar/,"Bombbar — крупный российский производитель полезной снековой продукции без сахара, высокобелковых перекусов, завтраков — всего более 90 видов продукции."
+bookmaker-ratings.ru,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2022,,,,,,,
+Bosco Family,,Одежда и обувь,active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/bosco/,"Bosco — ритейлер премиальных брендов, интернет-бутик ГУМа."
+Botrois,botrois.com,Одежда и обувь,active,True,False,да,botrois.com,0,,,,,,,,
+brandshop,brandshop.ru,Одежда и обувь,active,True,False,да,brandshop.ru,0,,,,,,,,
+Bravooptica,bravo-optica.ru,Медицина и мед. товары,active,True,False,да,bravo-optica.ru,0,,,,,,,,
+Bravos coffeeshop,,Общественное питание,active,True,False,,,0,,,,,,,,
+Bronka Fashion,bronkafashion.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Bungly boo,,"Детские товары, материнство",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/bungly-pdp/,"BUNGLY — российский бренд женской и детской одежды, на рынке с 2016 года."
+cafe-anderson.ru,cafe-anderson.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Capitalgroup,,Недвижимость,active,True,False,,,0,2020,,,,,,,
+Caranga,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+Carloson,carloson.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+Carnival Records,carnivalrecords.store,Одежда и обувь,active,True,False,да,carnivalrecords.store,0,,,,,,,https://mindbox.ru/journal/cases/carnivalrecords/,Carnival Records — бренд одежды и аксессуаров рэпера Saluki.
+caseguru,caseguru.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+cashback gislaved,gislaved.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+CASHCOW,cashcow.agency,Маркетинг,active,True,False,нет,,0,,,,,,,,
+CH1EF,,Общественное питание,active,True,False,,,0,2023,,,,,,,
+chaihona,chaihona1.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Changellenge,,Общее образование,active,True,False,,,0,,,,,,,,
+Charmstore,,Одежда и обувь,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/charmstore/,"Charmstore — интернет-магазин женской одежды с собственным производством в России, который был основан в 2018 году."
+Charuel,calista.ru,Одежда и обувь,active,True,False,да,calista.ru,0,2020,,,,,,https://mindbox.ru/journal/cases/charuel-audit/,"Charuel создает классическую, элегантную женскую одежду из натуральных тканей. Основан в 1998 году."
+cherehapa,cherehapa.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,да,cherehapa.ru,0,,,,,,,,
+Chocolate Bakery,chocolatebakery.uz,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Cifra,cifralaboratory.com,Маркетинг,active,True,False,нет,,0,,,,,,,,
+clientcore,clientcore.ru,Маркетинг,active,True,False,нет,,0,,,,,,,,
+CMstore,cmstore.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+CNS,coinsbrand.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/cns/,CNS — российский бренд сумок из натуральной кожи. Основан в 2003 году.
+Cocos,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Comfort Zone,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,,
+confael.ru,,"Продукты питания, табак",active,True,False,,,0,2020,,,,,,,
+Consul-coton,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,,,,,,,,
+Conte Elegant,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+Coral Travel,coral.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+cosmetika,cosmetika.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Cosmorelax,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/cosmorelax/,
+cozyhome.ru,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/cozyhome-opa/,COZY HOME — сеть магазинов товаров для дома.
+Creddy,creddy.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Crowd Games,crowdgames.ru,"Книги, канцтовары, подарки",active,True,False,нет,,0,,,,,,,,
+Daisyknit,daisyknit.ru,Одежда и обувь,active,True,False,нет,,0,2020,,,,,,,
+DantoneHome,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,,,,,,,,
+Darkrain,darkrain.store,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+Datagrow,,"Телекоммуникации, IT",active,True,False,,,0,,,,,,,,
+davaka,davaka.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+dcenergo.ru,,Медицина и мед. товары,active,True,False,,,0,2021,,,,,,,
+DDX FITNESS,ddxfitness.ru,Спорт и фитнес,active,True,False,нет,,0,,,,,,,,
+decathlon.ru,decathlon.ru,Спорт и фитнес,active,True,False,нет,,0,2020,,,,,,https://mindbox.ru/journal/cases/decathlon/,"Decathlon разрабатывает, производит и продает в сети собственных магазинов спортивную одежду и снаряжение для более чем 85 видов спорта. Представлен в 60 странах мира. Основан во Франции в 1976 году."
+Defagroup,defagroup.com,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+Delivio,,"Телекоммуникации, IT",active,True,False,,,0,2020,,,,,,,
+delonghi.ru,,Техника и электроника,active,True,False,,,0,2021,,,,,,,
+Divan BOSS,divanboss.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,да,divanboss.ru,0,,,,,,,,
+Divan.by,divan.by,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+divan.ru,divan.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,да,divan.ru,0,2016,,,,,,https://mindbox.ru/journal/cases/divan-games/,"divan.ru продает мебель собственного производства и других российских брендов. Три фабрики выпускают диваны, кресла, шкафы-купе, комоды, прихожие и другую мебель. Основан в 2015 году."
+divine light,divine-light.ru,Техника и электроника,active,True,False,нет,,0,2018,,,,,,,
+DMP.one,dmp.one,"Телекоммуникации, IT",active,True,False,да,dmp.one,0,,,,,,,,
+dobroe.aif.ru,,Благотворительность,active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/dobroaif/,"АиФ.Доброе сердцепомогает пациентам с тяжелыми заболеваниями оплачивать операции, лекарства и медоборудование."
+Dobrostroy,,"DIY, ремонт",active,True,False,,,0,2020,,,,,,,
+doctorslon,doctorslon.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Domauchi,,Общее образование,active,True,False,,,0,2017,,,,,,,
+Dostavkee,dostavkee.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+Dr.Head,,Техника и электроника,active,True,False,,,0,2020,,,,,,,
+Dr.Head,drhead.ae,Техника и электроника,active,True,False,да,drhead.ae,0,,,,,,,,
+Dr.Koffer,koffer.ru,Одежда и обувь,active,True,False,да,koffer.ru,0,,,,,,,,
+DressOne,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+Dropp.Market,dropp.market,Одежда и обувь,active,True,False,да,dropp.market,0,,,,,,,,
+DÁTE,datethelabel.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Dятьково,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,,,,,,,,
+E1 CARD,e1-card.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+EccoRu,,Одежда и обувь,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/ecco-ml/,ECCO — магазины обуви и аксессуаров. Компания полностью контролирует процесс создания обуви: от выделки кожи до примерки модели покупателем.
+ECOLAPCE,ecoplace27.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Ecoplant,экоплант.рф,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+edostav.ru,,Общественное питание,active,True,False,,,0,,,,,,,,
+EKF,,Техника и электроника,active,True,False,,,0,2020,,,,,,,
+Ekonika,,Одежда и обувь,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/ekonika/,"EKONIKA — российская сеть магазинов обуви, сумок и аксессуаров для женщин. Основана в 1992 году."
+elama,elama.ru,Маркетинг,active,True,False,нет,,0,,,,,,,,
+Elis,,Одежда и обувь,active,True,False,,,0,2019,,,,,,,
+Elny,elny.ru,Одежда и обувь,active,True,False,да,elny.ru,0,,,,,,,,
+Elyts,elyts.ru,Одежда и обувь,active,True,False,да,elyts.ru,0,2016,,,,,,https://mindbox.ru/journal/cases/elyts/,Elyts — интернет-магазин одежды лучших мировых брендов. Работает с 2014 года.
+Email Soldiers,,Маркетинг,active,True,False,,,0,2019,,,,,,,
+emcmos,emcmos.ru,Медицина и мед. товары,active,True,False,да,emcmos.ru,0,2019,,,,,,,
+Emiliano Zapata,emilianozapata.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+emkashop.ru,emkashop.ru,Одежда и обувь,active,True,False,да,emkashop.ru,0,,,,,,,https://mindbox.ru/journal/cases/emkashop/,EMKA — российский бренд женской одежды. Специализируется на деловых и повседневных образах.
+English Galaxy,enggalaxy.com,Общее образование,active,True,False,нет,,0,,,,,,,,
+ENZYM,enzym.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+Eqzaim,eqzaim.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,да,eqzaim.ru,0,,,,,,,,
+Ergonova,ergonova.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+erkapharm,erkapharm.com,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+evitastore.ru,evitastore.ru,"Косметика, гигиена, интим",active,True,False,да,evitastore.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/evitastore-whatsapp/,EVITAStore — онлайн-бутик профессиональной косметики и сертифицированной космецевтики.
+ezaem.ru,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+Faberlic,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,,
+Family Agency ,creative.family,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,2016,,,,,,,
+Fandeco,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2021,,,,,,,
+Farmakopeika,farmakopeika.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/farmakopeyka/,«Фармакопейка» — аптечная сеть в Сибири.
+fashion factory school,fashionfactoryschool.com,Общее образование,active,True,False,да,fashionfactoryschool.com,0,,,,,,,https://mindbox.ru/journal/cases/fashion-factory-school/,Fashion Factory School — школа бизнес-образования в модной индустрии.
+Fashionstudio,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Favorit Motors,favorit-motors.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+FINEX,finexfloors.ru,"DIY, ремонт",active,True,False,да,finexfloors.ru,0,,,,,,,,
+FINLEO,finleo.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+finlove,finlove.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Finn Flare,finnflare.ru,Одежда и обувь,active,True,False,да,finnflare.ru,0,2017,,,,,,https://mindbox.ru/journal/cases/finn-flare-email-kommunikaczii/,
+Finntrail,,Одежда и обувь,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/finntrail-email-builder/,"FINNTRAIL — производитель экипировки для бездорожья, рыбалки, езды на снегоходе и активного отдыха."
+Firin,firin.ru,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+Fissman,fissman.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Fitmost,,Спорт и фитнес,active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/experts/fitmost-ab-test/,
+Fitroom,,Спорт и фитнес,active,True,False,,,0,,,,,,,,
+FL.ru,fl.ru,Смешанные товары и услуги,active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/fl/,FL.ru — крупнейшая в рунете фриланс-платформа.
+Flor2U,flor2u.ru,"Книги, канцтовары, подарки",active,True,False,да,flor2u.ru,0,2021,,,,,,https://mindbox.ru/journal/cases/otzyv-flor2u/,Flor2U — сервис доставки цветов в среднем ценовом сегменте. Существует с 2010 года.
+Foam,foamstore.ru,"Косметика, гигиена, интим",active,True,False,да,foamstore.ru,0,2020,,,,,,https://mindbox.ru/journal/cases/foam-smena-pl/,"FOAM &mdash; интернет-магазин косметики с доставкой по России, Казахстану, Беларуси, а также бьюти-стор в Москве. Предлагает премиальные нишевые бренды с высокой репутацией и открывает новых локальных разработчиков косметики."
+FoodBand,foodband.ru,Общественное питание,active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/foodband/,Foodband &mdash; круглосуточная доставка еды в Москве. Сеть представлена 18 кухнями формата dark kitchen.
+FortWine,fortwine.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+forward.lc,,Техника и электроника,active,True,False,,,0,,,,,,,,
+Freedom Broker,fbroker.kz,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+FreeDom Interiors,freedominteriors.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+frendi.ai,frendi,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Garlyn,,Техника и электроника,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/garlyn/,"Garlyn — российский производитель бытовой техники. Бренд основан в 2016 году, продает товары онлайн в России, Беларуси и Казахстане."
+Gate31,,Одежда и обувь,active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/gate31/,GATE31 — бренд одежды из Санкт-Петербурга.
+Geltek,geltek-medica.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Gemotest,gemotest.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/gemotest-klub/,«Гемотест» — международная сеть лабораторий и исследовательских центров. Более 20 лет на рынке услуг.
+Genotek,,Медицина и мед. товары,active,True,False,,,0,,,,,,,,
+getbooks.co.il,d-steimatzky.co.il,"Книги, канцтовары, подарки",active,True,False,нет,,0,,,,,,,,
+getsy,getsy.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+GGSel,ggsel.com,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+GloraX,glorax.com,Недвижимость,active,True,False,да,glorax.com,0,,,,,,,,
+Gloves N' Kit,gnk-store.ru,Спорт и фитнес,active,True,False,нет,,0,,,,,,,,
+Grandeboutique,grandeboutique.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Greenmoney,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/greenmoney/,"«ГринМани» — микрофинансовая организация, которая выдает займы на срок от 7 дней до 1 года."
+Gretta,,Одежда и обувь,active,True,False,,,0,2019,,,,,,,
+grill1.org,,Общественное питание,active,True,False,,,0,,,,,,,,
+grnhs,grnhs.ru,Общественное питание,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/green-house-tamagotchi/,Green House — сеть кофеен в 20+ городах России.
+Guess,guess.ru,Одежда и обувь,active,True,False,да,guess.ru,0,,,,,,,,
+Gulliver,,"Детские товары, материнство",active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/gulliver-group-loyalty/,"Gulliver Group объединяет бренды, которые производят и продают одежду для детей и игрушки."
+gutaclinic.ru,,Медицина и мед. товары,active,True,False,,,0,,,,,,,,
+Haleon,haleon.com,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Halsa,,Медицина и мед. товары,active,True,False,,,0,,,,,,,,
+Hamleys,,"Детские товары, материнство",active,True,False,,,0,2016,,,,,,,
+Healbe,healbe.com,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+Henderson,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+HISS,hiss.store,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+hobbygames.ru,,"Книги, канцтовары, подарки",active,True,False,,,0,2022,,,,,,,
+Hoegl,,Одежда и обувь,active,True,False,,,0,2019,,,,,,,
+Holodilnik.ru,,Техника и электроника,active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/videootzyv-holodilnik/,Один из первых интернет-магазинов бытовой техники в России. Работает с 2003 года.
+Hosterby,,"Телекоммуникации, IT",active,True,False,,,0,,,,,,,,
+Hurmacredi,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+I am studio,,Одежда и обувь,active,True,False,,,0,2021,,,,,,,
+IDF Eurasia,idfeurasia.com,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Ilona Lunden,,"Косметика, гигиена, интим",active,True,False,,,0,2019,,,,,,,
+ILS,,Общее образование,active,True,False,,,0,,,,,,,,
+Imkosmetik,imkosmetik.com,"Косметика, гигиена, интим",active,True,False,нет,,0,2017,,,,,,https://mindbox.ru/journal/cases/imkosmetik/,"imkosmetik — онлайн-гипермаркет профессиональной косметики для мастеров маникюра с тремя офлайн-магазинами в Нижнем Новгороде, Челябинске и Екатеринбурге."
+Incanto,,Одежда и обувь,active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/incanto/,
+Indiwd,indiwd.com,Одежда и обувь,active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/indiwd/,"Indiwd — архангельский бренд уличной одежды с магазинами в Москве, Санкт-Петербурге, Екатеринбурге, Краснодаре."
+Infinity Lingerie,inflin.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+inni,inniwear.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+instantfunding,instantfunding.io,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+intensa,intensa.ru,Маркетинг,active,True,False,нет,,0,,,,,,,,
+intiled.ru,,"DIY, ремонт",active,True,False,,,0,,,,,,,,
+InventiveRG,,Смешанные товары и услуги,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/inventive-retail-group/,"Inventive Retail Group — сети фирменных магазинов restore:, Samsung, Xiaomi, STREET BEAT, Hiker, «Мир Кубиков», UNOde50. Работает с 2005 года."
+invisible.ru,,"Продукты питания, табак",active,True,False,,,0,2021,,,,,,,
+INVOGUE,in-vogue.by,Одежда и обувь,active,True,False,да,in-vogue.by,0,,,,,,,,
+Island Soul,islandsouljewelry.com,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+iTAB,itab.pro,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Italon,italonceramica.ru,"DIY, ремонт",active,True,False,нет,,0,,,,,,,,
+Italy Group,italyco.rest,Общественное питание,active,True,False,нет,,0,2020,,,,,,https://mindbox.ru/journal/cases/italy-co/,"Italy & co. — ресторанное экспертное сообщество, управляет 15 ресторанами, развивает сервис доставки и консалтинг. Первый ресторан в Санкт-Петербурге открылся в 2010 году, в Москве — в 2014-м."
+ite,ite.group,Маркетинг,active,True,False,нет,,0,,,,,,,,
+IVA DESIGN,ivadesign.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/ivadesign/,IVA DESIGN — бренд одежды для беременных и кормящих женщин.
+Ivanor,ivanor.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,2020,,,,,,,
+jeansdean,jeansdean.ru,Одежда и обувь,active,True,False,да,jeansdean.ru,0,,,,,,,,
+Jenizinovieva,jenizinovieva.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+johndory,johndory.by,Общественное питание,active,True,False,нет,,0,,,,,,,,
+jpsnasti.ru,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+Jugru,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+Kanzler,,Одежда и обувь,active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/kanzler/,"KANZLER — сеть магазинов мужской одежды. Была основана в 1995 году, специализируется на одежде для бизнеса и отдыха."
+Karatov,,Ювелирные товары,active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/karatov/,
+Karofilm,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+karpov courses,karpov.courses,Общее образование,active,True,False,нет,,0,,,,,,,,
+kartoshka,kartoshka.com,Общественное питание,active,True,False,да,kartoshka.com,0,,,,,,,,
+KazanExpress,kazanexpress.ru,Смешанные товары и услуги,active,True,False,да,kazanexpress.ru,0,2022,,,,,,https://mindbox.ru/journal/cases/kazan-express/,KazanExpress — российский маркетплейс. В 2023 году вошел в рейтинг 30 самых дорогих компаний рунета по версии Forbes.
+Kin,kin-store.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+kirmarket,kirmarket.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/otzyv-kirovskiy/,«Кировский» — сеть супермаркетов в Екатеринбурге и Свердловской области.
+Kixbox,,Одежда и обувь,active,True,False,,,0,2016,,,,,,,
+kkspace,kkspace.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+Knauf,,"DIY, ремонт",active,True,False,,,0,2021,,,,,,,
+kolesa-darom.ru,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2018,,,,,,,
+Komus,,"Книги, канцтовары, подарки",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/komus/,«Комус» — один из лидеров российского рынка по продажам товаров для офиса и бизнеса: от канцелярии до складской техники.
+kotmatros,kotmatros.ru,Зоотовары,active,True,False,да,kotmatros.ru,0,,,,,,,,
+Krediska,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2022,,,,,,,
+Krona,krona.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+kuchenland,kuchenland.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+kufar.by,kufar.by,Смешанные товары и услуги,active,True,False,нет,,0,2020,,,,,,https://mindbox.ru/journal/cases/classified-kufar/,"Куфар — белорусская онлайн-площадка для объявлений о продаже товаров и услуг. Охватывает несколько направлений: товары, недвижимость, аренда жилья, услуги, доставка и автомобили. Работает с 2012 года."
+kupivip,kupivip.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+L'Oréal Groupe,loreal.com,"Косметика, гигиена, интим",active,True,False,нет,,0,2015,,,,,,,
+LA VIVION,lavivion.ru,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+Labquest,labquest.ru,Медицина и мед. товары,active,True,False,да,labquest.ru,0,,,,,,,,
+Lapsi,lapsi.ru,"Детские товары, материнство",active,True,False,нет,,0,,,,,,,,
+Lassie,lassie.ru,"Детские товары, материнство",active,True,False,да,lassie.ru,0,,,,,,,https://mindbox.ru/journal/cases/lassie/,Lassie — финский бренд детской одежды. Основан в 1949 году.
+Lavarice,lavarice.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Lazurit,lazurit.com,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/lazurit2/,&laquo;Лазурит&raquo; &mdash; крупнейшая в России сеть магазинов корпусной и мягкой мебели. Основана в Калининграде в 1992 году.
+LDV,leo-development.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+LEDPremium,,Техника и электроника,active,True,False,,,0,2018,,,,,,,
+Leform,leform.ru,Смешанные товары и услуги,active,True,False,да,leform.ru,0,,,,,,,https://mindbox.ru/journal/cases/leform/,"Leform — концептуальный интернет-магазин одежды, обуви, аксессуаров и предметов интерьера. Работает с 1997 года."
+Legal Academy,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+Leomax,leomax.ru,Смешанные товары и услуги,active,True,False,нет,,0,2020,,,,,,https://mindbox.ru/journal/cases/leomax/,"Leomax — телемагазин и интернет-магазин одежды, обуви, товаров для дома и здоровья."
+Lestate,,Одежда и обувь,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/lestate-koshelek/,"Lestate — поставщик одежды, обуви и аксессуаров мировых брендов для спортивных магазинов. Развивает розничные сети Sport Point и JNS (ex-Levi’s)."
+letto.ru,,"DIY, ремонт",active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/letto-opa/,LETTO — российская сеть садовых центров в семи населенных пунктах Краснодарского края. На рынке с 1996 года.
+Level,level.ru,Недвижимость,active,True,False,нет,,0,2018,,,,,,https://mindbox.ru/journal/cases/level/,Level — один из крупнейших московских застройщиков.
+Level One,levelvan.ru,Общее образование,active,True,False,да,levelvan.ru,0,2020,,,,,,https://mindbox.ru/journal/cases/videootzyv-level-one/,"Level One &mdash; образовательная платформа, предлагает более 1000 лекций, курсов и вебинаров: от архитектуры и живописи до кино и моды."
+Level up basketball,levelupbasket.com,Спорт и фитнес,active,True,False,нет,,0,,,,,,,,
+level.travel,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/level-travel/,"Level.Travel — онлайн-сервис бронирования туров и отелей крупнейших российских туроператоров. Сотрудничает более чем с 20 туроператорами, на сайте представлено более 100 тысяч отелей в более чем 50 странах. Частота покупок — 1,2 раза в год, средний чек в 2023 году — 154 тысячи рублей. Основан в 2011 году."
+lexmer,lexmer.ru,Одежда и обувь,active,True,False,да,lexmer.ru,0,,,,,,,,
+Li-Ning,lining-sport.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+life-pay.ru,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2022,,,,,,,
+Lifemost,lifemost.ae,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+LikeForce,textback.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+lime-shop.ru,lime-shop.ru,Одежда и обувь,active,True,False,нет,,0,2019,,,,,,https://mindbox.ru/journal/cases/lime/,"LIMÉ — бренд модной женской одежды и аксессуаров, основанный в 2008 году. Работая с ключевыми трендами, дизайнеры LIMÉ создают коллекции с вниманием к комфортному крою и качественным материалам. Магазины LIMÉ представлены в России, Беларуси и Армении."
+Lios,liostore.com,Одежда и обувь,active,True,False,да,liostore.com,0,,,,,,,,
+Live Expert,liveexpert.org,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+LOFT HALL,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+loomknits,loomknits.com,"Детские товары, материнство",active,True,False,нет,,0,,,,,,,,
+LOTI,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+Love Republic,loverepublic.ru,Одежда и обувь,active,True,False,да,loverepublic.ru,0,,,,,,,https://mindbox.ru/journal/cases/doklad-love-republic/,"Love Republic — лайфстайл-бренд женской одежды с магазинами в России, Беларуси, Казахстане, Армении и Украине. Принадлежит Melon Fashion Group, управляющей в общей сложности 800 магазинами четырех брендов — Love Republiс, befree, Zarina и Sela. Основан в 2009 году."
+ls.net.ru,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+luding.ru,,"Продукты питания, табак",active,True,False,,,0,2022,,,,,,,
+Lukse,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Lunaro,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+Lunda,lunda.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+Lunifera,lunifera.ru,"Косметика, гигиена, интим",active,True,False,да,lunifera.ru,0,,,,,,,,
+Lusio,lusio.ru,Одежда и обувь,active,True,False,да,lusio.ru,0,,,,,,,,
+luxpodarki,luxpodarki.ru,"Книги, канцтовары, подарки",active,True,False,нет,,0,,,,,,,,
+M Cosmetic,mcosmetic.uz,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+M-Reason,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Madsc,madscourses.com,Общее образование,active,True,False,нет,,0,,,,,,,,
+Marc O`Polo,,Одежда и обувь,active,True,False,,,0,2021,,,,,,,
+Marc&Andre,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Mario Berlucci,marioberlucci.ru,Одежда и обувь,active,True,False,да,marioberlucci.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/mario-berlucci-avtomatizacia-tsen/,"Mario Berlucci &mdash; российский производитель обуви, сумок и аксессуаров с пятью офлайн-магазинами в Москве и онлайн-магазином."
+market.severstal.com,,Металлургия,active,True,False,,,0,2021,,,,,,,
+marmalato,marmalato.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+MaskShop,maskshop.ru,"Косметика, гигиена, интим",active,True,False,да,maskshop.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/maskshop/,"MaskShop — интернет-магазин уходовой и декоративной косметики. В ассортименте более 2500 товаров от 100 брендов — в основном корейских, но также европейских и американских."
+maunfeld,maunfeld.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+mavelty,mavelty.com,Одежда и обувь,active,True,False,да,mavelty.com,0,,,,,,,,
+maximumtest.ru,,Общее образование,active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/maximumtest/,"MAXIMUM Education — российская EdTech компания, резидент «Сколково»."
+may24.ru,,"Продукты питания, табак",active,True,False,,,0,2022,,,,,,,
+mbschool.ru,,Общее образование,active,True,False,,,0,2021,,,,,,,
+MebelVia,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/mebelvia/,
+Mediacomm,mediacomm.ru,Маркетинг,active,True,False,нет,,0,,,,,,,,
+Medservice Plus,,Медицина и мед. товары,active,True,False,,,0,,,,,,,,
+meetforcharity.today,,Благотворительность,active,True,False,,,0,2021,,,,,,,
+meitanglobal.com,,"Косметика, гигиена, интим",active,True,False,,,0,2017,,,,,,,
+MERCI LINGERIE,lingeriemerci.ru,Одежда и обувь,active,True,False,да,lingeriemerci.ru,0,,,,,,,,
+Mercy-agency,mercy.agency,Благотворительность,active,True,False,нет,,0,,,,,,,,
+mersibo.ru,,Общее образование,active,True,False,,,0,2022,,,,,,,
+mi-shop.com,,Техника и электроника,active,True,False,,,0,2022,,,,,,,
+mie,mie.ru,Ювелирные товары,active,True,False,да,mie.ru,0,,,,,,,https://mindbox.ru/journal/cases/mie/,MIE — бренд ювелирных украшений из серебра.
+Milana,pizza-milana.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+MINIDINO,минидино.рф,"Детские товары, материнство",active,True,False,нет,,0,,,,,,,,
+Mircli,mircli.ru,Техника и электроника,active,True,False,да,mircli.ru,0,2021,,,,,,,
+mirstores,mirstores.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Misty,misty.ru,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+Mixit,mixit.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,2016,,,,,,https://mindbox.ru/journal/cases/mixit/,"MIXIT — бренд натуральной косметики с собственным производством полного цикла — от разработки формул до упаковки. Не тестируется на животных. Представлен в России, Армении, Казахстане и Белоруссии. Основан в 2014 году."
+mjolk,,"Детские товары, материнство",active,True,False,,,0,,,,,,,,
+modi,modi.ru,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+Mokkano,mokkano.ru,Общественное питание,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/mokkano/,Mokkano — сеть ресторанов с доставкой. На рынке с 2017 года.
+Monetnik,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+Mongolshop,mongolshop.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+MONOCHROME,monochrome.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Monro,monro.biz,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Moon-Trade,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/moon-trade-popapy/,"Производитель диванов, кроватей, аксессуаров для сна. Помимо интернет-магазина есть более 250 офлайн-магазинов по всей России"
+MORE SPA & RESORT,more-spahotel.com,"Туризм, развлечения, кино, радио",active,True,False,да,more-spahotel.com,0,,,,,,,,
+MORФEUS,morpheusbed.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,да,morpheusbed.ru,0,,,,,,,,
+Mothercare,,"Детские товары, материнство",active,True,False,,,0,2020,,,,,,,
+Moveli,moveli.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+MPSTATS,,Маркетинг,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/mpstats/,MPSTATS — платформа для аналитики и управления продажами на маркетплейсах.
+MR group,,Недвижимость,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/mr-group/,MR Group — девелопер жилой и коммерческой недвижимости в Москве. Работает с 2003 года.
+Mr.Doors,mrdoors.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+muliér,mulier.moscow,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+My Bid,mybid.io,Маркетинг,active,True,False,нет,,0,,,,,,,,
+Mybox,,Общественное питание,active,True,False,,,0,2020,,,,,,,
+myflowers,myflowers.co.uk,"Книги, канцтовары, подарки",active,True,False,да,myflowers.co.uk,0,,,,,,,,
+MyGig,mygig.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,2020,,,,,,https://mindbox.ru/journal/cases/mygig-inapp/,"MyGig — сервис для поиска посменной подработки, соединяет исполнителей и заказчиков. Среди клиентов — «Пятёрочка», «Азбука вкуса», «Золотое яблоко»."
+naos.com,,"Косметика, гигиена, интим",active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/naos/,"NAOS — французская косметическая компания, основатель трех брендов: BIODERMA, Institut Esthederm, Etat Pur."
+napopravku,napopravku.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Nbcom Group,,Техника и электроника,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/nbcom/,"NBCom Group — группа компаний, в которую входят сети фирменных магазинов iPort — Apple Premium Reseller, Samsung, Sony Centre, NB computers, Xiaomi, авторизованные сервисные центры iPort и Samsung, а также бизнес-пространство Resonance Space."
+Neoline,neoline.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+neometria.ru,,Недвижимость,active,True,False,,,0,,,,,,,,
+Neopolis Casa,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2020,,,,,,,
+NetOptika,,Медицина и мед. товары,active,True,False,,,0,2020,,,,,,,
+netprint.ru,,"Книги, канцтовары, подарки",active,True,False,,,0,2017,,,,,,,
+new a ikra,a-ikra.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+NewBeautyBox,newbeautybox.ru,"Косметика, гигиена, интим",active,True,False,да,newbeautybox.ru,0,,,,,,,,
+newgold.ru,,Ювелирные товары,active,True,False,,,0,2021,,,,,,,
+NFO Vitamins,norwegianfishoil.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Nikastyle,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Notem,notem.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,да,notem.ru,0,,,,,,,,
+novex.ru,,"Косметика, гигиена, интим",active,True,False,,,0,2022,,,,,,,
+NUW,nuw.store,Одежда и обувь,active,True,False,да,nuw.store,0,,,,,,,,
+Octave999,octave999.ru,Одежда и обувь,active,True,False,да,octave999.ru,0,2020,,,,,,https://mindbox.ru/journal/cases/octave999/,Octave999 — российский бренд одежды премиум-класса. Разрабатывают и производят одежду на собственной фабрике в Санкт-Петербурге. Доставляют по всему миру.
+Odyssey,odyssey.shop,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Offprice,,Одежда и обувь,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/telegram-bot-offprice/,"OFFPRICE — сеть аутлетов брендовой одежды в Москве, Санкт-Петербурге, Воронеже и Екатеринбурге."
+Offret,offret.studio,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Oggetto,oggetto.ru,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+ohotaktiv.ru,,Спорт и фитнес,active,True,False,,,0,,,,,,,,
+Okkam,okkam.group,Маркетинг,active,True,False,нет,,0,,,,,,,,
+Okko,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/okko-ml-algoritmy/,"Okko — российский онлайн-кинотеатр. 14 лет на рынке. Эксклюзивно транслирует крупнейшие спортивные события, включая Лигу чемпионов."
+Oldos,oldos-shop.ru,Одежда и обувь,active,True,False,да,oldos-shop.ru,0,,,,,,,https://mindbox.ru/journal/cases/oldos/,Oldos — бренд технологичной детской одежды и обуви. Основан в 1993 году в Санкт-Петербурге.
+Olimpcom,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+ololol.ru,,Одежда и обувь,active,True,False,,,0,2021,,,,,,,
+Omut,omut.jewelry,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+OneClickMoney,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2019,,,,,,,
+Online Fashion,online-fashion.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+onliner,,"Телекоммуникации, IT",active,True,False,,,0,,,,,,,,
+Onlinetours,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2020,,,,,,,
+only me,only-me.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Onmode,onmode.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Oodji,,Одежда и обувь,active,True,False,,,0,2016,,,,,,,
+Openface,openface.me,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Opspot,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,,
+Oriflame - опубликован 21.06.24 (есть кейс),,"Косметика, гигиена, интим",active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/oriflame/,
+ORIGAMI,origamiclub.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Ormatek,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/rajton/,ОРМАТЕК — один из самых известных российских производителей товаров для сна.
+ORO,oro.by,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+oskelly.ru,,Одежда и обувь,active,True,False,,,0,2021,,,,,,,
+otus,otus.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+outofcloud,outofcloud.ru,Маркетинг,active,True,False,нет,,0,,,,,,,,
+Pair,pairstore.ru,"Продукты питания, табак",active,True,False,да,pairstore.ru,0,,,,,,,,
+panasonic.ru,,Техника и электроника,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/panasonic-audit-rassylok/,"Один из ведущих мировых производителей бытовой техники и электроники. Основан в 1918 году в Японии. Годовой оборот в 2019 году — 61,9 млрд евро."
+Paris nail,,"Косметика, гигиена, интим",active,True,False,,,0,2021,,,,,,,
+Parure Ateliar,,Ювелирные товары,active,True,False,,,0,,,,,,,,
+Patchandgo,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,,
+Paylate,paylate.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,да,paylate.ru,0,,,,,,,,
+Paysend,paysend.com,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Perfone,perfone.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Pets.by,,Зоотовары,active,True,False,,,0,2020,,,,,,,
+Pilgrimstore,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Pioneer,,Недвижимость,active,True,False,,,0,,,,,,,,
+PizzaMan,,Общественное питание,active,True,False,,,0,2020,,,,,,,
+Platiza,platiza.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+plonq,plonq.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+pnholding.com,,"Детские товары, материнство",active,True,False,,,0,2022,,,,,,,
+podrygka / Глобал Подружка,podrygka.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Poezd.ru,poezd.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Poisondrop,poisondrop.ru,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+polyclinika.ru,polyclinika.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/polyclinikaru/,«Поликлиника.ру» — сеть медицинских центров.
+Pompa,,Одежда и обувь,active,True,False,,,0,2018,,,,,,,
+Postel-deluxe,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,,,,,,,,
+Posudamart,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2021,,,,,,,
+Ppc. World,ppc.world,Общее образование,active,True,False,нет,,0,,,,,,,,
+Pravo Tech,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2020,,,,,,,
+PRIME FOODS,primebeef.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/PrimeFoods/,Prime Foods — премиальный бренд мраморной говядины.
+PRINZIP,prinzip.su,Недвижимость,active,True,False,нет,,0,,,,,,,,
+PRO32,,"Телекоммуникации, IT",active,True,False,,,0,,,,,,,,
+Proauto,proavto.pro,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+PROVANS BELIMOVA,provansbelimova.com,Одежда и обувь,active,True,False,да,provansbelimova.com,0,,,,,,,,
+q5,q5.by,Одежда и обувь,active,True,False,да,q5.by,0,,,,,,,,
+R-keeper,,"Телекоммуникации, IT",active,True,False,,,0,2021,,,,,,,
+Rabota-ru,,Смешанные товары и услуги,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/rabotaru/,"Работа.ру— сервис для поиска работы в России, 25 лет на рынке."
+Randewoo,,"Косметика, гигиена, интим",active,True,False,,,0,2018,,,,,,,
+rbc.ru,,"Телекоммуникации, IT",active,True,False,,,0,2022,,,,,,,
+Realt,,Недвижимость,active,True,False,,,0,2021,,,,,,,
+Redmond,,Техника и электроника,active,True,False,,,0,2022,,,,,,,
+Remington Fashion,remington.fashion,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Remontnick.ru,remontnick.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Rendez-Vous,,Одежда и обувь,active,True,False,,,0,2021,,,,,,,
+Restoclub,restoclub.ru,"Телекоммуникации, IT",active,True,False,да,restoclub.ru,0,,,,,,,,
+Revitonica,revitonica.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,2019,,,,,,https://mindbox.ru/journal/cases/revitonica/,Предлагает систему упражнений на основе собственной методики. Основана в 2010 году.
+Rezat,,"DIY, ремонт",active,True,False,,,0,,,,,,,,
+rf indriver,indriver.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+Ricers,,Общественное питание,active,True,False,,,0,2021,,,,,,,
+rivegauche.ru,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/otzyv-rivegaushe/,«РИВ ГОШ» — интернет-магазин косметики и парфюмерии.
+Robinzon,,Одежда и обувь,active,True,False,,,0,2018,,,,,,,
+Rocada Box,rocadamed.ru,Медицина и мед. товары,active,True,False,да,rocadamed.ru,0,,,,,,,,
+Roots Flowers,roots-store.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Roseltorgru,,Смешанные товары и услуги,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/roseltorg/,"Росэлторг — крупнейший федеральный оператор электронных торгов для госзаказчиков, госкомпаний и коммерческих предприятий. 15 лет на рынке."
+ROSTIC`S,,Общественное питание,active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/promo-rostics/,Rostic’s — сеть ресторанов быстрого обслуживания.
+ROYAL THAI,royalthai.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+rusapp.ru,,Общественное питание,active,True,False,,,0,2022,,,,,,,
+rushev.ru,rushev.online,Ювелирные товары,active,True,False,да,rushev.online,0,,,,,,,,
+sabellino,sabellino.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+safiabakery,safiabakery.uz,Общественное питание,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/safia-bakery/,"Safia— сеть кондитерских в Узбекистане и Казахстане. Бизнес начинался с домашней пекарни в 2001 году, в 2008 году был открыт первый магазин."
+saleschain,saleschain.io,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/otzyv-tymy/,"TYMY — SaaS решение для развития партнёрской сети. TYMY берет на себя все заботы о работе с партнерскими сетями банков, снижая операционные расходы заказчика и повышая эффективность работы сети."
+samolet,samolet.ru,Недвижимость,active,True,False,нет,,0,2019,,,,,,,
+sativa,sativa.by,"Косметика, гигиена, интим",active,True,False,да,sativa.by,0,,,,,,,,
+SberDevices,,Техника и электроника,active,True,False,,,0,2020,,,,,,,
+sbermarket.ru,kuper.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/experts/kuper-analitika/,"«Купер» — сервис доставки товаров из гипермаркетов, аптек, цветочных и других магазинов."
+Sektaschool,,Спорт и фитнес,active,True,False,,,0,,,,,,,,
+sela.ru,,Одежда и обувь,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/sela/,"SELA — семейный fashion‑бренд. Выпускает одежду для женщин, мужчин, детей, девушек, есть линия товаров для дома SELA HOME и сеть кофеен vigge cafe. 164 магазина в России, Беларуси, Армении, Казахстане и Киргизии."
+Select Studio,select-studio.ru,Одежда и обувь,active,True,False,да,select-studio.ru,0,,,,,,,,
+Selectel,,"Телекоммуникации, IT",active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/selectel-anonimayzer/,"Selectel — провайдер сервисов IТ‑инфраструктуры для бизнеса. Предоставляет выделенные серверы, управляет облачной платформой собственной разработки и предлагает комплексные решения для ИИ-задач: от вычислительных мощностей с GPU до сервисов для инференса ИИ-моделей."
+Selfmade,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+Senatnn,,Ювелирные товары,active,True,False,,,0,,,,,,,,
+sensavi,sensavi.ru,"Косметика, гигиена, интим",active,True,False,да,sensavi.ru,0,,,,,,,,
+Servier,,Медицина и мед. товары,active,True,False,,,0,2021,,,,,,,
+SetlGroup,setlcity.ru ,Недвижимость,active,True,False,нет,,0,,,,,,,,
+setters education,setters.education,Общее образование,active,True,False,да,setters.education,0,,,,,,,https://mindbox.ru/journal/cases/setters-education/,"SETTERS EDUCATION — образовательный проект для специалистов, руководителей и команд. Создают курсы о маркетинге, управлении, PR и брендинге, проектируют корпоративное обучение."
+Sfilato,sfilato.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+SHIKstudio,shikstore.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+shop severnaya,severnaya.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+SHU Clothes,shuclothes.com,Одежда и обувь,active,True,False,да,shuclothes.com,0,,,,,,,,
+Shu Sha,shusha-jewellery.ru,Ювелирные товары,active,True,False,да,shusha-jewellery.ru,0,,,,,,,,
+Simaland,,Смешанные товары и услуги,active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/experts/sima-land/,
+simplewine.ru,,"Продукты питания, табак",active,True,False,,,0,2021,,,,,,,
+SkillFactory,skillfactory.ru,Общее образование,active,True,False,да,skillfactory.ru,0,2020,,,,,,https://mindbox.ru/journal/cases/skillfactory/,"SkillFactory &mdash; онлайн-школа IT-профессий. Обучает аналитиков, программистов, маркетологов и веб-дизайнеров. Входит в бизнес-экосистему &laquo;ВКонтакте&raquo;."
+Skycop,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+Slamdunk Shop,slamdunk.shop,Одежда и обувь,active,True,False,да,slamdunk.shop,0,,,,,,,,
+Smart beauty shop,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,,
+Smartis,smartis.bi,Маркетинг,active,True,False,нет,,0,,,,,,,,
+smartreading.ru,,"Книги, канцтовары, подарки",active,True,False,,,0,2022,,,,,,,
+smclinic,smclinic.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+SneakerBox,,Спорт и фитнес,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/sneakerbox/,"SneakerBox — магазин спортивной одежды и обуви крупных мировых брендов: Reebok, Adidas, Puma. В 2024 году к SneakerBox присоединилась сеть магазинов Boardriders."
+Softline,,"Телекоммуникации, IT",active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/allsoft/,
+Sokolov,,Ювелирные товары,active,True,False,,,0,2018,,,,,,,
+Spiritfit Fitness,,Спорт и фитнес,active,True,False,,,0,2020,,,,,,,
+Stada,,Медицина и мед. товары,active,True,False,,,0,,,,,,,,
+Stars coffee,stars-coffee.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Stile Me,stile.me,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+stolle.ru,stolle.ru,Общественное питание,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/stolle/,"«Штолле» — сеть кафе‑пироговых, основана в 2002 году."
+stomshop,stomshop.pro,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Straumann Group,straumanngroup.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+stroylandiya.ru,,"DIY, ремонт",active,True,False,,,0,2021,,,,,,,
+Studio 29,,Одежда и обувь,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/studio-29/,STUDIO 29 — бренд женской одежды.
+studioardo.ru,,"DIY, ремонт",active,True,False,,,0,,,,,,,,
+SUBBOTA,subbotastore.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Sunlight,,Ювелирные товары,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/sunlight-mailings/,"Sunlight — федеральная ювелирная сеть, продающая изделия собственного и партнерского производства. На рынке более 20 лет."
+Sunmar,sunmar.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Superstep,superstep.ru,Одежда и обувь,active,True,False,да,superstep.ru,0,,,,,,,,
+SursilOrtho,sursil.ru,Медицина и мед. товары,active,True,False,да,sursil.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/sursil-b2b/,"«Сурсил-Орто» с 2003 года производит ортопедическую продукцию: стельки, обувь, подушки, матрасы."
+Svetilnik-online,svetilnik-online.ru,Техника и электроника,active,True,False,да,svetilnik-online.ru,0,,,,,,,,
+Swaps,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+SWEET LAVKA,sweet-lavka.ru,Общественное питание,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/sweet-lavka/,"Sweet Lavka — сеть магазинов сладостей из Европы, США и Азии."
+SwiftDrive,swiftdrive.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+synchronize.ru,,Общее образование,active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/synchronize/,"«Синхронизация» — онлайн-лекторий об искусстве, культуре, психологии и науке."
+Tanuki family,,Общественное питание,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/tanuki/,"TanukiFamily — группа ресторанов, в которую входят TVОЯ Pizza, «Ёрш», «Тануки», «Каспийка»."
+Teana,,"Косметика, гигиена, интим",active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/teana/,"Российский производитель профессиональной косметики для домашнего применения. Продукция не тестируется на животных, есть веганская линейка. Основные каналы продаж — сайт и партнеры в 10 странах от Латвии до ЮАР, в Крыму работает собственный магазин."
+Tefal,,Техника и электроника,active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/tefal/,Один из крупнейших мировых производителей бытовой техники и посуды. Входит в группу компаний Groupe SEB. 70 лет на рынке.
+Tektorg.ru,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+TeleDирект,teledirekt.ru,Смешанные товары и услуги,active,True,False,да,teledirekt.ru,0,2020,,,,,,,
+Telega.in,telega.in,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+tetrika school,tetrika-school.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+Texnomart,texnomart.uz,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+tgrad.kz,,Техника и электроника,active,True,False,,,0,,,,,,,,
+the act,theact.ru,"Косметика, гигиена, интим",active,True,False,да,theact.ru,0,,,,,,,,
+The Cultt,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+the ámian,theamian.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+TION,tion.ru,Техника и электроника,active,True,False,да,tion.ru,0,,,,,,,,
+togas.com ru,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/togas/,Togas — европейский производитель изделий из текстиля.
+tokyo-city.ru,,Общественное питание,active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/tokyo-city/,ТОКИО-CITY — городские рестораны и служба доставки.
+Tom Tailor,tom-tailor.ru,Одежда и обувь,active,True,False,нет,,0,2020,,,,,,https://mindbox.ru/journal/cases/tom-tailor-povyshaet-loyalnost-auditorii-s-pomoschyu-personalnyh-kommunikaciy-na-kasse/,"Tom Tailor &mdash; бренд повседневной одежды, родом из Гамбурга. Представлен по всему миру. На рынке с 1962 года. 623 млн евро &mdash; оборот в 2019 году в мире."
+Torrefacto,torrefacto.ru,"Продукты питания, табак",active,True,False,да,torrefacto.ru,0,,,,,,,https://mindbox.ru/journal/cases/torrefacto/,"Torrefacto — интернет-магазин кофе, чая, шоколада, орехов, сухофруктов и специй."
+Totti,totti-shop.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+tpp,tpp.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+tranio,tranio.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+trassir ,trassir.ru,Техника и электроника,active,True,False,да,trassir.ru,0,,,,,,,,
+Travelata.ru,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2022,,,,,,,
+travelpayouts.com,travelpayouts.com,"Туризм, развлечения, кино, радио",active,True,False,да,travelpayouts.com,0,2019,,,,,,https://mindbox.ru/journal/cases/travelpayouts/,Affiliate-платформа Travelpayouts — крупнейшая туристическая сеть в России. Позволяет выбрать из более чем 100 партнерских тревел-программ и монетизировать трафик. Основана в 2011 году как часть Aviasales.
+Trinity-Events,rosconf.ru,"Туризм, развлечения, кино, радио",active,True,False,да,rosconf.ru,0,,,,,,,,
+Trussardi,trussardi.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+tsvetomania.ru,,"Книги, канцтовары, подарки",active,True,False,,,0,2022,,,,,,,
+Tutu,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2021,,,,,,,
+tvoe.ru,tvoe.ru,Одежда и обувь,active,True,False,да,tvoe.ru,0,2021,,,,,,,
+Twinset,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+u university,u.university,Общее образование,active,True,False,да,u.university,0,,,,,,,,
+U4 Group,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+UFS,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2015,,,,,,https://mindbox.ru/journal/cases/ufs/,
+Uiscom,,"Телекоммуникации, IT",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/UIS/,"UIS — система для управления коммуникациями в маркетинге и продажах. Основные продукты: виртуальная АТС, текстовые коммуникации, трекинг обращений, сквозная аналитика."
+Ultimate Education,ultimate-education.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+Ulybka,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/r-ulybka/,"Улыбка радуги — федеральная сеть магазинов косметики, парфюмерии и бытовой химии. 20 лет на рынке."
+Umschool,,Общее образование,active,True,False,,,0,,,,,,,,
+Unico play,unicoplay.kz,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+Unique Fabric,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+United Colors of Benetton,benetton.com,Одежда и обувь,active,True,False,нет,,0,2017,,,,,,https://mindbox.ru/journal/cases/benetton-ltv/,United Colors of Benetton &mdash; всемирно известная сеть магазинов одежды из Италии. Основана в 1965 году.
+Unitiki,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+unybrands.ru,unybrands.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/unybrands-otzyv/,Unybrands — стратегическое D2C-агентство для брендов-производителей. На рынке с 2017 года.
+Urbantiger,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+uryk.ru,,Общественное питание,active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/mobile-marketing-uryk/,«Урюк» — рестораны восточной кухни с собственной доставкой. На рынке 15 лет.
+Ushatava,ushatava.com,Одежда и обувь,active,True,False,да,ushatava.com,0,2019,,,,,,https://mindbox.ru/journal/cases/ushatava/,"Ushatava — екатеринбургский бренд одежды, основанный подругами Алисой Ушаковой и Нино Шаматавой в 2015 году."
+Usmall,,Одежда и обувь,active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/usmall/,"USmall — интернет-магазин одежды, обуви и товаров для здоровья из США."
+uvi,uvi.ru,Ювелирные товары,active,True,False,да,uvi.ru,0,,,,,,,,
+VDK Shop,vdkshop.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+ve rock,ve-rock.com,Одежда и обувь,active,True,False,да,ve-rock.com,0,,,,,,,,
+ventra.ru,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2021,,,,,,,
+verinson,verinson.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Vet Union,vetunion.ru,Зоотовары,active,True,False,нет,,0,,,,,,,,
+viju,,"Телекоммуникации, IT",active,True,False,,,0,,,,,,,,
+Villeroy & Boch Russia,v-b.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+vintagevoyage.ru,,Одежда и обувь,active,True,False,,,0,2022,,,,,,,
+VipAvenue,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+visagehall,visagehall.ru,"Косметика, гигиена, интим",active,True,False,да,visagehall.ru,0,,,,,,,https://mindbox.ru/journal/cases/otzyv-visagehall/,VISAGEHALL — интернет-магазин косметики и парфюмерии.
+vivalavika.com,,Ювелирные товары,active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/broshennay-korzina-viva-la-vika/,Viva la Vika — ювелирный магазин. Бренд создан в 2018 году и известен своими браслетами с мотивирующими надписями.
+Vscale,vscale.io,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+VVP Group,vvpgroup.com,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Wagner,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2019,,,,,,,
+Waistline,waistline.shop,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+WEE,,Смешанные товары и услуги,active,True,False,,,0,,,,,,,,
+Wildberries,wildbox.ru,"Телекоммуникации, IT",active,True,False,да,wildbox.ru,0,,,,,,,,
+Wine and spirits,,"Продукты питания, табак",active,True,False,,,0,2022,,,,,,,
+WinWork,winwork.pro,"Финансы, управление, страхование, юриспруденция",active,True,False,да,winwork.pro,0,,,,,,,,
+Workle,workle.ru,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+World Class,,Спорт и фитнес,active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/world-class/,
+www.tripster.ru,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/tripster/,"Tripster — сервис онлайн-бронирования необычных экскурсий. Сотрудничает с гидами в 786 городах мира, предлагает индивидуальные и групповые экскурсии. Работает с 2013 года."
+WYSH MODA,wysh-brand.com,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+xcom-shop.ru,,Техника и электроника,active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/xcom/,"XCOM-SHOP — интернет-магазин компьютеров, компьютерных комплектующих, периферийных устройств и расходных материалов. Существует с 2001 года."
+YAMI YAMI,yamiyami.ru,"Продукты питания, табак",active,True,False,да,yamiyami.ru,0,,,,,,,,
+yappy,yappy.media,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+YCLIENTS,yclients.com,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+You-wanna,you-wanna.ru,Одежда и обувь,active,True,False,да,you-wanna.ru,0,,,,,,,,
+YouDo,youdo.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,2019,,,,,,,
+youtalk,youtalk.ru,Медицина и мед. товары,active,True,False,да,youtalk.ru,0,,,,,,,,
+youtravel,youtravel.me,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+YULIAWAVE,yuliawave.com,Одежда и обувь,active,True,False,да,yuliawave.com,0,,,,,,,,
+YVON,yvonthelabel.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+zapovednik96,zapovednik96.ru,Зоотовары,active,True,False,да,zapovednik96.ru,0,2020,,,,,,,
+zarina.ru,zarina.ru,Одежда и обувь,active,True,False,да,zarina.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/telegram-bot-zarina/,"Zarina &mdash; бренд стильной одежда на каждый день для женщин и мужчин с 270+ магазинами в России, Беларуси, Казахстане, Армении. Принадлежит Melon Fashion Group, которая управляет брендами Sela, Idol, Befree, Love Republic."
+zasport.com,,Одежда и обувь,active,True,False,,,0,2022,,,,,,,
+zdesapteka.ru,,Медицина и мед. товары,active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/zdesapteka/,"Здесь аптека — сеть аптек, сайт и мобильное приложение для поиска и заказа медикаментов, медицинских приборов, товаров для красоты и здоровья."
+Zetter,zetter.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+Zigzag,zigzag.am,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+zolla.ru,,Одежда и обувь,active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/zolla/,"Zolla — российский бренд женской и мужской одежды. Включает три линии: основная Zolla, молодежная Jump by Zolla и коллекционная Conception. Основан в 2004 году."
+zvuk.com,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+ívolga,ivolga.moscow,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+А-лизинг,a-leasing.by,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+Автокод,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/avtokod/,
+АВТОМАГ,amag.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+АВТОРУСЬ,autorus.ru,"Автоиндустрия, транспорт, логистика",active,True,False,да,autorus.ru,0,,,,,,,https://mindbox.ru/journal/cases/autorus/,ГК «АВТОРУСЬ» — поставщик автозапчастей в России.
+Автосканеры,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2020,,,,,,,
+АвтоСпейс,autospace.by,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+Агат77,,Ювелирные товары,active,True,False,,,0,2017,,,,,,,
+Агрофирма Партнер,semena-partner.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Адамас,,Ювелирные товары,active,True,False,,,0,2015,,,,,,,
+Аквафор,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2015,,,,,,,
+Алгоритмика,algoritmika.org,Общее образование,active,True,False,нет,,0,,,,,,,,
+Алеан,alean.ru,"Туризм, развлечения, кино, радио",active,True,False,да,alean.ru,0,2018,,,,,,https://mindbox.ru/journal/cases/alean/,"Алеан — национальный туроператор с 11 представительствами в России, Беларуси и Азербайджане. С 1993 года помогает туристам организовать отдых по восьми направлениям России и ближнего зарубежья."
+Алина Гизатуллина,brafitting.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Альпина книги,alpinabook.ru,"Книги, канцтовары, подарки",active,True,False,да,alpinabook.ru,0,2018,,,,,,https://mindbox.ru/journal/cases/alpina-book/,«Альпина Книги» — интернет-магазин издательской группы «Альпина». На рынке с 1998 года.
+АльпИндустрия,,Спорт и фитнес,active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/alpindustriya/,
+Альфа-Лизинг,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,,,,,,,,
+АМА,a-m-a.com,Смешанные товары и услуги,active,True,False,да,a-m-a.com,0,,,,,,,,
+Ангиофарм,angiofarm.com,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/angiopharm/,«Ангиофарм» — производитель профессиональной уходовой косметики.
+Аптека 77,,Медицина и мед. товары,active,True,False,,,0,2020,,,,,,,
+Аскона,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,,,,,,,https://mindbox.ru/journal/cases/askona/,Askona — лидер российского рынка по производству и продаже товаров для дома и здорового сна.
+Асна,,Медицина и мед. товары,active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/asna/,
+Ассоциация СИЗ,asiz.ru,"Туризм, развлечения, кино, радио",active,True,False,да,asiz.ru,0,,,,,,,,
+Аудиомания,audiomania.ru,Техника и электроника,active,True,False,да,audiomania.ru,0,,,,,,,https://mindbox.ru/journal/cases/audiomania-reactivatoin/,«Аудиомания» — международный поставщик и производитель аудиотехники для профессионалов и любителей. Компания основана в 1997 году.
+Аюна,ayna-spb.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/ayna/,"АЮНА — научно-производственная компания, которая разрабатывает и продает в интернет-магазине косметологические продукты."
+Банзай,xn--80aabzckz2as4c.xn--p1ai,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Бахрушинский музей,bakhrushinmuseum.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+БашМаг,bashmag.ru,Одежда и обувь,active,True,False,нет,,0,,,,,,,,
+Белорусская косметика,,"Косметика, гигиена, интим",active,True,False,,,0,,,,,,,,
+Бери Беру,beriberu.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Беру выходной,beruvyhodnoy.ru,"Продукты питания, табак",active,True,False,да,beruvyhodnoy.ru,0,2021,,,,,,https://mindbox.ru/journal/cases/beru-vyhodnoj/,"Беру выходной — сеть магазинов пивной культуры. В каждом магазине — около 70 кранов пива в розлив, в ассортименте 700 видов бутылок. Флагманский магазин входит в «Книгу рекордов России»: 200 кранов и 3179 сортов пива."
+Бетсити,betcity.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Бетховен,,Зоотовары,active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/otzyv-bethovena/,"«Бетховен» — сеть зоомагазинов, входит в пятерку самых крупных в России. Развивает собственный интернет-магазин и ветаптеку. На рынке 30 лет."
+Бигам,bigam.ru,Техника и электроника,active,True,False,нет,,0,2017,,,,,,https://mindbox.ru/journal/cases/bigam/,Бигам — сеть магазинов инструмента и техники для B2C- и B2B-клиентов. В ассортименте более 100 брендов. Работает с 1994 года.
+Благотворительный фонд «Память Поколений»,pamyatpokoleniy.ru,Благотворительность,active,True,False,да,pamyatpokoleniy.ru,0,,,,,,,,
+Борисхоф,borishof.ru,"Автоиндустрия, транспорт, логистика",active,True,False,да,borishof.ru,0,,,,,,,,
+Бронницкий ювелир,bronnitsy.com,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+Будь здоров,klinikabudzdorov.ru,Медицина и мед. товары,active,True,False,да,klinikabudzdorov.ru,0,,,,,,,,
+Быстроденьги,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2020,,,,,,,
+Вай Тай,waithaispa.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Ваше величие,,Одежда и обувь,active,True,False,,,0,,,,,,,,
+Верфь,,Одежда и обувь,active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/werfstore/,"Верфь — кожгалантерея из Санкт-Петербурга. Бизнес основал моряк дальнего плавания, который создал морскую папку для документов."
+Винлаб,,"Продукты питания, табак",active,True,False,,,0,,,,,,,,
+Воин,voinmarket.com,Одежда и обувь,active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/voinmarket/,"«ВОИН» — сеть магазинов мужской одежды, обуви и аксессуаров для активного образа жизни."
+Волга Полимер,"ru, webtome.ru",Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+Воронежский ветеринарный госпиталь №1,vvg1.ru,Зоотовары,active,True,False,нет,,0,,,,,,,,
+Все инструменты,vseinstrumenti.ru,"DIY, ремонт",active,True,False,да,vseinstrumenti.ru,0,2019,,,,,,https://mindbox.ru/journal/cases/vseinstrumenty-ru-avtosegmentaciya/,ВсеИнструменты.ру — крупнейший в России онлайн-гипермаркет в сфере DIY. Предлагает больше миллиона наименований товаров. В 2021 году открыл самый большой склад в России — размером с 22 футбольных поля
+Гарденмарт,,Сельское хозяйство,active,True,False,,,0,,,,,,,,
+Гаршинка,,Сельское хозяйство,active,True,False,,,0,,,,,,,,
+ГЕРОФАРМ,geropharm.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Гиперавто,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2016,,,,,,,
+ГК ФСК,fsk.ru,Недвижимость,active,True,False,да,fsk.ru,0,2017,,,,,,,
+ГоДеньги,godengi.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,да,godengi.ru,0,,,,,,,,
+Голос софт,golossoft.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+Горлаб,,Медицина и мед. товары,active,True,False,,,0,,,,,,,,
+Гоша Рубчинский,gosharubchinskiy.ru,Одежда и обувь,active,True,False,да,gosharubchinskiy.ru,0,,,,,,,,
+Группа Родина,rodinagroup.com,Недвижимость,active,True,False,нет,,0,,,,,,,,
+ГЭС-2,ges-2.org,"Книги, канцтовары, подарки",active,True,False,нет,,0,,,,,,,,
+Два берега,2-berega.ru,Общественное питание,active,True,False,да,2-berega.ru,0,,,,,,,,
+Дворец обручальных колец,cokgold.ru,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+Делимобиль,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/delimobil/,Делимобиль — крупнейший российский сервис каршеринга. Запущен в 2015 году.
+Деменция.net,xn--d1acamsh7dwd.net,Благотворительность,active,True,False,да,xn--d1acamsh7dwd.net,0,,,,,,,,
+Деньгоград,dengograd.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Дефанс Страхование,defense.insure,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Дизайн склад,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2021,,,,,,,
+Динамика,dynamica.su,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,https://mindbox.ru/journal/cases/dinamika/,Автомобильный холдинг «Динамика» На рынке с 2009 года.
+ДНКОМ,dnkom.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Донинтурфлот,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+Дороничи,doronichi.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+Евраз,,Металлургия,active,True,False,,,0,2022,,,,,,,
+Ельцин центр,yeltsin.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/elcin-centr/,"Ельцин Центр — некоммерческая организация, занимающаяся сохранением, изучением и осмыслением исторического наследия Бориса Ельцина. Поддерживает образовательные, научно-исследовательские, благотворительные и культурные проекты. В состав комплекса входят музей, архив, арт-галерея, отель, бизнес-центр класса А с конференц-залом, торговая галерея, кинотеатр и театр, больница и рестораны. Открыт 25 ноября 2015 года."
+Жар-Птица,jarpticabani.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Займ-Экспресс,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/zaim-ekspress/,"«Займ Экспресс» —микрофинансовая организация, которая выдает займы на срок от 1 дня до года. Основана в 2011 году."
+Запчастье для автомобиля,zap-mag.ru,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+Звонок,zvonok.com,Маркетинг,active,True,False,нет,,0,,,,,,,,
+Золотое яблоко,,"Косметика, гигиена, интим",active,True,False,,,0,2020,,,,,,,
+Золотой стандарт,,Ювелирные товары,active,True,False,,,0,,,,,,,,
+ЗооОптТорг.РФ,zoopt.ru,Зоотовары,active,True,False,нет,,0,,,,,,,,
+Издательство МИФ,,"Книги, канцтовары, подарки",active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/mann-ivanov-ferber/,"МИФ — издательство, основанное в 2005 году. Выпускает книги для личного роста, развития бизнеса, современную прозу, классику и мифы."
+ИНСТЕП,instep.city,Недвижимость,active,True,False,нет,,0,,,,,,,,
+Инфофлот,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2020,,,,,,,
+Ирис,,"Книги, канцтовары, подарки",active,True,False,,,0,2021,,,,,,,
+КАМИ,stanki.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+Кант,kant.ru,Спорт и фитнес,active,True,False,да,kant.ru,0,2017,,,,,,https://mindbox.ru/journal/cases/kant-sobiraet-bazu/,Кант &mdash; сеть спортивных магазинов и самая крупная дилерская сеть спортивных товаров в России. Основана в 1989 году.
+Капибара,kapibaras.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Каравай.св,karavay-sv.ru,"Продукты питания, табак",active,True,False,нет,,0,,,,,,,,
+Каратэ Суши,sushi-karate.ru,Общественное питание,active,True,False,да,sushi-karate.ru,0,,,,,,,,
+Кенгуру,keng.ru,"Детские товары, материнство",active,True,False,да,keng.ru,0,,,,,,,,
+Кинотеатр «Москва»,cinema.moscow,"Туризм, развлечения, кино, радио",active,True,False,да,cinema.moscow,0,,,,,,,,
+КИОН Музыка,mts.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Клиника Здоровье,z-clinic.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Клуб Путешествий Михаила Кожухова,mktravelclub.ru,"Туризм, развлечения, кино, радио",active,True,False,да,mktravelclub.ru,0,,,,,,,,
+Кокос,,Маркетинг,active,True,False,,,0,2019,,,,,,,
+Колесо.ру,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/koleso-ru-ads/,Колесо.ру — федеральная сеть шинных и сервисных центров.
+Комитет против пыток,bf-pytkam.net,Благотворительность,active,True,False,да,bf-pytkam.net,0,,,,,,,,
+Комплекс Бар,complexbar.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+КРАВТ,cravt.by,"Косметика, гигиена, интим",active,True,False,нет,,0,,,,,,,,
+Красная Поляна,krasnayapolyanaresort.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/krasnaya-polyana/,Красная Поляна — центр горнолыжного спорта и сноуборда.
+Круиз Онлайн,kruiz.online,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Кувалда.ру,,"DIY, ремонт",active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/kuvalda/,"Кувалда.ру — магазин электроинструментов, основанный в 1996 году."
+КупиБилет,kupibilet.ru,"Туризм, развлечения, кино, радио",active,True,False,да,kupibilet.ru,0,2018,,,,,,https://mindbox.ru/journal/cases/kupibilet-crm/,KUPIBILET.RU — travel-сервис для покупки авиабилетов.
+Куулклевер,,"Продукты питания, табак",active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/coolclever/,«КуулКлевер» — производитель и сеть натуральных продуктов питания. Первые магазины были открыты в 2003 году в Нижегородской области.
+Кьюк,,Техника и электроника,active,True,False,,,0,,,,,,,,
+Лайм-Займ,lime-zaim.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,2019,,,,,,https://mindbox.ru/journal/cases/lajm-zajm/,"Лайм-Займ — международная микрофинансовая компания, предоставляющая займы клиентам в онлайне. Кроме России, работает на рынках Мексики и ЮАР. ИТ-подразделение, насчитывающее более 100 сотрудников, разработало цифровую платформу онлайн-кредитования и собственную скоринговую систему, которая рассматривает более 90% заявок клиентов в течение двух минут. В штате 350 человек, среди сотрудников — специалисты из США, стран Европы, ЮАР. Основана в 2013 году."
+Лепта,,Благотворительность,active,True,False,,,0,2020,,,,,,,
+Лига героев,,Спорт и фитнес,active,True,False,,,0,2021,,,,,,,
+Литнет,,"Книги, канцтовары, подарки",active,True,False,,,0,,,,,,,,
+Лотос,lotos74.ru,Медицина и мед. товары,active,True,False,да,lotos74.ru,0,,,,,,,,
+Мангазея,mangazeya.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+Маррруссия,,"Продукты питания, табак",active,True,False,,,0,,,,,,,,
+Матрас.ру,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/matras/,"Матрас.ру — федеральный гипермаркет матрасов, мебели и товаров для сна."
+Мегастрой,megastroy.com,"DIY, ремонт",active,True,False,да,megastroy.com,0,2020,,,,,,https://mindbox.ru/journal/cases/megastroy/,"Мегастрой — федеральная сеть DIY-гипермаркетов. В ассортименте 67 тысяч товаров для строительства, ремонта, декора и сада. Основана в 1992 году."
+МегаФон,,Техника и электроника,active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/megafon/,"Интернет-магазин «МегаФон» продает смартфоны, планшеты и аксессуары к ним, а также тарифные планы оператора «МегаФон». Появился 13 лет назад."
+Мексидол,mexidol.ru,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+Мечта,,Техника и электроника,active,True,False,,,0,2020,,,,,,,
+Милосердие,miloserdie.help,Благотворительность,active,True,False,да,miloserdie.help,0,2020,,,,,,https://mindbox.ru/journal/cases/miloserdie/,"Милосердие — крупнейшая православная социальная служба в России, зародилась в 1991 году. Помогает людям в беде вне зависимости от их религиозности — одиноким пожилым людям, людям с инвалидностью, беременным женщинам и женщинам в трудной жизненной ситуации, детям, которые остались без попечения родителей, бездомным, людям с ВИЧ."
+Мир Квестов,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/mir-kvestov/,
+Мир шитья,sew-world.ru,Техника и электроника,active,True,False,нет,,0,,,,,,,,
+МК Лизинг,,"DIY, ремонт",active,True,False,,,0,,,,,,,,
+Мой мир,moymir.ru,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+Море тут,moretut.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Москвич,moskvich.ru,"Автоиндустрия, транспорт, логистика",active,True,False,да,moskvich.ru,0,,,,,,,,
+Московскоий Институт Психоанализа,inpsycho.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+Моторика,motorica.org,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+МТТ,mtt.ru,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+Музторг,,Техника и электроника,active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/muztorg-loyalty/,"Музторг — сеть магазинов музыкальных инструментов и профессионального звукового, светового и студийного оборудования."
+Мультифото,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2018,,,,,,,
+На полке,napolke.ru,"Продукты питания, табак",active,True,False,нет,,0,2021,,,,,,https://mindbox.ru/journal/cases/na-polke-research/,"на_полке — B2B-маркетплейс. Здесь ИП и юрлица закупают товары оптом, а поставщики размещают предложения, создавая новый онлайн-канал продаж."
+НАДПО,nadpo.ru,Общее образование,active,True,False,да,nadpo.ru,0,2021,,,,,,https://mindbox.ru/journal/cases/nadpo-avtomaticheskaya-segmentaciya-rassylok/,НАДПО — Национальная академия дополнительного профессионального образования.
+Небо,nebojump.ru,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+Нияма,niyama.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+НЛМК,nlmk.com,Металлургия,active,True,False,нет,,0,2020,,,,,,https://mindbox.ru/journal/cases/nlmk/,"Группа НЛМК— международный производитель стальной продукции. Производит 23% всей стали в России. Среди клиентов — Kia, Scania, Indesit, Hyundai, аэропорт Домодедово."
+Нмаркет.ПРО,nmarket.pro,Недвижимость,active,True,False,да,nmarket.pro,0,,,,,,,,
+ноу-хау.рф,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2021,,,,,,,
+Нумизмат,numizmat.ru,Смешанные товары и услуги,active,True,False,да,numizmat.ru,0,,,,,,,,
+Омолоко,omoloko.ru,"Продукты питания, табак",active,True,False,да,omoloko.ru,0,,,,,,,,
+Онтико,ontico.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+Оптик Сити,,Медицина и мед. товары,active,True,False,,,0,2019,,,,,,,
+Ортека,orteka.ru,Медицина и мед. товары,active,True,False,нет,,0,2017,,,,,,,
+Основа Движения,,Медицина и мед. товары,active,True,False,,,0,2019,,,,,,,
+Открывая горизонты,ogfond.ru,Благотворительность,active,True,False,нет,,0,,,,,,,,
+ОТТО Trade,,Одежда и обувь,active,True,False,,,0,2020,,,,,,,
+Очки для Вас,linza.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Пан Чемодан,,Одежда и обувь,active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/pan-chemodan/,
+Первый Мебельный,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2017,,,,,,https://mindbox.ru/journal/cases/pervyiy-mebelnyiy/,
+Петровакс Фарм,petrovax.ru,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+Петрович,petrovich.ru,"DIY, ремонт",active,True,False,нет,,0,2017,,,,,,https://mindbox.ru/journal/cases/petrovich-sms/,«Петрович» — DIY-ритейлер с интернет-магазином и 20 торгово-строительными центрами. Основан в 1995 году
+ПИК,,Недвижимость,active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/pik/,
+Пироги номер один,piroginomerodin.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Пицца Фабрика,pizzafabrika.ru,Общественное питание,active,True,False,да,pizzafabrika.ru,0,,,,,,,,
+Планета ТОП,planetop.ru,"Туризм, развлечения, кино, радио",active,True,False,да,planetop.ru,0,,,,,,,,
+Платферрум,,Металлургия,active,True,False,,,0,,,,,,,,
+ПНПро,pnpro.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+Подари жизнь,,Благотворительность,active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/podari-zhizn/,
+Подписные издания,podpisnie.ru,"Книги, канцтовары, подарки",active,True,False,нет,,0,,,,,,,,
+Позитроника,,Техника и электроника,active,True,False,,,0,2019,,,,,,,
+Поток,potok.io,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+Правое полушарие Интроверта,artforintrovert.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+"Привет, сосед!",,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+Простой вопрос,prostoyvopros.ru,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+Простоцветы,prostocvet.ru,"Книги, канцтовары, подарки",active,True,False,нет,,0,,,,,,,,
+Путевка,putevka.com,"Туризм, развлечения, кино, радио",active,True,False,нет,,0,,,,,,,,
+РГ-Девелопмент,rg-dev.ru,Недвижимость,active,True,False,нет,,0,2018,,,,,,,
+РЕХАУ,rhsolutions.ru,"DIY, ремонт",active,True,False,нет,,0,,,,,,,,
+Ригла,,Медицина и мед. товары,active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/loyalty-program-rigla/,"Группа &laquo;Ригла-Здравсити&raquo; &mdash; крупнейшее аптечное объединение в России. Включает бренды &laquo;Ригла&raquo;, &laquo;Здравсити&raquo;, &laquo;Миницен&raquo;, &laquo;Аптека25&raquo;, &laquo;Живика&raquo;, Farmani."
+Родник Алтая,,"Туризм, развлечения, кино, радио",active,True,False,,,0,2019,,,,,,,
+Рокет займ,rocketzaim.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,да,rocketzaim.ru,0,,,,,,,,
+Роллинг Мото,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,,,,,,,,
+Российский аукционный дом,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,,,,,,,,
+Рубеж,,Техника и электроника,active,True,False,,,0,2022,,,,,,,
+Руки,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2018,,,,,,,
+Русское золото,rus-zoloto.com,Ювелирные товары,active,True,False,нет,,0,,,,,,,,
+Самокат,,"Книги, канцтовары, подарки",active,True,False,,,0,2021,,,,,,,
+Связь.ON,svyazon.ru,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+СДЭК,,"Автоиндустрия, транспорт, логистика",active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/cdek-amp-email/,"СДЭК — цифровая платформа, объединяющая логистику и сервисы для бизнеса и людей. Основана в 2000 году."
+СДЭК,cdek-tk.ru,"Автоиндустрия, транспорт, логистика",active,True,False,да,cdek-tk.ru,0,,,,,,,,
+Сицилия,pizza-sicilia.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Скан,,"Телекоммуникации, IT",active,True,False,,,0,2020,,,,,,,
+Смена,smena.app,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+Собака.ru,sobaka.ru,"Туризм, развлечения, кино, радио",active,True,False,да,sobaka.ru,0,2021,,,,,,,
+Созвездие Красоты,beauty-shop.ru,"Косметика, гигиена, интим",active,True,False,нет,,0,2016,,,,,,,
+Солнечный Город,sgdeti.ru,Благотворительность,active,True,False,нет,,0,,,,,,,,
+Социальная аптека,,Медицина и мед. товары,active,True,False,,,0,,,,,,,,
+"Спи, Малыш",,"Детские товары, материнство",active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/spi-malysh/,"Спи, Малыш — образовательный проект для родителей с консультациями по детскому сну."
+Сплав,,Одежда и обувь,active,True,False,,,0,2020,,,,,,https://mindbox.ru/journal/cases/splav/,"«Сплав» — сеть магазинов одежды, аксессуаров, снаряжений по трем направлениям: туризм, активный отдых и военно-тактическое направление. Основан в 1992 году."
+Спорт-Марафон,,Спорт и фитнес,active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/sport-marafon/,
+СпросиВрача,sprosivracha.com,Медицина и мед. товары,active,True,False,нет,,0,,,,,,,,
+ССК,sskuban.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+Стандарт,,"Продукты питания, табак",active,True,False,,,0,2021,,,,,,https://mindbox.ru/journal/cases/gruppa-kompanij-standart/,Гастроном «Стандарт» — розничный магазин продуктов и доставка в московском Митино.
+Старая Ферма,,Зоотовары,active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/staraya-ferma/,
+Старость в радость,,Благотворительность,active,True,False,,,0,2020,,,,,,,
+Столплит,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2018,,,,,,https://mindbox.ru/journal/cases/stolplit-popup/,Столплит — производитель мебели. Владеет онлайн-гипермаркетом и сетью розничных магазинов в странах СНГ.
+Студио,,"Туризм, развлечения, кино, радио",active,True,False,,,0,,,,,,,,
+Стул Груп,stoolgroup.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,да,stoolgroup.ru,0,,,,,,,https://mindbox.ru/journal/cases/stool-group/,"Stool Group — российский производитель, импортер и оптовый поставщик мебели."
+СушиSell,сушиселл.рф,Общественное питание,active,True,False,нет,,0,,,,,,,,
+СушиВёсла,сушивесла.рф,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Счастливый взгляд,,Медицина и мед. товары,active,True,False,,,0,2020,,,,,,,
+Сыроварня,syrovarnya-rnd.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Твой Дом,tvoydom.ru,"DIY, ремонт",active,True,False,нет,,0,2018,,,,,,https://mindbox.ru/journal/cases/tvoj-dom-avtomatizaciya/,Твой Дом &mdash; сеть гипермаркетов для обустройства дома и сада. Более 20 лет на рынке.
+Технопарк,,Техника и электроника,active,True,False,,,0,2018,,,,,,,
+ТехноПрогресс,tehnoprogress.ru,Техника и электроника,active,True,False,да,tehnoprogress.ru,0,,,,,,,,
+ТОКИО РАМЕН,tokyoramen.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Турбозайм,turbozaim.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,да,turbozaim.ru,0,,,,,,,,
+Умная Логистика,ul.su,"Автоиндустрия, транспорт, логистика",active,True,False,нет,,0,,,,,,,,
+учз.рф,,Ювелирные товары,active,True,False,,,0,,,,,,,,
+Уютстрой,yutstroi.ru,"DIY, ремонт",active,True,False,нет,,0,,,,,,,,
+Фабрика Окон,,"DIY, ремонт",active,True,False,,,0,2018,,,,,,,
+Феликс,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2021,,,,,,,
+Фианит ломбард,fianitlombard.ru,"Финансы, управление, страхование, юриспруденция",active,True,False,нет,,0,,,,,,,,
+ФинТерра,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,,,,,,,,
+флатика,houzz.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Флорист.ру,,"Книги, канцтовары, подарки",active,True,False,,,0,2016,,,,,,https://mindbox.ru/journal/cases/florist/,
+Фонд Константина Хабенского,bfkh.ru,Благотворительность,active,True,False,нет,,0,,,,,,,,
+Фотосклад,fotosklad.ru,Техника и электроника,active,True,False,нет,,0,2018,,,,,,https://mindbox.ru/journal/cases/fotosklad/,«Фотосклад.ру» — эксперт рынка фото- и видеотехники с представительствами в 16 городах России. В ассортименте — более 40 тысяч товаров: от популярных недорогих моделей до профессионального оборудования. Ежедневно на сайте компании совершается более полутора тысяч покупок техники. Штат сотрудников превышает 300 человек.
+Франклинc Бургер,franklins.ru,Общественное питание,active,True,False,нет,,0,,,,,,,,
+Цвет диванов,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2019,,,,,,https://mindbox.ru/journal/cases/zvet-divanov/,Сеть салонов и интернет-магазин мебели. Более 80% продукции производится на собственных предприятиях и преимущественно из российских комплектующих.
+Цветной,tsvetnoy.com,Смешанные товары и услуги,active,True,False,да,tsvetnoy.com,0,,,,,,,,
+ЦДС,cds.spb.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+Цезарь сателлит,,Техника и электроника,active,True,False,,,0,2020,,,,,,,
+Цементум,cementum.ru,"DIY, ремонт",active,True,False,нет,,0,,,,,,,,
+Цифра,,"Финансы, управление, страхование, юриспруденция",active,True,False,,,0,2021,,,,,,,
+Цифриум,,Общее образование,active,True,False,,,0,,,,,,,,
+ЦСК,c-s-k.ru,"Мебель, товары для дома, бытовые услуги",active,True,False,нет,,0,,,,,,,,
+Читай-город,,"Книги, канцтовары, подарки",active,True,False,,,0,2022,,,,,,https://mindbox.ru/journal/cases/chitai-gorod-ml-retargeting/,«Читай-город» — федеральная сеть книжных магазинов.
+Шатура мебель,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2017,,,,,,,
+ШКАТУЛКА ЗДОРОВЬЯ,shkatulkazdorovya.ru,"Продукты питания, табак",active,True,False,да,shkatulkazdorovya.ru,0,,,,,,,,
+Школа 21,21-school.ru,"Телекоммуникации, IT",active,True,False,нет,,0,,,,,,,,
+Школа Бит,school-bit.ru,Общее образование,active,True,False,нет,,0,,,,,,,,
+Эвалар,evalar.com,Медицина и мед. товары,active,True,False,нет,,0,2019,,,,,,https://mindbox.ru/journal/cases/kvizy-fitomarket/,«Фитомаркет» — интернет-магазин компании «Эвалар».
+Экспресс офис,,"Мебель, товары для дома, бытовые услуги",active,True,False,,,0,2020,,,,,,,
+Электросила,,Техника и электроника,active,True,False,,,0,2021,,,,,,,
+Эльбрус,resort-elbrus.ru,Спорт и фитнес,active,True,False,да,resort-elbrus.ru,0,,,,,,,,
+ЭНКО,,Недвижимость,active,True,False,,,0,,,,,,,,
+ЭТП ГПБ,etpgpb.ru,Смешанные товары и услуги,active,True,False,нет,,0,,,,,,,,
+ЮгСтройИнвест,gk-usi.ru,Недвижимость,active,True,False,нет,,0,,,,,,,,
+Юнтолово,glavstroy-spb.ru,Недвижимость,active,True,False,да,yuntolovo.glavstroy-spb.ru,0,,,,,,,,
+Якитория,yakitoriya.ru,Общественное питание,active,True,False,да,yakitoriya.ru,0,2018,,,,,,https://mindbox.ru/journal/cases/gejmifikaciya-v-yakitorii/,"Якитория — одна из крупнейших франчайзи-сетей ресторанов японской кухни в России. Это бренд с двадцатилетней историей, высоким уровнем знания клиентов и внушительной аудиторией."
+Яндекс Образование,yandex.ru,"Телекоммуникации, IT",active,True,False,да,academy.yandex.ru,0,2022,,,,,,https://mindbox.ru/journal/cases/yandex-hr-brand/,Работа в Яндексе — карьерный портал с вакансиями и стажировками.
+1001 dress,,Одежда и обувь,ended,True,False,,,0,,2025,,,,,https://mindbox.ru/journal/cases/1001-dress/,1001 DRESS — российский производитель женских платьев со своей сетью магазинов. Компания создана в 2008 году.
+21Shop,,Одежда и обувь,ended,True,False,,,0,2018,2025,,,,,https://mindbox.ru/journal/cases/21shop/,
+agrolip,pravilnayakorzinka.ru,"Продукты питания, табак",ended,True,False,да,pravilnayakorzinka.ru,0,,2025,,,,,https://mindbox.ru/journal/cases/pravilnaya-korzinka/,Правильная корзинка — продуктовые магазины с широким мясным ассортиментом.
+Airba Fresh,,"Продукты питания, табак",ended,True,False,,,0,,2026,,,,,https://mindbox.ru/journal/cases/airba-fresh/,"Airba Fresh — онлайн-магазин свежих продуктов в Алматы, создан при поддержке TechnoDom.kz в 2022 году."
+AmerSports,,Одежда и обувь,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/amersports/,"Amer Sports — международная спортивная компания, владеющая всемирно известными брендами Salomon, Wilson, Atomic, Arcteryx, Peak Performance и другими. Годовой оборот — 2,6 млрд евро (2018). В России представлена сетью розничных магазинов Salomon, мультибрендовым флагманским магазином «Экипион», интернет-магазинами equipion.ru, salomon.ru и peakperformance.com.ru. Товары брендов также продаются в крупных спортивных магазинах: «Спортмастер», «Спорт-Марафон», «Кант», «Альпиндустрия»."
+Arbuz.kz,,"Продукты питания, табак",ended,True,False,,,0,2019,2024,,,,,https://mindbox.ru/journal/cases/arbuz-kz/,"Онлайн-супермаркет с доставкой. Работает с 2011 года в Алматы, Казахстан. С сентября 2019 года в 5 раз увеличилось количество заказов и в 4 — клиентов."
+Ash,ashrussia.ru,Одежда и обувь,ended,True,False,нет,,0,,2026,,,,,https://mindbox.ru/journal/cases/ash-in-app/,ASH — итальянский бренд обуви. Основан в 2000 году.
+Auction.ru,,Смешанные товары и услуги,ended,True,False,,,0,,2025,,,,,https://mindbox.ru/journal/cases/auction/,"Auction.ru — интернет-аукцион с коллекционными и антикварными товарами: монетами, марками, книгами, украшениями. Работает с 2015 года, в трех странах: России, Казахстане и Чехии."
+Berito,,"Детские товары, материнство",ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/berito/,
+Birkenstock,,Одежда и обувь,ended,True,False,,,0,2020,2024,,,,,https://mindbox.ru/journal/cases/birkenstock/,"Один из крупнейших мировых брендов обуви. Основан в Германии в 1774 году. Особенность обуви: ортопедическая стелька, первый вариант которой разработан в 1896 году. В России бренд представляет компания Brandpool East."
+brand-à-porter,brand-a-porter.ru,Одежда и обувь,ended,True,False,нет,,0,,2026,,,,,https://mindbox.ru/journal/cases/brand-a-porter/,"Brand-a-porter — интернет-магазин брендовой одежды, модной обуви и аксессуаров. Официальный представитель таких мировых брендов одежды и обуви, как Escada и Escada Sport, Kenzo, Bally, Giuseppe Zanotti, Stuart Weitzman."
+cable,cable.ru,Техника и электроника,ended,True,False,да,cable.ru,0,,2025,,,,,https://mindbox.ru/journal/cases/kabel-rf/,Кабель.РФ® — онлайн-проект для продажи электротехники и общепромышленной продукции в России и других странах Таможенного союза.
+Cinzano,,"Продукты питания, табак",ended,True,False,,,0,2019,2023,,,,,https://mindbox.ru/journal/cases/cinzano/,
+CityAds Media,cityads.com,Маркетинг,ended,True,False,да,cityads.com,0,2019,2026,,,,,https://mindbox.ru/journal/cases/cityads/,"CityAds Media — лидер в категории «Лидогенерация/CPA» в рейтинге AdIndex 2020, входит в топ-40 рейтинга медиаагентств по версии Sostav."
+Crocs.ru,,Одежда и обувь,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/crocs/,Всемирно известный производитель обуви из США. Основан в 2002 году. Оборот более 1 млрд долларов в год.
+Ennergiia,,Одежда и обувь,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/ennergiia-pryamye-kommunikacii/,"Ennergiia — интернет-магазин модной одежды, в котором представлены бренды Armani, DC Shoes, Levi’s и другие."
+Home market,homemarket.ru,"Мебель, товары для дома, бытовые услуги",ended,True,False,нет,,0,2021,2023,,,,,https://mindbox.ru/journal/cases/home-market/,Home Market — сеть магазинов с непродовольственными товарами для дома по низким ценам. Основана в 2017 году.
+iCases,,Техника и электроника,ended,True,False,,,0,2016,2023,,,,,https://mindbox.ru/journal/cases/icases/,
+ICover,,Техника и электроника,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/icover/,
+Independent Media,,Маркетинг,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/independent-media/,Independent Media издаёт в России медиабренды с мировым именем. Каждый из проектов — мультимедийная коммуникационная платформа.
+Kari,,Одежда и обувь,ended,True,False,,,0,2016,2024,,,,,https://mindbox.ru/journal/cases/kari-segmentirovali-rassyilki/,"Огромная сеть магазинов обуви и аксессуаров kari представлена в 300 городах по всей России, а также в Казахстане, Республике Беларусь и Украине. Помимо огромной розничной сети, у kari есть собственный интернет-магазин kari.com."
+Kinash,,Спорт и фитнес,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/kinash/,
+Kongaru,,"Финансы, управление, страхование, юриспруденция",ended,True,False,,,0,,2025,,,,,https://mindbox.ru/journal/cases/konga/,Konga — российская микрокредитная компания. На рынке с 2016 года. Предоставляет займы на сумму до 70 тыс. рублей и сроком до 6 месяцев.
+Lancome,,"Косметика, гигиена, интим",ended,True,False,,,0,2015,2023,,,,,https://mindbox.ru/journal/cases/loreal-luxe/,"Лидер мирового рынка парфюмерии и косметики. Компания основана во Франции в 1909 году, в России работает с 1990 года. Подразделение Luxe представляет 12 премиальных брендов, например Lancôme, Giorgio Armani, Yves Saint Laurent."
+legalbet,,"Туризм, развлечения, кино, радио",ended,True,False,,,0,,2026,,,,,https://mindbox.ru/journal/cases/legalbet/,
+Mamba,,"Телекоммуникации, IT",ended,True,False,,,0,,2024,,,,,https://mindbox.ru/journal/cases/mamba-ab-tests/,"Мамба — сервис знакомств, объединяющий самостоятельные сайты и разделы крупных порталов. Основной источник дохода — платная подписка. Принадлежит VK, основан в 2003 году."
+MARQS,,Одежда и обувь,ended,True,False,,,0,2016,2023,,,,,https://mindbox.ru/journal/cases/marqs/,
+May-Foods,themay.com,"Продукты питания, табак",ended,True,False,нет,,0,2020,2024,,,,,https://mindbox.ru/journal/cases/may-foods/,May-Foods — второй по объему продаж в России производитель чая.
+Melannett,melannett.ru,Общее образование,ended,True,False,да,melannett.ru,0,2020,2025,,,,,https://mindbox.ru/journal/cases/melannett/,MelAnnett — авторские марафоны красоты и здоровья Анны Мельниковой (или Аннетт). Компания основана в 2018 году.
+Metro,metro-cc.ru,"Продукты питания, табак",ended,True,False,нет,,0,2019,2026,,,,,https://mindbox.ru/journal/cases/metro-e-commerce/,METRO Cash & Carry — сеть торговых центров. В продаже 20 тысяч наименований продовольственных и непродовольственных товаров. Выручка за 2020 год — 214 млрд рублей.
+Miele,,Техника и электроника,ended,True,False,,,0,2018,2024,,,,,https://mindbox.ru/journal/cases/miele/,"Немецкий производитель бытовой техники премиум-класса. Более 20 тысяч сотрудников работают в 100 странах. Продажи в мире в 2020 финансовом году достигли 4,5 млрд евро. Компания основана в 1899 году, представительство в России открылось в 2000 году."
+mvideo.ru,,Техника и электроника,ended,True,False,,,0,2021,2026,,,,,https://mindbox.ru/journal/cases/m-video/,М.Видео — омниканальный ритейлер бытовой техники и электроники с мультикатегорийным маркетплейсом.
+NappyClub,,"Детские товары, материнство",ended,True,False,,,0,2018,2026,,,,,https://mindbox.ru/journal/cases/avtozakaz-u-nappyclub/,
+NICEONE,,Одежда и обувь,ended,True,False,,,0,,2026,,,,,https://mindbox.ru/journal/cases/niceone/,NICEONE — российский бренд одежды в стиле casual для женщин. Основан в 2018 году.
+Nikon,,Техника и электроника,ended,True,False,,,0,2016,2024,,,,,https://mindbox.ru/journal/cases/nikon/,
+Nils,,"Детские товары, материнство",ended,True,False,,,0,2019,2023,,,,,https://mindbox.ru/journal/cases/nils/,Интернет-магазин детской одежды. Работает с 2014 года.
+Octazone,octazone.app,Спорт и фитнес,ended,True,False,нет,,0,2021,2023,,,,,https://mindbox.ru/journal/cases/octazone/,"OctaZone — приложение с фитнес-тренировками от чемпиона мира, Европы и России по боевым искусствам Хабиба Нурмагомедова."
+Pandora,panclubrussia.ru,Ювелирные товары,ended,True,False,нет,,0,2018,2025,,,,,https://mindbox.ru/journal/cases/panclub/,PanClub — сеть ювелирных мультибрендовых магазинов. Официальный представитель бренда Pandora в России.
+Parfum Leader,parfum-lider.ru,"Косметика, гигиена, интим",ended,True,False,да,parfum-lider.ru,0,2020,2025,,,,,https://mindbox.ru/journal/cases/parfum-lider/,Parfum Leader — одна из крупнейших парфюмерно-косметических сетей за Уралом.
+Present & Simple,presentandsimple.com,Одежда и обувь,ended,True,False,нет,,0,2021,2026,,,,,https://mindbox.ru/journal/experts/present-simple-ab-test/,"Present & Simple — российский бренд одежды, созданный в 2016 году."
+Print Bar,,"Мебель, товары для дома, бытовые услуги",ended,True,False,,,0,2018,2025,,,,,https://mindbox.ru/journal/cases/print-bar/,Интернет-магазин персонализированных вещей с собственным производством и партнерской программой.
+Retail Story,,Одежда и обувь,ended,True,False,,,0,2021,2025,,,,,https://mindbox.ru/journal/cases/retail-story/,"Представляет бренды Eterna и Tommy Hilfiger, основана в 2018 году."
+Secondfriend,,Одежда и обувь,ended,True,False,,,0,,2026,,,,,https://mindbox.ru/journal/cases/secondfriendstore/,Second Friend Store — ресейл-платформа премиальных брендов одежды и обуви.
+Seedspost,seedspost.ru,Сельское хозяйство,ended,True,False,да,seedspost.ru,0,2021,2024,,,,,https://mindbox.ru/journal/cases/seedspost/,"Seedspost — интернет-магазин семян, саженцев и других товаров для садоводов. Основан в 2003 году."
+Spadream,,"Косметика, гигиена, интим",ended,True,False,,,0,2018,2025,,,,,https://mindbox.ru/journal/cases/spadream/,
+Spok.ua,,"Детские товары, материнство",ended,True,False,,,0,2016,2020,,,,,https://mindbox.ru/journal/cases/spok/,
+Sportfood,sportfood40.ru,Спорт и фитнес,ended,True,False,нет,,0,2017,2023,,,,,https://mindbox.ru/journal/cases/sportfood-otlozhennyj-spros/,Sportfood — федеральная сеть магазинов сертифицированного спортивного питания для осознанной здоровой жизни. Работает с 2009 года.
+Synergetic,synergetic.ru,"Мебель, товары для дома, бытовые услуги",ended,True,False,нет,,0,2021,2026,,,,,https://mindbox.ru/journal/experts/synergetic-ab-test/,Synergetic &mdash; российский производитель экологичных средств для дома на основе растительных компонентов.
+teachbase.ru,,Общее образование,ended,True,False,,,0,,2025,,,,,https://mindbox.ru/journal/cases/teachbase/,"Teachbase — платформа для корпоративного дистанционного обучения: курсов, тестов и вебинаров."
+Toptop.ru,,Одежда и обувь,ended,True,False,,,0,2019,2025,,,,,https://mindbox.ru/journal/cases/toptop-email/,"TopTop — магазин с собственными брендами женской одежды, обуви, аксессуаров и косметики: TOPTOP, TOPTOP Studio, Lera Nena, Lera Nena Unreal, Lera Nena Atelier parfums. Основан в 2015 году."
+Under Armour,,Спорт и фитнес,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/under-armour/,
+Veska,veska.shop,Смешанные товары и услуги,ended,True,False,нет,,0,2020,2023,,,,,https://mindbox.ru/journal/cases/veska/,"«Биомаркет VЁSKA» продает премиальные органические продукты, косметику и средства для дома, в том числе веганские, а также молочную фермерскую продукцию под собственной торговой маркой. Подавляющее большинство товаров прошло европейскую сертификацию. Работает с 2019 года."
+xfit.ru,,Спорт и фитнес,ended,True,False,,,0,2022,2026,,,,,https://mindbox.ru/journal/cases/xfit/,XFIT — фитнес-клубы двух форматов: полноформатные клубы с бассейном и «сухие» студии. А также инновационный формат XFIT Point — полностью автоматизированные клубы без персонала.
+Yourroom,yourroom.ru,"Мебель, товары для дома, бытовые услуги",ended,True,False,нет,,0,2015,2025,,,,,https://mindbox.ru/journal/cases/otzyv-yourroom/,«ВашаКомната.РФ» — интернет-магазин мебели в Москве.
+Youstore,youstore.one,Одежда и обувь,ended,True,False,нет,,0,2020,2025,,,,,https://mindbox.ru/journal/cases/you-personalization/,"YOU — бренд женской одежды из Санкт-Петербурга с собственным производством. Предлагает гардероб-конструктор, где все вещи сочетаются между собой. Основан в 2017 году."
+АВС-электро,,Техника и электроника,ended,True,False,,,0,2018,2025,,,,,https://mindbox.ru/journal/cases/avs-ehlektro/,
+Азбука мебели,,"Мебель, товары для дома, бытовые услуги",ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/azbuka-mebeli/,Сеть магазинов мебели на Дальнем Востоке.
+Аксон,akson.ru,"DIY, ремонт",ended,True,False,нет,,0,2019,2023,,,,,https://mindbox.ru/journal/cases/akson/,Одна из крупнейших DIY-сетей Центрального федерального округа с омниканальной системой продаж и высоким уровнем логистического сервиса.
+Акушерство,,"Детские товары, материнство",ended,True,False,,,0,2018,2025,,,,,https://mindbox.ru/journal/cases/akusherstvo/,Акушерство — интернет-магазин детских товаров с доставкой по всей России. 20 лет на рынке.
+Ароматный мир,,"Продукты питания, табак",ended,True,False,,,0,2017,2024,,,,,https://mindbox.ru/journal/cases/aromatnyj-mir-ab-testy/,"Одна из крупнейших российских сетей винных супермаркетов, работает с 1998 года. В онлайне представлена сайтом-витриной amwine.ru, где клиенты бронируют товар, а потом выкупают в офлайн-магазине."
+ВамСвет,,Техника и электроника,ended,True,False,,,0,2018,2026,,,,,https://mindbox.ru/journal/cases/vamsvet/,
+Ведьмино Счастье,,"Туризм, развлечения, кино, радио",ended,True,False,,,0,2021,2024,,,,,https://mindbox.ru/journal/cases/vedmino-schaste/,
+Галамарт,galamart.ru,Смешанные товары и услуги,ended,True,False,да,galamart.ru,0,2020,2024,,,,,https://mindbox.ru/journal/cases/galamart/,Галамарт &mdash; федеральная франчайзинговая розничная сеть магазинов у дома. Основана в 2009 году.
+Галерея косметики,,"Косметика, гигиена, интим",ended,True,False,,,0,,2026,,,,,https://mindbox.ru/journal/cases/galereya-kosmetiki/,"Галерея косметики — интернет-магазин и розничная сеть профессиональной косметики для B2B- и B2C-клиентов, а также несколько салонов красоты в Москве. Онлайн-продажи компания запустила в 2007 году."
+Дом Русской Косметики,,"Косметика, гигиена, интим",ended,True,False,,,0,2017,2023,,,,,https://mindbox.ru/journal/cases/dom-russkoy-kosmetiki/,
+Домовой,koshelek.app,"Мебель, товары для дома, бытовые услуги",ended,True,False,нет,,0,2020,2024,,,,,https://mindbox.ru/journal/cases/domovoj-koshelek/,"Домовой — сеть супермаркетов для интерьера, домашнего хозяйства и мелкого ремонта. Основана в 2006 году."
+Ешь Деревенское,esh-derevenskoe.ru,"Продукты питания, табак",ended,True,False,да,esh-derevenskoe.ru,0,2021,2025,,,,,https://mindbox.ru/journal/cases/esh-derevenskoe/,«Ешь Деревенское» — сервис доставки фермерских продуктов.
+ИпотекаЦентр,ipoteka.center,"Финансы, управление, страхование, юриспруденция",ended,True,False,нет,,0,,2025,,,,,https://mindbox.ru/journal/cases/ipoteka-centr/,"Ипотека.Центр — платформа, где риелторы оформляют ипотеку, покупку квартиры, страховку. Посредник между риелторами и банками, застройщиками, страховыми и оценочными компаниями."
+Легкомаркет,,"Мебель, товары для дома, бытовые услуги",ended,True,False,,,0,2016,2020,,,,,https://mindbox.ru/journal/cases/legkomarket/,
+Мир Вышивки,,"Туризм, развлечения, кино, радио",ended,True,False,,,0,2016,2024,,,,,https://mindbox.ru/journal/cases/mir-vyshivki/,
+Много лосося,,Общественное питание,ended,True,False,,,0,2022,2025,,,,,https://mindbox.ru/journal/cases/mnogolososya/,«Много лосося» — сеть доставки суши и роллов в 16 городах России. С 2021 года — часть X5 Retail Group.
+Ого!,ogo1.ru,Техника и электроника,ended,True,False,нет,,0,2020,2025,,,,,https://mindbox.ru/journal/cases/ogo/,ОГО!— интернет-магазин электроники и бытовой техники.
+Олант,olant-shop.ru,"Детские товары, материнство",ended,True,False,нет,,0,2015,2025,,,,,https://mindbox.ru/journal/cases/olant/,"«Олант» — интернет-магазин и сеть офлайн-магазинов в пяти городах России для будущих мам, новорожденных и детей до трех лет."
+Остров мечты,dreamisland.ru,"Туризм, развлечения, кино, радио",ended,True,False,нет,,0,2020,2026,,,,,https://mindbox.ru/journal/cases/ostrov-mechty/,"Остров Мечты объединяет крупнейший в Европе крытый парк развлечений с девятью тематическими зонами и 35 аттракционами, городской променад с магазинами и ресторанами, ландшафтный парк площадью 44 га и самый большой в Европе развлекательный центр. Открыт в феврале 2020 года."
+Перекрёсток.Впрок,vprok.ru,"Продукты питания, табак",ended,True,False,нет,,0,2019,2025,,,,,https://mindbox.ru/journal/cases/doklad-perekrestok-vprok-konf/,"крупнейшая сеть супермаркетов в России и онлайн-супермаркет, входящие в X5 Retail Group. Основана в 1999 году."
+Саксэс,,"DIY, ремонт",ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/sakses/,"Производитель и продавец товаров для строительства и отделки дома. Три направления бизнеса: окна, ворота и стройматериалы. Работает с 2000 года."
+Ташир-М,,Недвижимость,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/tashir-wifi/,"Группа компаний, которой принадлежат ТРЦ «РИО», «Райкин-плаза», Avenue и онлайновый торговый центр РИО Маркет. Крупнейший девелопер коммерческой недвижимости в России. Основан в 1999 году."
+Тинькофф Журнал,tinkoff.ru,"Туризм, развлечения, кино, радио",ended,True,False,нет,,0,2019,2026,,,,,https://mindbox.ru/journal/cases/t-j/,"Т—Ж — издание про деньги и жизнь, первое и самое охватное бренд-медиа в России."
+Фотострана,,"Туризм, развлечения, кино, радио",ended,True,False,,,0,,2026,,,,,https://mindbox.ru/journal/cases/fotostrana/,"Фотострана — проект FS Play, социально‐развлекательная сеть."
+Фран,,"Мебель, товары для дома, бытовые услуги",ended,True,False,,,0,2017,2023,,,,,https://mindbox.ru/journal/cases/fran-loyalty-program/,
+Школа Летово,,Общее образование,ended,True,False,,,0,2018,2023,,,,,https://mindbox.ru/journal/cases/shkola-letovo/,
+ЭПЛ,,Ювелирные товары,ended,True,False,,,0,2017,2023,,,,,https://mindbox.ru/journal/cases/epl/,
+ЯКласс,yaklass.ru,Общее образование,ended,True,False,нет,,0,2020,2026,,,,,https://mindbox.ru/journal/cases/yaklass-ab-tests/,"ЯКласс — цифровой образовательный ресурс для школ. Помогает учителю автоматизировать проверку знаний, используя 1,6 трлн готовых заданий школьной программы и 1500 видеоуроков. Резидент «Сколково»."
+Яркий фотомаркет,yarkiy.ru,Техника и электроника,ended,True,False,нет,,0,2016,2023,,,,,https://mindbox.ru/journal/cases/yarkij-fotomarket/,Яркий фотомаркет — сеть магазинов цифровой фототехники и фотоуслуг. Основана в 1995 году.
+stores-apple.com,stores-apple.com,,scanner,False,True,нет,,161,,,,2026-12-20T18:56:36.429Z,2026-12-20T19:07:22.598Z,"ekt.stores-apple.com, astrahan.stores-apple.com, brn.stores-apple.com, bryan.stores-apple.com, kal.stores-apple.com, khb.stores-apple.com, kzn.stores-apple.com, lip.stores-apple.com, pnz.stores-apple.com, sar.stores-apple.com, vgd.stores-apple.com, arh.stores-apple.com, iva.stores-apple.com, izh.stores-apple.com, kem.stores-apple.com, krasn.stores-apple.com, kur.stores-apple.com, msk.stores-apple.com, ryz.stores-apple.com, uud.stores-apple.com, bel.stores-apple.com, blagoveshchensk.stores-apple.com, chi.stores-apple.com, irk.stores-apple.com, kir.stores-apple.com, klg.stores-apple.com, krg.stores-apple.com, mgg.stores-apple.com, mur.stores-apple.com, nn.stores-apple.com, samara.stores-apple.com, sch.stores-apple.com, surgut.stores-apple.com, tlt.stores-apple.com, tula.stores-apple.com, tve.stores-apple.com, ufa.stores-apple.com, vla.stores-apple.com, vlg.stores-apple.com, yar.stores-apple.com, abk.stores-apple.com, ang.stores-apple.com, arm.stores-apple.com, bal.stores-apple.com, blg.stores-apple.com, blk.stores-apple.com, bra.stores-apple.com, chelyabinsk.stores-apple.com, chr.stores-apple.com, eng.stores-apple.com, khi.stores-apple.com, kor.stores-apple.com, krasnodar.stores-apple.com, kst.stores-apple.com, lyb.stores-apple.com, mytsh.stores-apple.com, nal.stores-apple.com, nch.stores-apple.com, nck.stores-apple.com, niz.stores-apple.com, nkz.stores-apple.com, nor.stores-apple.com, ntg.stores-apple.com, odc.stores-apple.com, ors.stores-apple.com, permsk.stores-apple.com, pod.stores-apple.com, prk.stores-apple.com, psk.stores-apple.com, ptk.stores-apple.com, ptr.stores-apple.com, rnd.stores-apple.com, ryb.stores-apple.com, sevastopol.stores-apple.com, sht.stores-apple.com, slt.stores-apple.com, smo.stores-apple.com, sok.stores-apple.com, tbv.stores-apple.com, tom.stores-apple.com, tyum.stores-apple.com, ulyn.stores-apple.com, usr.stores-apple.com, vkz.stores-apple.com, vlv.stores-apple.com, vng.stores-apple.com, vrn.stores-apple.com, yla.stores-apple.com",,Re:Premium Apple Store — магазин техники Apple и аксессуаров в Екатеринбурге. Интернет-магазин. Оригинальная продукция Apple с гарантией
+rbc.ru,rbc.ru,,scanner,False,True,нет,,78,,,,2026-11-29T05:59:50.517Z,2026-12-28T05:03:21.204Z,,,Последние новости дня в России и мире сегодня - свежие новости на РБК
+litres.ru,litres.ru,,scanner,False,True,да,litres.ru,53,,,,2026-12-01T15:09:46.183Z,2026-12-25T08:04:17.551Z,"biblio.litres.ru, pdabeelineuzall.litres.ru",,«Мертвая вода» Владислава Болотских читать онлайн бесплатно на русском языке без регистрации – Литрес
+travelata.ru,travelata.ru,,scanner,False,True,да,travelata.ru,43,,,,2026-11-28T18:30:35.041Z,2026-12-27T21:00:45.646Z,"mkb.travelata.ru, tbank.mobapp.travelata.ru, m.spasibosberbank.travelata.ru, hotel.ozonbank.travelata.ru, hotel.raiffeisen.travelata.ru, m.citi.travelata.ru, m.raiffeisen.travelata.ru, m.tour-tbank.mobapp.travelata.ru, spasibosberbank.travelata.ru, travel.yandex.travelata.ru",,Египет c 12.12.2026 | Банк МКБ
+alenka.ru,alenka.ru,,scanner,False,True,да,alenka.ru,20,,,,2026-11-29T08:12:23.684Z,2026-12-21T06:35:31.331Z,,,"«Алёнка» — интернет-магазин: купить сладости, конфеты и шоколад с доставкой по России"
+marathonbet.ru,marathonbet.ru,,scanner,False,True,нет,,19,,,,2026-12-07T00:26:54.908Z,2026-12-26T17:30:59.776Z,,,Букмекерская контора «Марафон» — онлайн ставки на спорт с самыми высокими коэффициентами. Заключить пари на спортивные события
+multivarka.pro,multivarka.pro,,scanner,False,True,да,multivarka.pro,19,,,,2026-11-28T12:00:14.881Z,2026-12-27T15:15:41.595Z,,,Официальный магазин REDMOND
+level.travel,level.travel,,scanner,False,True,да,level.travel,15,,,,2026-11-29T18:15:35.769Z,2026-12-27T21:00:18.653Z,,,"Level.Travel | Поиск туров по всем туроператорам онлайн, купить горящие туры с вылетом из России, подбор тура"
+rigla.ru,rigla.ru,,scanner,False,True,да,rigla.ru,11,,,,2026-11-29T04:07:15.598Z,2026-12-24T06:46:26.839Z,,,Интернет-аптека Ригла - заказать лекарства онлайн в Москве
+umschool.net,umschool.net,,scanner,False,True,нет,,9,,,,2026-12-03T06:37:25.824Z,2026-12-26T04:26:34.927Z,"parents.umschool.net, landing.umschool.net, nd.umschool.net",,Онлайн курсы подготовки к ЕГЭ и ОГЭ 2026/2027 в «Умскул»
+bankiros.ru,bankiros.ru,,scanner,False,True,нет,,8,,,,2026-12-03T06:41:10.727Z,2026-12-27T19:44:19.319Z,,,"Bankiros — кредиты, ипотека, вклады, вся информация о банках и продуктах в России"
+primefoods.ru,primefoods.ru,,scanner,False,True,нет,,8,,,,2026-12-18T18:06:38.989Z,2026-12-18T18:07:49.934Z,shop.primefoods.ru,,"Магазин стейков, мраморной говядины, купить мясо с доставкой по Москве и России | Официальный сайт Prime Foods"
+t2.ru,t2.ru,,scanner,False,True,нет,,8,,,,2026-12-01T11:24:15.182Z,2026-12-05T14:04:38.182Z,msk.t2.ru,,Оператор сотовой связи T2 - выгодная мобильная связь и интернет Москва и область
+letu.ru,letu.ru,,scanner,False,True,нет,,7,,,,2026-11-29T05:22:12.309Z,2026-12-26T15:32:56.388Z,,,ЛЭТУАЛЬ - интернет-магазин косметики и парфюмерии | Маркетплейс товаров для красоты и здоровья и многого другого
+netangels.ru,netangels.ru,,scanner,False,True,нет,,7,,,,2026-11-29T01:07:56.199Z,2026-12-28T07:08:06.674Z,,,VDS/VPS хостинг от NetAngels — надежные виртуальные серверы в России
+freedom-travel.kz,freedom-travel.kz,,scanner,False,True,нет,,6,,,,2026-12-02T10:15:31.763Z,2026-12-07T04:57:07.012Z,,,Авиабилеты - купить дешевые авиабилеты в Казахстане онлайн на Freedom Travel (aviata.kz)
+heroleague.ru,heroleague.ru,,scanner,False,True,да,heroleague.ru,6,,,,2026-12-19T01:05:57.123Z,2026-12-19T01:07:43.337Z,,,Лига Героев – Официальный сайт.
+komus.ru,komus.ru,,scanner,False,True,нет,,6,,,,2026-11-29T02:52:02.972Z,2026-12-26T15:24:30.212Z,,,Интернет-магазин товаров для дома и офиса Комус
+tsum.ru,tsum.ru,,scanner,False,True,нет,,6,,,,2026-12-04T02:34:45.492Z,2026-12-27T00:18:48.716Z,,,"Интернет-магазин ЦУМ: одежда, обувь и аксессуары премиум-класса от ведущих мировых брендов"
+tymy.io,tymy.io,,scanner,False,True,да,tymy.io,6,,,,2026-12-19T03:08:45.632Z,2026-12-19T03:10:17.139Z,alfa.tymy.io,,TYMY - платформа рекомендаций банковских и финансовых продуктов
+holodilnik.ru,holodilnik.ru,,scanner,False,True,нет,,5,,,,2026-12-07T15:51:04.552Z,2026-12-17T07:06:59.325Z,,,"Двухкамерный холодильник купить в Москве, цены в интернет магазине"
+kassir.ru,kassir.ru,,scanner,False,True,нет,,5,,,,2026-11-30T15:01:04.350Z,2026-12-23T01:10:40.698Z,"msk.kassir.ru, kzn.kassir.ru, spb.kassir.ru",,"Афиша Москвы 2026-2027. Куда сходить в Москве сегодня, завтра, выходные: купить билеты"
+mm.ru,mm.ru,,scanner,False,True,да,mm.ru,5,,,,2026-12-05T07:18:38.678Z,2026-12-28T05:08:36.412Z,,,Выгодные покупки
+pedigree.ru,pedigree.ru,,scanner,False,True,да,pedigree.ru,5,,,,2026-12-03T13:18:56.455Z,2026-12-19T08:01:27.223Z,,,Официальный сайт производителя кормов для собак | PEDIGREE®
+samoletplus.ru,samoletplus.ru,,scanner,False,True,нет,,5,,,,2026-11-30T05:08:03.477Z,2026-12-25T01:10:48.933Z,,,Недвижимость в Москве и Московской области – продажа и аренда квартир | Самолет Плюс
+threatpost.com,threatpost.com,,scanner,False,True,нет,,5,,,,2026-12-02T04:30:55.166Z,2026-12-26T21:05:53.038Z,,,Threatpost | The first stop for security news
+cdek.shopping,cdek.shopping,,scanner,False,True,да,cdek.shopping,4,,,,2026-12-03T03:42:20.877Z,2026-12-26T01:32:01.928Z,,,"CDEK.Shopping – платформа для заказа товаров из США, Европы и Азии"
+cloud.ru,cloud.ru,,scanner,False,True,нет,,4,,,,2026-12-14T11:38:26.841Z,2026-12-28T05:20:26.073Z,,,Cloud.ru — облачные сервисы и ИИ-технологии для бизнеса
+livelib.ru,livelib.ru,,scanner,False,True,нет,,4,,,,2026-11-29T06:07:19.704Z,2026-12-22T03:49:11.346Z,,,"LiveLib — сайт о книгах, социальная сеть читателей книг"
+megafon.ru,megafon.ru,,scanner,False,True,нет,,4,,,,2026-12-05T14:44:32.070Z,2026-12-19T03:34:14.598Z,moscow.megafon.ru,,"Официальный сайт МегаФона, Московский регион | Ведущий мобильный оператор России"
+minicam24.ru,minicam24.ru,,scanner,False,True,да,minicam24.ru,4,,,,2026-12-19T07:10:36.698Z,2026-12-19T07:12:00.618Z,,,
+modulbank.ru,modulbank.ru,,scanner,False,True,да,modulbank.ru,4,,,,2026-12-02T18:01:51.715Z,2026-12-19T09:58:40.881Z,,,Модульбанк — первый банк для предпринимателей: удобный онлайн-банк для ИП и малого бизнеса | modulbank.ru
+naturestable.ru,naturestable.ru,,scanner,False,True,да,naturestable.ru,4,,,,2026-12-17T05:52:56.896Z,2026-12-17T05:53:34.408Z,,,NATURE'S TABLE™ корма для кошек и собак — официальный сайт
+novofon.com,novofon.com,,scanner,False,True,нет,,4,,,,2026-11-29T03:20:43.992Z,2026-12-23T05:26:02.687Z,,,"Novofon — IP-телефония, облачная АТС, телефонные номера, коллтрекинг | IP телефония и виртуальная АТС для бизнеса"
+selectel.ru,selectel.ru,,scanner,False,True,да,selectel.ru,4,,,,2026-12-03T06:06:57.977Z,2026-12-22T01:04:33.469Z,,,"IT-инфраструктура для бизнеса от облачного провайдера Selectel, аренда IaaS и PaaS"
+softline.ru,softline.ru,,scanner,False,True,нет,,4,,,,2026-12-11T07:12:28.702Z,2026-12-21T06:26:18.667Z,,,"Софтлайн Решения - ИТ-решения для бизнеса: импортозамещение, кибербезопасность и облачные сервисы"
+uiscom.ru,uiscom.ru,,scanner,False,True,да,uiscom.ru,4,,,,2026-11-29T03:54:01.110Z,2026-12-22T01:37:37.779Z,,,Омниканальная система для управления коммуникациями - [ UIS ]
+askona.ru,askona.ru,,scanner,False,True,да,askona.ru,3,,,,2026-12-03T03:39:08.668Z,2026-12-26T01:28:24.514Z,,,"АСКОНА - Матрасы, диваны, кровати и другие товары для здорового сна в Москве. Официальный сайт ASKONA."
+bookmaker-ratings.ru,bookmaker-ratings.ru,,scanner,False,True,нет,,3,,,,2026-12-04T23:37:07.702Z,2026-12-17T04:16:47.686Z,,,"Рейтинг Букмекеров | 421 668 отзывов о букмекерах РФ и мира, ведущий портал о ставках на спорт онлайн"
+discoveryschool.ru,discoveryschool.ru,,scanner,False,True,нет,,3,,,,2026-12-19T04:48:10.824Z,2026-12-19T04:49:11.732Z,,,Сеть билингвальных детских садов и школ Discovery
+enco.ru,enco.ru,,scanner,False,True,нет,,3,,,,2026-12-13T11:02:48.321Z,2026-12-13T11:04:00.544Z,bering.enco.ru,,Беринг. Квартал на Камчатской
+faberlic.com,faberlic.com,,scanner,False,True,да,faberlic.com,3,,,,2026-12-07T03:43:46.995Z,2026-12-20T06:17:15.165Z,,,"Faberlic official website. information about products, how to find your Representative, news, help"
+infostart.ru,infostart.ru,,scanner,False,True,нет,,3,,,,2026-12-05T04:09:07.787Z,2026-12-28T01:59:22.521Z,,,Инфостарт — готовые решения на 1С
+liqresso.com,liqresso.com,,scanner,False,True,нет,,3,,,,2026-12-14T16:41:22.249Z,2026-12-17T09:10:03.866Z,ru.liqresso.com,,"LIQRESSO — Жидкость, созданная для XROS"
+livetex.ru,livetex.ru,,scanner,False,True,да,livetex.ru,3,,,,2026-11-29T12:28:19.798Z,2026-12-20T07:08:39.098Z,,,LiveTex – чат-платформа для работы с клиентами в любых цифровых каналах
+okko.tv,okko.tv,,scanner,False,True,да,okko.tv,3,,,,2026-12-19T07:04:00.265Z,2026-12-21T16:12:51.576Z,,,"Онлайн-кинотеатр Okko - фильмы, сериалы, мультфильмы, ТВ-каналы смотреть онлайн в хорошем качестве по подписке Прайм"
+randewoo.ru,randewoo.ru,,scanner,False,True,да,randewoo.ru,3,,,,2026-11-30T00:41:59.098Z,2026-12-22T07:21:58.497Z,,,Интернет магазин парфюмерии и косметики Randewoo - купить духи и косметику с доставкой по России
+re-store.ru,re-store.ru,,scanner,False,True,да,re-store.ru,3,,,,2026-12-01T03:15:48.481Z,2026-12-24T01:00:45.288Z,,,restore: — оригинальная техника Apple и других известных брендов
+sberdevices.ru,sberdevices.ru,,scanner,False,True,да,sberdevices.ru,3,,,,2026-11-28T14:33:28.381Z,2026-12-20T08:18:27.501Z,,,Официальный интернет-магазин умных устройств SberDevices — купить с доставкой и в рассрочку
+tefal.ru,tefal.ru,,scanner,False,True,да,tefal.ru,3,,,,2026-12-06T09:40:37.293Z,2026-12-27T14:32:50.665Z,,,Купить вертикальные пылесосы от 3899 руб. в официальном интернет-магазине Tefal (Тефаль)
+ticketland.ru,ticketland.ru,,scanner,False,True,да,ticketland.ru,3,,,,2026-12-01T02:18:14.795Z,2026-12-24T00:03:52.640Z,,,"Билеты без комиссии – кино, театр, шоу, концерт | Ticketland"
+togas.com,togas.com,,scanner,False,True,да,togas.com,3,,,,2026-12-20T07:25:48.749Z,2026-12-20T11:59:45.239Z,,,Togas | Official Online Boutique | Luxury Greek Bedding and Decor
+tutu.ru,tutu.ru,,scanner,False,True,нет,,3,,,,2026-12-15T12:32:14.553Z,2026-12-19T08:56:31.707Z,,,"Tutu.ru: Авиа, ЖД, билеты на автобус, отели, расписание электричек и туры онлайн. Стоимость железнодорожных билетов и расписание, цены на 2026 год, заказ ж/д билетов, авиабилетов, бронирование отелей"
+uralairlines.ru,uralairlines.ru,,scanner,False,True,нет,,3,,,,2026-12-05T06:35:27.319Z,2026-12-28T04:25:24.678Z,,,Авиабилеты авиакомпании Уральские авиалинии | Купить билет на самолет онлайн
+yclients.ru,yclients.ru,,scanner,False,True,нет,,3,,,,2026-12-10T11:42:52.096Z,2026-12-23T02:34:19.402Z,,,YCLIENTS — онлайн-запись и автоматизация | CRM-система для салонов красоты и других типов бизнеса
+585zolotoy.ru,585zolotoy.ru,,scanner,False,True,да,585zolotoy.ru,2,,,,2026-12-11T08:46:19.157Z,2026-12-21T10:12:09.820Z,,,Ювелирный магазин 585 Золотой — официальный сайт интернет-магазина ювелирных украшений — все изделия онлайн
+amediateka.ru,amediateka.ru,,scanner,False,True,да,amediateka.ru,2,,,,2026-12-04T09:43:33.834Z,2026-12-05T23:56:50.344Z,,,Сервис недоступен
+aptekiplus.ru,aptekiplus.ru,,scanner,False,True,да,aptekiplus.ru,2,,,,2026-12-08T01:30:40.259Z,2026-12-24T13:26:31.793Z,,,Интернет-аптека АптекиПлюс - заказ лекарств с доставкой в ближайшую аптеку
+asna.ru,asna.ru,,scanner,False,True,нет,,2,,,,2026-11-30T05:47:28.358Z,2026-12-23T03:29:22.593Z,,,"Интернет-аптека АСНА в Москве, поиск лекарств в аптеках, купить онлайн лекарственные препараты"
+bask.ws,bask.ws,,scanner,False,True,нет,,2,,,,2026-12-14T09:53:38.589Z,2026-12-19T16:13:26.511Z,"booking-eng.sila-vetra.bask.ws, booking.sila-vetra.bask.ws",,Wind Rises Booking
+bookvoed.ru,bookvoed.ru,,scanner,False,True,да,bookvoed.ru,2,,,,2026-11-30T13:55:52.050Z,2026-12-11T18:00:08.708Z,,,"Буквоед — книжный магазин в Санкт-Петербурге. Книги, канцелярия, подарки, еда и напитки"
+calzedonia.ru,calzedonia.ru,,scanner,False,True,нет,,2,,,,2026-12-05T08:30:47.885Z,2026-12-10T06:41:51.504Z,,,"Интернет-магазин Calzedonia | Женские колготки, легинсы, брюки и носки"
+cdek.ru,cdek.ru,,scanner,False,True,да,cdek.ru,2,,,,2026-12-01T03:08:49.697Z,2026-12-19T03:25:41.813Z,,,Отследить заказ | Курьерская служба СДЭК
+chitai-gorod.ru,chitai-gorod.ru,,scanner,False,True,да,chitai-gorod.ru,2,,,,2026-12-18T01:00:18.140Z,2026-12-25T05:32:38.983Z,,,"Читай-город — магазин интересных книг, подарков и канцелярии"
+conteshop.com,conteshop.com,,scanner,False,True,нет,,2,,,,2026-12-08T15:40:01.762Z,2026-12-08T15:42:30.338Z,,,"Official online-store Conte, Diwari and Conte Kids"
+genotek.ru,genotek.ru,,scanner,False,True,нет,,2,,,,2026-12-16T04:53:58.624Z,2026-12-21T12:15:06.160Z,feature-slot-booking.stage-health.genotek.ru,,Онлайн-врачи и медицинская помощь 24/7 — сервис Genotek Здоровье
+ispring.ru,ispring.ru,,scanner,False,True,да,ispring.ru,2,,,,2026-12-05T05:34:34.437Z,2026-12-25T12:22:56.373Z,,,Программы для онлайн-обучения iSpring
+kaspersky.com.tr,kaspersky.com.tr,,scanner,False,True,нет,,2,,,,2026-12-02T13:00:05.485Z,2026-12-14T10:35:32.581Z,,,Ev ve İşletmeler İçin Kaspersky Siber Güvenlik Çözümleri | Kaspersky
+litgorod.ru,litgorod.ru,,scanner,False,True,нет,,2,,,,2026-12-02T05:13:33.416Z,2026-12-21T01:26:31.004Z,,,Читать книги онлайн бесплатно без регистрации – ЛитГород
+litnet.com,litnet.com,,scanner,False,True,да,litnet.com,2,,,,2026-12-19T04:00:04.678Z,2026-12-20T19:04:50.432Z,,,"Читать книги онлайн бесплатно полностью, скачать в fb2, epub, mobi — «Литнет»"
+major-auto.ru,major-auto.ru,,scanner,False,True,да,major-auto.ru,2,,,,2026-11-28T23:29:31.478Z,2026-12-27T23:36:32.552Z,,,"Major Auto — официальный дилер автомобилей в Москве | Гарантии, скидки, лучшие цены в автосалонах Major"
+mann-ivanov-ferber.ru,mann-ivanov-ferber.ru,,scanner,False,True,нет,,2,,,,2026-12-07T16:10:11.029Z,2026-12-13T03:13:00.732Z,,,Издательство МИФ
+mckl.ru,mckl.ru,,scanner,False,True,нет,,2,,,,2026-12-08T07:16:39.450Z,2026-12-08T10:14:46.474Z,tn-vvw.mckl.ru,,Страница отписки от тематики
+merlion.com,merlion.com,,scanner,False,True,нет,,2,,,,2026-12-02T08:33:21.463Z,2026-12-25T06:17:30.657Z,,,MERLION
+mosbuild.com,mosbuild.com,,scanner,False,True,нет,,2,,,,2026-12-02T23:43:23.645Z,2026-12-25T06:32:16.266Z,,,MosBuild 2027 (Мосбилд) — строительная выставка в Москве
+mpstats.io,mpstats.io,,scanner,False,True,да,mpstats.io,2,,,,2026-12-02T04:50:14.465Z,2026-12-25T02:36:40.094Z,,,MPSTATS — платформа для продавцов на маркетплейсах
+muztorg.ru,muztorg.ru,,scanner,False,True,да,muztorg.ru,2,,,,2026-12-04T00:02:10.677Z,2026-12-26T06:44:22.176Z,,,"Музыкальные инструменты - купить в магазине Музторг с доставкой по Москве, Санкт-Петербургу и всей России: каталог музыкального оборудования, цены"
+novofon.ru,novofon.ru,,scanner,False,True,нет,,2,,,,2026-12-07T02:01:14.394Z,2026-12-17T03:34:15.416Z,sso.novofon.ru,,Вход в Личный кабинет
+okko.sport,okko.sport,,scanner,False,True,да,okko.sport,2,,,,2026-12-02T06:16:00.708Z,2026-12-25T04:01:04.987Z,,,"Okko Спорт - смотреть онлайн прямые трансляции и записи событий, обзоры и программы"
+rendez-vous.ru,rendez-vous.ru,,scanner,False,True,да,rendez-vous.ru,2,,,,2026-12-03T08:16:06.592Z,2026-12-26T06:03:32.270Z,,,Интернет-магазин обуви и одежды в Москве Rendez-Vous (Рандеву)
+rivegauche.ru,rivegauche.ru,,scanner,False,True,нет,,2,,,,2026-12-11T13:02:22.020Z,2026-12-27T08:00:49.148Z,,,РИВ ГОШ – Интернет-магазин косметики и парфюмерии известных брендов | Купить оригинальные товары с доставкой по Москве и России на официальном сайте
+rkeeper.ru,rkeeper.ru,,scanner,False,True,да,rkeeper.ru,2,,,,2026-12-05T06:55:30.046Z,2026-12-06T00:39:36.313Z,,,"R_keeper — автоматизация кафе, ресторанов, баров и любых заведений общепита"
+rubezh.ru,rubezh.ru,,scanner,False,True,да,rubezh.ru,2,,,,2026-12-23T11:02:10.031Z,2026-12-25T03:54:41.884Z,products.rubezh.ru,,Комплексные системы безопасности Рубеж: официальный сайт разработчика и производителя
+sbars.ru,sbars.ru,,scanner,False,True,нет,,2,,,,2026-12-02T13:57:31.152Z,2026-12-14T12:54:17.613Z,,,"Снежный барс — системный интегратор, поставщик IT-услуг, оборудования, решений, программ, заказов, ИТ-инфраструктуры под ключ для бизнеса и всех отраслей"
+skyeng.ru,skyeng.ru,,scanner,False,True,нет,,2,,,,2026-12-01T09:17:13.589Z,2026-12-13T03:08:48.393Z,,,Школа иностранных языков онлайн - изучение иностранных языков
+skysmart.ru,skysmart.ru,,scanner,False,True,нет,,2,,,,2026-12-03T07:32:12.378Z,2026-12-26T05:20:46.377Z,,,Онлайн-школа с репетиторами для учёбы без лишнего стресса
+stolplit.ru,stolplit.ru,,scanner,False,True,нет,,2,,,,2026-12-18T09:32:27.230Z,2026-12-22T03:37:51.692Z,,,Гипермаркет мебели в Москве по низкой цене: интернет-магазин мебели для дома и офиса - СТОЛПЛИТ
+sunlight.net,sunlight.net,,scanner,False,True,да,sunlight.net,2,,,,2026-11-30T23:56:24.533Z,2026-12-23T06:50:41.869Z,,,"Ювелирный интернет-магазин SUNLIGHT — купить ювелирные изделия на официальном сайте Санлайт в каталоге с ценами, фото — продажа ювелирных украшений онлайн в Москве"
+12storeez.com,12storeez.com,,scanner,False,True,нет,,1,,,,2026-12-13T01:03:02.539Z,2026-12-13T01:03:02.539Z,,,12 STOREEZ — Интернет-магазин одежды и аксессуаров для женщин и мужчин
+12storeez.kz,12storeez.kz,,scanner,False,True,нет,,1,,,,2026-12-07T06:02:45.881Z,2026-12-07T06:02:45.881Z,,,Интернет-магазин одежды и аксессуаров для женщин и мужчин - 12 STOREEZ
+a24.biz,a24.biz,,scanner,False,True,нет,,1,,,,2026-12-18T07:32:15.307Z,2026-12-18T07:32:15.307Z,,,Личный кабинет Автор24. Войти
+amberica.store,amberica.store,,scanner,False,True,нет,,1,,,,2026-12-22T08:24:16.806Z,2026-12-22T08:24:16.806Z,order.amberica.store,,Главная
+aquaphor.ru,aquaphor.ru,,scanner,False,True,нет,,1,,,,2026-12-20T17:09:06.615Z,2026-12-20T17:09:06.615Z,msk.shop.aquaphor.ru,,Сменный модуль B150 ЭКО — купить в магазине АКВАФОР в Москве
+avobank.uz,avobank.uz,,scanner,False,True,нет,,1,,,,2026-12-08T22:44:26.507Z,2026-12-08T22:44:26.507Z,,,AVO bank onlayn banki: Oʻzbekistondagi rasmiy sayt
+avtocod.ru,avtocod.ru,,scanner,False,True,да,avtocod.ru,1,,,,2026-12-12T07:45:37.276Z,2026-12-12T07:45:37.276Z,,,Автокод — проверка авто по вин коду и гос номеру онлайн: отчёт об истории за 2 минуты
+avtor24.ru,avtor24.ru,,scanner,False,True,да,avtor24.ru,1,,,,2026-12-16T12:23:38.707Z,2026-12-16T12:23:38.707Z,,,"Помощь студентам в учебе — курсовые, контрольные и другие работы | Автор24"
+bask.ru,bask.ru,,scanner,False,True,да,bask.ru,1,,,,2026-12-26T08:11:16.932Z,2026-12-26T08:11:16.932Z,,,"БАСК - производитель одежды и снаряжения для путешествий, активного отдыха и города"
+befree.ru,befree.ru,,scanner,False,True,да,befree.ru,1,,,,2026-12-08T15:42:35.857Z,2026-12-08T15:42:35.857Z,,,"Befree – официальный сайт интернет-магазина одежды, обуви и аксессуаров"
+bistrodengi.ru,bistrodengi.ru,,scanner,False,True,да,bistrodengi.ru,1,,,,2026-12-13T08:05:28.900Z,2026-12-13T08:05:28.900Z,,,Займы быстрые онлайн - Взять срочно деньги онлайн через интернет в МФК Быстроденьги (ООО)
+budzdorov.ru,budzdorov.ru,,scanner,False,True,да,budzdorov.ru,1,,,,2026-12-12T02:37:48.291Z,2026-12-12T02:37:48.291Z,,,Аптека Будь Здоров – забронировать лекарства в аптеке и забрать самовывозом по низкой цене в Красноярск
+cdek.kz,cdek.kz,,scanner,False,True,нет,,1,,,,2026-12-02T13:54:19.449Z,2026-12-02T13:54:19.449Z,global.cdek.kz,,CDEK forward
+co.kr,co.kr,,scanner,False,True,нет,,1,,,,2026-12-21T18:03:41.150Z,2026-12-21T18:03:41.150Z,kaspersky.co.kr,,가정용 및 기업용 Kaspersky Cyber Security Solution | 카스퍼스키 공식 홈페이지
+co.za,co.za,,scanner,False,True,нет,,1,,,,2026-12-04T07:07:58.783Z,2026-12-04T07:07:58.783Z,kaspersky.co.za,,CVE-2025-33053: RCE in WebDAV | Kaspersky official blog
+comfortzoneskin.ru,comfortzoneskin.ru,,scanner,False,True,нет,,1,,,,2026-12-16T04:07:57.301Z,2026-12-16T04:07:57.301Z,,,Comfort Zone — профессиональная косметика из Италии для лица и тела
+confaelshop.ru,confaelshop.ru,,scanner,False,True,да,confaelshop.ru,1,,,,2026-11-30T03:36:23.254Z,2026-11-30T03:36:23.254Z,,,Конфаэль | Фирменный интернет-магазин шоколадных подарков в Москве
+crmgroup.ru,crmgroup.ru,,scanner,False,True,да,crmgroup.ru,1,,,,2026-12-22T02:54:45.816Z,2026-12-22T02:54:45.816Z,,,Агентство CRM-маркетинга: рост повторных продаж и LTV | CRM Group
+divno.me,divno.me,,scanner,False,True,нет,,1,,,,2026-12-15T00:16:42.175Z,2026-12-15T00:16:42.175Z,,,Divno - эксперт в премиальной одежде до 64 размера
+domashniy.ru,domashniy.ru,,scanner,False,True,да,domashniy.ru,1,,,,2026-12-05T07:28:06.873Z,2026-12-05T07:28:06.873Z,,,Портал Домашний – официальный сайт телеканала
+esetnod32.ru,esetnod32.ru,,scanner,False,True,нет,,1,,,,2026-12-25T12:52:18.006Z,2026-12-25T12:52:18.006Z,,,Официальный сайт антивируса ESET NOD32
+evalar.ru,evalar.ru,,scanner,False,True,нет,,1,,,,2026-12-14T08:25:40.496Z,2026-12-14T08:25:40.496Z,shop.evalar.ru,,Продукция Эвалар - цены и инструкции по применению витаминов и БАД в официальном интернет-магазине
+gezatone.ru,gezatone.ru,,scanner,False,True,нет,,1,,,,2026-12-23T18:12:57.583Z,2026-12-23T18:12:57.583Z,gar.gezatone.ru,,Страница регистрации гарантийного талона Gezatone
+greeklegend.ru,greeklegend.ru,,scanner,False,True,нет,,1,,,,2026-12-06T21:43:43.147Z,2026-12-06T21:43:43.147Z,,,Greek Legend – фермерское оливковое масло из Греции: живой вкус и польза
+hawk.ru,hawk.ru,,scanner,False,True,нет,,1,,,,2026-12-21T04:02:10.927Z,2026-12-21T04:02:10.927Z,tickets.hawk.ru,,Билеты ХК Авангард - официальный сайт
+hobbyworld.ru,hobbyworld.ru,,scanner,False,True,да,hobbyworld.ru,1,,,,2026-12-17T04:53:57.894Z,2026-12-17T04:53:57.894Z,,,Купить настольную игру | Заказать настольные игры в Москве с доставкой по всей России — интернет-магазин HobbyWorld
+infosecurity-forum.ru,infosecurity-forum.ru,,scanner,False,True,нет,,1,,,,2026-12-22T18:05:46.634Z,2026-12-22T18:05:46.634Z,,,CISO FORUM 2027
+infourok.ru,infourok.ru,,scanner,False,True,да,infourok.ru,1,,,,2026-12-23T07:19:15.676Z,2026-12-23T07:19:15.676Z,,,"Официальный сайт ООО «Инфоурок» - курсы, тесты, видеолекции, материалы для учителей"
+invitro.ru,invitro.ru,,scanner,False,True,нет,,1,,,,2026-12-23T05:10:16.307Z,2026-12-23T05:10:16.307Z,,,Медицинская компания ИНВИТРО. Клинико-диагностические лаборатории
+jetour-avilon.ru,jetour-avilon.ru,,scanner,False,True,нет,,1,,,,2026-12-09T01:15:04.522Z,2026-12-09T01:15:04.522Z,promo.jetour-avilon.ru,,Авилон - дилер автомобилей Jetour в Москве
+karatov.ru,karatov.ru,,scanner,False,True,нет,,1,,,,2026-12-06T14:05:34.570Z,2026-12-06T14:05:34.570Z,,,Интернет-магазин ювелирных украшений сети салонов KARATOV
+kaspersky.nl,kaspersky.nl,,scanner,False,True,нет,,1,,,,2026-12-22T20:20:54.752Z,2026-12-22T20:20:54.752Z,www35.kaspersky.nl,,Kaspersky Cyber Security Solutions for Home and Business | Kaspersky
+kixbox.ru,kixbox.ru,,scanner,False,True,нет,,1,,,,2026-12-21T02:17:30.636Z,2026-12-21T02:17:30.636Z,,,KIXBOX — интернет-магазин модной одежды и обуви
+kuvalda.ru,kuvalda.ru,,scanner,False,True,да,kuvalda.ru,1,,,,2026-12-02T08:28:42.429Z,2026-12-02T08:28:42.429Z,,,"Интернет-магазин Кувалда.ру — электроинструмент, строительное и сварочное оборудование, компрессоры, бензиновые и дизельные генераторы, садовая техника"
+likezaim67.ru,likezaim67.ru,,scanner,False,True,да,likezaim67.ru,1,,,,2026-12-04T04:11:07.444Z,2026-12-04T04:11:07.444Z,,,Быстрые займы - Likezaim
+ln-family.ae,ln-family.ae,,scanner,False,True,нет,,1,,,,2026-12-13T08:18:06.464Z,2026-12-13T08:18:06.464Z,,,LN FAMILY – Evening & Occasion Dresses | The Dubai Mall
+luding.ru,luding.ru,,scanner,False,True,нет,,1,,,,2026-12-11T02:14:19.999Z,2026-12-11T02:14:19.999Z,,,"Магазин вина в Москве, выбрать качественное вино и алкоголь через интернет"
+maximum-auto.ru,maximum-auto.ru,,scanner,False,True,нет,,1,,,,2026-12-12T04:17:54.744Z,2026-12-12T04:17:54.744Z,credit.maximum-auto.ru,,Максимум в Санкт-Петербурге
+mitsubishi-maximum.ru,mitsubishi-maximum.ru,,scanner,False,True,да,mitsubishi-maximum.ru,1,,,,2026-12-04T04:24:59.918Z,2026-12-04T04:24:59.918Z,,,"Сервис Митсубиси в СПб, автосервис Мицубиси (Mitsubishi) в Санкт-Петербурге"
+mobicredit.ru,mobicredit.ru,,scanner,False,True,нет,,1,,,,2026-12-22T18:10:12.235Z,2026-12-22T18:10:12.235Z,,,Онлайн займы на карту от 0% | Mobicredit - сервис онлайн займов
+myoffice.ru,myoffice.ru,,scanner,False,True,нет,,1,,,,2026-12-14T17:33:18.830Z,2026-12-14T17:33:18.830Z,,,МойОфис для корпораций | Безопасные офисные программы для общения и совместной работы с документами
+netprint.ru,netprint.ru,,scanner,False,True,да,netprint.ru,1,,,,2026-12-07T08:27:00.063Z,2026-12-07T08:27:00.063Z,,,"Заказ фотокниг❤️, фотографий👍 с доставкой✅ в национальном сервисе цифровой фотопечати netPrint - Москва"
+nizhpharm.ru,nizhpharm.ru,,scanner,False,True,да,nizhpharm.ru,1,,,,2026-12-09T18:59:11.564Z,2026-12-09T18:59:11.564Z,,,Группа компаний «НИЖФАРМ» - официальный сайт
+nonton.ru,nonton.ru,,scanner,False,True,да,nonton.ru,1,,,,2026-12-06T06:19:35.470Z,2026-12-06T06:19:35.470Z,,,"Интернет-магазин мебели «НОНТОН»: купить недорогую мебель в Санкт-Петербурге, цены в каталоге"
+novikovspace.com,novikovspace.com,,scanner,False,True,нет,,1,,,,2026-12-19T12:34:55.300Z,2026-12-19T12:34:55.300Z,,,"Кулинарная школа: курсы, мастер-классы и мероприятия | Novikov School"
+ntravel.su,ntravel.su,,scanner,False,True,нет,,1,,,,2026-12-16T11:27:54.396Z,2026-12-16T11:27:54.396Z,,,N TRAVEL
+online-express.ru,online-express.ru,,scanner,False,True,нет,,1,,,,2026-12-03T03:17:55.775Z,2026-12-03T03:17:55.775Z,,,Online Express - единая система бронирования
+onlinetours.ru,onlinetours.ru,,scanner,False,True,да,onlinetours.ru,1,,,,2026-12-09T07:24:13.571Z,2026-12-09T07:24:13.571Z,,,Onlinetours: поиск туров онлайн — подбор и покупка туров
+ortholike.ru,ortholike.ru,,scanner,False,True,нет,,1,,,,2026-12-21T01:27:29.558Z,2026-12-21T01:27:29.558Z,,,Ортодонтическая клиника OrthoLike в Москве
+oskelly.ru,oskelly.ru,,scanner,False,True,да,oskelly.ru,1,,,,2026-12-11T07:14:32.193Z,2026-12-11T07:14:32.193Z,,,OSKELLY - Мультисервисная платформа по управлению гардеробом
+petstory.ru,petstory.ru,,scanner,False,True,да,petstory.ru,1,,,,2026-12-09T18:03:03.912Z,2026-12-09T18:03:03.912Z,,,"Petstory - Все о здоровье, заботе и уходе за вашим питомцем"
+pfc-cska.com,pfc-cska.com,,scanner,False,True,нет,,1,,,,2026-12-19T00:01:52.082Z,2026-12-19T00:01:52.082Z,,,ПФК ЦСКА - официальный сайт
+pm.ru,pm.ru,,scanner,False,True,да,pm.ru,1,,,,2026-12-17T00:56:45.896Z,2026-12-17T00:56:45.896Z,,,"Правила мебели (Первый Мебельный) в Москве - гипермаркет мебели и товаров для дома, мебельный интернет-магазин"
+pn.ru,pn.ru,,scanner,False,True,нет,,1,,,,2026-12-14T00:11:22.382Z,2026-12-14T00:11:22.382Z,,,Петербургская Недвижимость — официальный сайт агентства
+podari-zhizn.ru,podari-zhizn.ru,,scanner,False,True,да,podari-zhizn.ru,1,,,,2026-12-08T12:47:23.648Z,2026-12-08T12:47:23.648Z,,,Благотворительный фонд «Подари жизнь»
+post-post-scriptum.com,post-post-scriptum.com,,scanner,False,True,нет,,1,,,,2026-12-27T03:33:17.937Z,2026-12-27T03:33:17.937Z,,,p.p.s. - official online store
+priem.menu,priem.menu,,scanner,False,True,нет,,1,,,,2026-12-10T11:22:00.610Z,2026-12-10T11:22:00.610Z,,,ПриЕм! — Вкусная готовая еда на каждый день
+propostuplenie.ru,propostuplenie.ru,,scanner,False,True,да,propostuplenie.ru,1,,,,2026-12-08T18:36:07.743Z,2026-12-08T18:36:07.743Z,,,Навигатор поступления - образовательная выставка 2026 для поступающих в ВУЗы и колледжи
+quke.ru,quke.ru,,scanner,False,True,да,quke.ru,1,,,,2026-12-10T04:07:35.779Z,2026-12-10T04:07:35.779Z,,,"Quke.ru интернет-магазин смартфонов, планшетов, электроники и цифровой техники, низкие цены, большой каталог. - Москва"
+r-ulybka.ru,r-ulybka.ru,,scanner,False,True,нет,,1,,,,2026-12-08T02:20:47.425Z,2026-12-08T02:20:47.425Z,,,"""Улыбка радуги"" - сеть магазинов косметики и товаров для дома"
+rolf.ru,rolf.ru,,scanner,False,True,да,rolf.ru,1,,,,2026-12-13T05:49:09.848Z,2026-12-13T05:49:09.848Z,,,РОЛЬФ - крупнейший автомобильный дилер России
+royalcanin.ru,royalcanin.ru,,scanner,False,True,да,royalcanin.ru,1,,,,2026-12-09T10:05:37.136Z,2026-12-09T10:05:37.136Z,,,Официальный сайт бренда кормов для кошек и собак | Royal Canin
+ru.com,ru.com,,scanner,False,True,нет,,1,,,,2026-12-07T12:16:52.238Z,2026-12-07T12:16:52.238Z,cacharel.ru.com,,"Интернет-магазин Cacharel – брендовая одежда, обувь и аксессуары"
+securelist.ru,securelist.ru,,scanner,False,True,нет,,1,,,,2026-12-15T17:41:33.646Z,2026-12-15T17:41:33.646Z,,,Securelist | Аналитика и отчеты о киберугрозах “Лаборатории Касперского”
+shoppinglive.ru,shoppinglive.ru,,scanner,False,True,нет,,1,,,,2026-12-19T05:23:50.234Z,2026-12-19T05:23:50.234Z,,,
+sk-wagner.ru,sk-wagner.ru,,scanner,False,True,нет,,1,,,,2026-12-24T15:40:12.085Z,2026-12-24T15:40:12.085Z,service.sk-wagner.ru,,"Официальные сервисные центры ŠKODA ВАГНЕР Пулково, ВАГНЕР Лахта и ВАГНЕР Таллинский | ŠKODA"
+skyeng.tech,skyeng.tech,,scanner,False,True,нет,,1,,,,2026-12-09T00:48:55.220Z,2026-12-09T00:48:55.220Z,,,Современные технологии для онлайн — образования
+sslip.io,sslip.io,,scanner,False,True,нет,,1,,,,2026-12-24T03:35:47.439Z,2026-12-24T03:35:47.439Z,service-sk-wagner-tech-wagner-ru.95-164-91-149.sslip.io,,"Официальные сервисные центры ŠKODA ВАГНЕР Пулково, ВАГНЕР Лахта и ВАГНЕР Таллинский | ŠKODA"
+standoff365.com,standoff365.com,,scanner,False,True,нет,,1,,,,2026-11-30T03:33:13.910Z,2026-11-30T03:33:13.910Z,,,Standoff 365
+streamerce.live,streamerce.live,,scanner,False,True,нет,,1,,,,2026-12-24T11:12:38.060Z,2026-12-24T11:12:38.060Z,restore.streamerce.live,,Live
+street-beat.ru,street-beat.ru,,scanner,False,True,да,street-beat.ru,1,,,,2026-12-11T04:19:24.275Z,2026-12-11T04:19:24.275Z,,,Сеть фирменных магазинов кроссовок и кед Street Beat
+synchronize.ru,synchronize.ru,,scanner,False,True,да,synchronize.ru,1,,,,2026-11-29T08:47:39.414Z,2026-11-29T08:47:39.414Z,app.synchronize.ru,,Синхронизация
+tanukifamily.uz,tanukifamily.uz,,scanner,False,True,нет,,1,,,,2026-12-22T05:17:03.028Z,2026-12-22T05:17:03.028Z,,,Доставка еды в Ташкенте от TanukiFamily — Узбекистан
+tektorg.ru,tektorg.ru,,scanner,False,True,да,tektorg.ru,1,,,,2026-12-21T14:21:48.616Z,2026-12-21T14:21:48.616Z,,,"ЭТП ТЭК-Торг - электронная торговая площадка для участия в закупках, тендерах и аукционах"
+tourprom.ru,tourprom.ru,,scanner,False,True,нет,,1,,,,2026-12-16T11:14:55.995Z,2026-12-16T11:14:55.995Z,,,Туры онлайн | ТУРПРОМ
+trenduplive.ru,trenduplive.ru,,scanner,False,True,нет,,1,,,,2026-11-30T18:36:16.906Z,2026-11-30T18:36:16.906Z,,,Вторая зарплата на бирже
+unitiki.com,unitiki.com,,scanner,False,True,нет,,1,,,,2026-12-13T00:40:13.677Z,2026-12-13T00:40:13.677Z,,,"Купить билет на автобус: цена билета, расписание автобусов."
+vitamin.tools,vitamin.tools,,scanner,False,True,нет,,1,,,,2026-12-12T21:55:10.634Z,2026-12-12T21:55:10.634Z,,,Рекламная система Vitamin.tools – вход в личный кабинет
+volks-wagner.ru,volks-wagner.ru,,scanner,False,True,нет,,1,,,,2026-12-24T15:40:28.098Z,2026-12-24T15:40:28.098Z,service.volks-wagner.ru,,Официальные сервисные центры ВАГНЕР Volkswagen
+volkswagen-petersburg.ru,volkswagen-petersburg.ru,,scanner,False,True,нет,,1,,,,2026-12-21T10:54:21.274Z,2026-12-21T10:54:21.274Z,,,Купить новый Volkswagen в СПб — официальный дилер VW
+windrises.com,windrises.com,,scanner,False,True,нет,,1,,,,2026-12-20T03:45:51.009Z,2026-12-20T03:45:51.009Z,booking.windrises.com,,
+winelab.ru,winelab.ru,,scanner,False,True,нет,,1,,,,2026-12-12T00:56:01.847Z,2026-12-12T00:56:01.847Z,,,"Интернет магазин алкоголя, купить алкоголь в супермаркете напитков &#127863;"
+winestate.ru,winestate.ru,,scanner,False,True,да,winestate.ru,1,,,,2026-12-08T16:56:59.516Z,2026-12-08T16:56:59.516Z,spb.winestate.ru,,WineEvents WineState - новые форматы бизнес мероприятий.
+xplanet.ru,xplanet.ru,,scanner,False,True,нет,,1,,,,2026-12-16T07:15:09.987Z,2026-12-16T07:15:09.987Z,,,xPLANET — цифровая платформа для транспортной логистики
+yasno.live,yasno.live,,scanner,False,True,нет,,1,,,,2026-12-16T06:51:36.026Z,2026-12-16T06:51:36.026Z,,,Психологи онлайн на Ясно — сервис подбора и консультаций с психологом или психотерапевтом – Ясно
+youdo.com,youdo.com,,scanner,False,True,нет,,1,,,,2026-12-04T07:03:45.416Z,2026-12-04T07:03:45.416Z,,,YouDo (Юду) – сервис поиска надежных специалистов для выполнения бытовых и фриланс заданий
+yvonthelabel.com,yvonthelabel.com,,scanner,False,True,нет,,1,,,,2026-12-13T00:35:09.401Z,2026-12-13T00:35:09.401Z,,,YVON | Premium brand of dresses to the highest quality

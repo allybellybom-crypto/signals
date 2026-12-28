@@ -31,6 +31,7 @@ sys.path.insert(0, str(ROOT))
 import analytics
 import companies
 import lmcraft
+import mindbox
 
 
 def registry_key(name):
@@ -124,7 +125,7 @@ def check_artifacts(reports, watch, second=None):
 
 # ---------------------------------------------------------------- shell
 
-NAV_GROUP = {"second-look": "companies", "watch": "analytics", "sources": "archive"}
+NAV_GROUP = {"second-look": "companies", "watch": "analytics", "mindbox": "analytics", "sources": "archive"}
 
 
 def nav(up, active, wcount):
@@ -144,9 +145,10 @@ def subnav(up, active, wcount):
     if active in ("companies", "second-look"):
         links = [("companies.html", "Справочник", "companies"),
                  ("second-look.html", "Второй заход", "second-look")]
-    elif active in ("analytics", "watch"):
+    elif active in ("analytics", "watch", "mindbox"):
         links = [("analytics.html", "Рынок", "analytics"),
-                 ("watch.html", "За кем следить", "watch")]
+                 ("watch.html", "За кем следить", "watch"),
+                 ("mindbox.html", "База Mindbox", "mindbox")]
     elif active in ("archive", "sources"):
         links = [("archive.html", "Архив", "archive"),
                  ("sources.html", "Источники", "sources")]
@@ -918,6 +920,11 @@ def main():
             page("", "analytics", wcount, "Рынок", analytics.body(radar, "", lmradar),
                  "Журнал сигналов и справочник компаний: сейчас, в динамике и отдельный контур LMCraft."),
             encoding="utf-8")
+        if (ROOT / "data" / "mindbox.json").exists():
+            (ROOT / "mindbox.html").write_text(
+                page("", "mindbox", wcount, "База Mindbox", mindbox.body(""),
+                     "Справочник установленной базы Mindbox: витрина клиентов, сканер urlscan и SPF."),
+                encoding="utf-8")
         (ROOT / "companies.html").write_text(
             page("", "companies", wcount, "Компании", companies.body(radar, ""),
                  "Единый справочник компаний, история сигналов и контакты."),
