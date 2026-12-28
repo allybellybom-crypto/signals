@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 10:15",
- "as_of": "2026-12-25",
+ "updated": "2026-12-28 10:21",
+ "as_of": "2026-12-28",
  "period_start": "2026-10-06",
  "period_end": "2026-12-28",
  "note": "Журнал событий и справочник компаний. События из отчётов, списка наблюдения, второго захода и ежедневной ленты.",
@@ -11,9 +11,9 @@
    "short": "Найм",
    "color": "#1d5c4a",
    "description": "Открытые вакансии CRM, CDP, лояльности, маркетинга и аналитики. Компания выделяет бюджет и строит команду.",
-   "count": 61,
-   "companies": 59,
-   "total": 81
+   "count": 63,
+   "companies": 61,
+   "total": 89
   },
   {
    "id": "business",
@@ -21,9 +21,9 @@
    "short": "Рост",
    "color": "#5a6b2f",
    "description": "Ребрендинг, запуск направлений, новые рынки и регионы, сделки, инвестиции, рост сети и ассортимента.",
-   "count": 50,
-   "companies": 49,
-   "total": 66
+   "count": 53,
+   "companies": 52,
+   "total": 75
   },
   {
    "id": "readiness",
@@ -31,9 +31,9 @@
    "short": "Готовность",
    "color": "#2f6f62",
    "description": "Повторные покупки, удержание, отток, единый профиль, сегментация, качество данных и работа с базой.",
-   "count": 36,
-   "companies": 36,
-   "total": 45
+   "count": 39,
+   "companies": 39,
+   "total": 50
   },
   {
    "id": "product",
@@ -41,9 +41,9 @@
    "short": "Продукт",
    "color": "#1f5f8b",
    "description": "Новые приложения, личные кабинеты, чат-боты, каналы коммуникаций, персонализация и рекомендации.",
-   "count": 21,
-   "companies": 20,
-   "total": 32
+   "count": 26,
+   "companies": 25,
+   "total": 38
   },
   {
    "id": "competitor",
@@ -51,19 +51,9 @@
    "short": "Конкуренты",
    "color": "#8b3a2f",
    "description": "Компании, у которых подтвержден или упоминается стек конкурента, а также кейсы, спикеры и вакансии с названием платформы.",
-   "count": 21,
-   "companies": 21,
-   "total": 32
-  },
-  {
-   "id": "cases",
-   "label": "Кейсы и внедрения",
-   "short": "Кейсы",
-   "color": "#80602f",
-   "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
-   "count": 21,
-   "companies": 21,
-   "total": 24
+   "count": 20,
+   "companies": 20,
+   "total": 36
   },
   {
    "id": "loyalty",
@@ -71,19 +61,19 @@
    "short": "Лояльность",
    "color": "#b06a1f",
    "description": "Программы лояльности, баллы, кешбэк, кобренд, уровни, подписка и изменения в механиках.",
-   "count": 17,
-   "companies": 17,
-   "total": 23
+   "count": 20,
+   "companies": 20,
+   "total": 27
   },
   {
-   "id": "people",
-   "label": "Кадровые изменения",
-   "short": "Люди",
-   "color": "#7a4b8f",
-   "description": "Назначения, переходы и уходы директоров по маркетингу, CRM, электронной коммерции и клиентскому опыту.",
-   "count": 5,
-   "companies": 5,
-   "total": 10
+   "id": "cases",
+   "label": "Кейсы и внедрения",
+   "short": "Кейсы",
+   "color": "#80602f",
+   "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
+   "count": 19,
+   "companies": 18,
+   "total": 26
   },
   {
    "id": "pain",
@@ -106,14 +96,24 @@
    "total": 6
   },
   {
+   "id": "people",
+   "label": "Кадровые изменения",
+   "short": "Люди",
+   "color": "#7a4b8f",
+   "description": "Назначения, переходы и уходы директоров по маркетингу, CRM, электронной коммерции и клиентскому опыту.",
+   "count": 3,
+   "companies": 3,
+   "total": 12
+  },
+  {
    "id": "speakers",
    "label": "Спикеры и выступления",
    "short": "Спикеры",
    "color": "#2f7f7a",
    "description": "Люди, которые выступают на конференциях, форумах, вебинарах и в подкастах по CRM, клиентскому маркетингу и электронной коммерции.",
-   "count": 2,
-   "companies": 2,
-   "total": 4
+   "count": 3,
+   "companies": 3,
+   "total": 5
   },
   {
    "id": "market",
@@ -155,40 +155,44 @@
   "other": "#8a857a"
  },
  "totals": {
-  "companies": 123,
-  "companies_all": 142,
-  "events": 204,
-  "active_events": 141,
-  "events_14d": 100,
-  "events_7d": 49,
-  "hot": 6,
-  "hiring": 61,
-  "loyalty": 25,
-  "competitor_clients": 9,
-  "people": 10,
-  "reports": 14,
-  "addressees": 107,
-  "excluded": 74
+  "companies": 136,
+  "companies_all": 154,
+  "events": 227,
+  "active_events": 157,
+  "events_14d": 101,
+  "events_7d": 53,
+  "hot": 7,
+  "hiring": 63,
+  "loyalty": 29,
+  "competitor_clients": 11,
+  "people": 12,
+  "reports": 15,
+  "addressees": 117,
+  "excluded": 81
  },
  "hot": [
   {
    "company": "Магнит",
    "key": "магнит",
    "status": "в отчёте",
-   "signal_count": 3,
+   "signal_count": 4,
    "lead_count": 1,
-   "excluded_count": 2,
-   "watch_count": 0,
-   "hot_score": 27,
-   "last_date": "2026-12-25",
+   "excluded_count": 3,
+   "watch_count": 1,
+   "hot_score": 29,
+   "last_date": "2026-12-28",
    "types": [
+    {
+     "id": "other",
+     "count": 2
+    },
     {
      "id": "hiring",
      "count": 2
     },
     {
-     "id": "other",
-     "count": 1
+     "id": "business",
+     "count": 2
     },
     {
      "id": "cases",
@@ -203,19 +207,15 @@
      "count": 1
     },
     {
-     "id": "business",
-     "count": 1
-    },
-    {
      "id": "pain",
      "count": 1
     }
    ],
    "latest": {
-    "date": "2026-12-25",
-    "title": "вакансия локальной маркетинговой поддержки в Екатеринбурге, уровень не ЛПР, пятый ритейл за день",
+    "date": "2026-12-28",
+    "title": "развернул ИИ-ассистента Лею на сеть, было 11.12 и 14.12, новизны нет",
     "types": [
-     "hiring"
+     "other"
     ],
     "origin": "excluded"
    },
@@ -262,7 +262,7 @@
    "excluded_count": 0,
    "watch_count": 1,
    "hot_score": 22,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "hiring",
@@ -578,6 +578,73 @@
    ]
   },
   {
+   "company": "Триколор",
+   "key": "триколор",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 13,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 2
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "25 декабря Mindbox Журнал выпустил кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино, шесть форматов и продление контакта с жителями после городских праздников. Это клиент Mindbox, значит бюджет на CRM-маркетинг есть. У самого оп",
+    "types": [
+     "competitor",
+     "readiness",
+     "cases"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря Mindbox Журнал выпустил кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино, шесть форматов и продление контакта с жителями после городских праздников. Это клиент Mindbox, значит б",
+     "types": [
+      "competitor",
+      "readiness",
+      "cases"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Mindbox Журнал, 25.12.2026",
+     "url": "https://t.me/helpfulmarketing/1364"
+    },
+    {
+     "label": "tricolor.ru, новости",
+     "url": "https://www.tricolor.ru/about/"
+    }
+   ]
+  },
+  {
    "company": "RuStore",
    "key": "rustore",
    "status": "в отчёте",
@@ -654,20 +721,24 @@
    "company": "Магнит",
    "key": "магнит",
    "status": "в отчёте",
-   "signal_count": 3,
+   "signal_count": 4,
    "lead_count": 1,
-   "excluded_count": 2,
-   "watch_count": 0,
-   "hot_score": 27,
-   "last_date": "2026-12-25",
+   "excluded_count": 3,
+   "watch_count": 1,
+   "hot_score": 29,
+   "last_date": "2026-12-28",
    "types": [
+    {
+     "id": "other",
+     "count": 2
+    },
     {
      "id": "hiring",
      "count": 2
     },
     {
-     "id": "other",
-     "count": 1
+     "id": "business",
+     "count": 2
     },
     {
      "id": "cases",
@@ -682,19 +753,15 @@
      "count": 1
     },
     {
-     "id": "business",
-     "count": 1
-    },
-    {
      "id": "pain",
      "count": 1
     }
    ],
    "latest": {
-    "date": "2026-12-25",
-    "title": "вакансия локальной маркетинговой поддержки в Екатеринбурге, уровень не ЛПР, пятый ритейл за день",
+    "date": "2026-12-28",
+    "title": "развернул ИИ-ассистента Лею на сеть, было 11.12 и 14.12, новизны нет",
     "types": [
-     "hiring"
+     "other"
     ],
     "origin": "excluded"
    },
@@ -728,6 +795,15 @@
      ],
      "origin": "report",
      "status": "lead"
+    },
+    {
+     "date": "",
+     "title": "развернул ИИ-ассистента Лею на всю сеть 16.12",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
     }
    ],
    "links": []
@@ -741,7 +817,7 @@
    "excluded_count": 0,
    "watch_count": 1,
    "hot_score": 22,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "hiring",
@@ -1268,6 +1344,73 @@
    ]
   },
   {
+   "company": "Триколор",
+   "key": "триколор",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 13,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 2
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "25 декабря Mindbox Журнал выпустил кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино, шесть форматов и продление контакта с жителями после городских праздников. Это клиент Mindbox, значит бюджет на CRM-маркетинг есть. У самого оп",
+    "types": [
+     "competitor",
+     "readiness",
+     "cases"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря Mindbox Журнал выпустил кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино, шесть форматов и продление контакта с жителями после городских праздников. Это клиент Mindbox, значит б",
+     "types": [
+      "competitor",
+      "readiness",
+      "cases"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Mindbox Журнал, 25.12.2026",
+     "url": "https://t.me/helpfulmarketing/1364"
+    },
+    {
+     "label": "tricolor.ru, новости",
+     "url": "https://www.tricolor.ru/about/"
+    }
+   ]
+  },
+  {
    "company": "РСХБ-Интех (ИТ-контур Россельхозбанка)",
    "key": "рсхб интех",
    "status": "в отчёте",
@@ -1406,6 +1549,286 @@
    ]
   },
   {
+   "company": "ИНВИТРО",
+   "key": "инвитро",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 12,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "28 декабря ИНВИТРО открыла две вакансии в московском офисе: старший CRM-менеджер и CRM-менеджер (141119538, 141119686, опубликованы 28.12.2026). В задачах старшего: проектирование сложных автоматических сценариев в Mindbox, сегментация по демографии, гео, исто",
+    "types": [
+     "hiring",
+     "loyalty",
+     "product",
+     "competitor",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "28 декабря ИНВИТРО открыла две вакансии в московском офисе: старший CRM-менеджер и CRM-менеджер (141119538, 141119686, опубликованы 28.12.2026). В задачах старшего: проектирование сложных автоматических сценариев в Mindb",
+     "types": [
+      "hiring",
+      "loyalty",
+      "product",
+      "competitor",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 141119538",
+     "url": "https://hh.ru/vacancy/141119538"
+    },
+    {
+     "label": "hh.ru, вакансия 141119686",
+     "url": "https://hh.ru/vacancy/141119686"
+    }
+   ]
+  },
+  {
+   "company": "UZUM (Uzum Technologies)",
+   "key": "uzum",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 12,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "28 декабря Uzum Technologies открыла в Москве две вакансии в управлении продуктом: Product Owner партнёрской лояльности и Product Owner digital партнёрской лояльности (141117678, 139980525, опубликованы 28.12.2026). Задачи в цифровой роли: аналитика витрины па",
+    "types": [
+     "hiring",
+     "loyalty",
+     "product",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "28 декабря Uzum Technologies открыла в Москве две вакансии в управлении продуктом: Product Owner партнёрской лояльности и Product Owner digital партнёрской лояльности (141117678, 139980525, опубликованы 28.12.2026). Зада",
+     "types": [
+      "hiring",
+      "loyalty",
+      "product",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 141117678",
+     "url": "https://hh.ru/vacancy/141117678"
+    },
+    {
+     "label": "hh.ru, вакансия 139980525",
+     "url": "https://hh.ru/vacancy/139980525"
+    }
+   ]
+  },
+  {
+   "company": "ТАТТЕЛЕКОМ",
+   "key": "таттелеком",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 12,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    },
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "25 декабря Таттелеком открыл вакансию CRM-маркетолога в Казани (138931070), зарплата 84500. Задача роли: строить систему привлечения пользователей в приложения Летай 2.0 и Мой Дом Летай, выводить их на новый уровень продаж. В обязанностях сценарии коммуникаций",
+    "types": [
+     "hiring",
+     "product",
+     "business",
+     "readiness",
+     "cases"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря Таттелеком открыл вакансию CRM-маркетолога в Казани (138931070), зарплата 84500. Задача роли: строить систему привлечения пользователей в приложения Летай 2.0 и Мой Дом Летай, выводить их на новый уровень прод",
+     "types": [
+      "hiring",
+      "product",
+      "business",
+      "readiness",
+      "cases"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 138931070",
+     "url": "https://hh.ru/vacancy/138931070"
+    },
+    {
+     "label": "tattelecom.ru",
+     "url": "https://tattelecom.ru/"
+    }
+   ]
+  },
+  {
+   "company": "ТОИНБИ",
+   "key": "тоинби",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 12,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "speakers",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "25 декабря образовательная платформа ТОИНБИ открыла вакансию менеджера маркетинговых проектов (141103281) в Томске, зарплата 80000. В департаменте маркетинга уже работают маркетолог, интернет-маркетолог, контент-маркетолог и аналитик, новая роль объединяет их",
+    "types": [
+     "hiring",
+     "loyalty",
+     "product",
+     "business",
+     "speakers"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря образовательная платформа ТОИНБИ открыла вакансию менеджера маркетинговых проектов (141103281) в Томске, зарплата 80000. В департаменте маркетинга уже работают маркетолог, интернет-маркетолог, контент-маркетол",
+     "types": [
+      "hiring",
+      "loyalty",
+      "product",
+      "business",
+      "speakers"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 141103281",
+     "url": "https://hh.ru/vacancy/141103281"
+    },
+    {
+     "label": "toinbe.ru, контакты",
+     "url": "https://toinbe.ru/contacts/"
+    }
+   ]
+  },
+  {
    "company": "Хайерлэб",
    "key": "хайерлэб",
    "status": "второй заход",
@@ -1414,7 +1837,7 @@
    "excluded_count": 4,
    "watch_count": 1,
    "hot_score": 12,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "hiring",
@@ -1463,7 +1886,7 @@
    "excluded_count": 0,
    "watch_count": 1,
    "hot_score": 12,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "competitor",
@@ -2377,7 +2800,7 @@
    "excluded_count": 1,
    "watch_count": 1,
    "hot_score": 11,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "hiring",
@@ -2426,6 +2849,121 @@
      "url": "https://hh.ru/vacancy/140155008"
     }
    ]
+  },
+  {
+   "company": "Fix Price",
+   "key": "fix price",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 10,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "25 декабря Fix Price Group PLC (AIX: FIXP.Y) объявила о старте программы лояльности для розничных покупателей в Сербии, первой стране за пределами России, где сеть запускает такую программу. В России сеть работает с бонусной программой, приложение и email-кана",
+    "types": [
+     "hiring",
+     "loyalty",
+     "product",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря Fix Price Group PLC (AIX: FIXP.Y) объявила о старте программы лояльности для розничных покупателей в Сербии, первой стране за пределами России, где сеть запускает такую программу. В России сеть работает с бону",
+     "types": [
+      "hiring",
+      "loyalty",
+      "product",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "New Retail, 25.12.2026",
+     "url": "https://new-retail.ru/novosti/retail/v_serbii_startovala_programma_loyalnosti_fix_price/"
+    },
+    {
+     "label": "ir.fix-price.com, контакты",
+     "url": "https://ir.fix-price.com/contacts/"
+    }
+   ]
+  },
+  {
+   "company": "О'Кей (ГК О'КЕЙ)",
+   "key": "о кей",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 10,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    },
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "people",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "смена гендиректора, карточка вышла 25.12, повторный первый контакт не предлагаем",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора ",
+     "types": [
+      "hiring",
+      "people",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": []
   },
   {
    "company": "Kassir.ru (Кассир.ру)",
@@ -3163,22 +3701,73 @@
    ]
   },
   {
-   "company": "О'Кей (ГК О'КЕЙ)",
-   "key": "о кей",
+   "company": "Вита",
+   "key": "вита",
+   "status": "не взяли",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 2,
+   "hot_score": 9,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 3
+    },
+    {
+     "id": "cases",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-08",
+    "title": "клиенты Mindbox из вчерашнего отчёта. Держим как карту конкурента, в работу не берём.",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.",
+     "types": [
+      "competitor",
+      "cases"
+     ],
+     "origin": "watch",
+     "status": "client"
+    },
+    {
+     "date": "",
+     "title": "клиент Mindbox, проверено 28.12, сайт не открылся",
+     "types": [
+      "competitor"
+     ],
+     "origin": "watch",
+     "status": "client"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Astro7 (Aura7)",
+   "key": "astro7",
    "status": "в отчёте",
    "signal_count": 1,
    "lead_count": 1,
    "excluded_count": 0,
    "watch_count": 0,
    "hot_score": 8,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "hiring",
      "count": 1
     },
     {
-     "id": "people",
+     "id": "product",
      "count": 1
     },
     {
@@ -3187,22 +3776,22 @@
     }
    ],
    "latest": {
-    "date": "2026-12-25",
-    "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора магазина до дивизионного директора. Назн",
+    "date": "2026-12-28",
+    "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерических консультаций, большая лояльная ауд",
     "types": [
      "hiring",
-     "people",
+     "product",
      "business"
     ],
     "origin": "report"
    },
    "recent_events": [
     {
-     "date": "2026-12-25",
-     "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора ",
+     "date": "2026-12-28",
+     "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерич",
      "types": [
       "hiring",
-      "people",
+      "product",
       "business"
      ],
      "origin": "report",
@@ -3211,12 +3800,64 @@
    ],
    "links": [
     {
-     "label": "Telegram, AdIndex",
-     "url": "https://t.me/adindex/29734"
+     "label": "hh.ru, вакансия 140950474",
+     "url": "https://hh.ru/vacancy/140950474"
     },
     {
-     "label": "Oborot.ru",
-     "url": "https://oborot.ru/news/gendirektorom-okej-naznachen-byvshij-rukovoditel-odnogo-iz-magazinov-lenta-i286794.html"
+     "label": "aura7.ru",
+     "url": "https://aura7.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Ozon",
+   "key": "ozon",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 8,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "other",
+     "count": 2
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "25 декабря Ozon объявил, что селлеры должны покупать у площадки специальные защитные пломбы на одежду и не могут ставить свои. Это очередная смена правил для продавцов, а каждая такая смена требует адресных коммуникаций по категориям и сегментам селлеров: кому",
+    "types": [
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря Ozon объявил, что селлеры должны покупать у площадки специальные защитные пломбы на одежду и не могут ставить свои. Это очередная смена правил для продавцов, а каждая такая смена требует адресных коммуникаций ",
+     "types": [
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Oborot.ru, 25.12.2026",
+     "url": "https://oborot.ru/news/ozon-hochet-poluchat-s-sellerov-dengi-za-kazhduyu-plombu-na-odezhde-i286281.html"
     }
    ]
   },
@@ -3226,14 +3867,14 @@
    "status": "в отчёте",
    "signal_count": 1,
    "lead_count": 1,
-   "excluded_count": 0,
+   "excluded_count": 1,
    "watch_count": 0,
    "hot_score": 8,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "product",
-     "count": 1
+     "count": 2
     },
     {
      "id": "business",
@@ -3245,14 +3886,12 @@
     }
    ],
    "latest": {
-    "date": "2026-12-25",
-    "title": "30 ноября «Дом Лента» запустила цифровую платформу для омниканального бизнеса: новый сайт domlenta.ru, мобильное приложение, приложение для сборщиков заказов и административные интерфейсы. Сеть работает под новым брендом после ребрендинга OBI Россия, 25 магази",
+    "date": "2026-12-28",
+    "title": "новая цифровая платформа, карточка 25.12",
     "types": [
-     "product",
-     "business",
-     "cases"
+     "product"
     ],
-    "origin": "report"
+    "origin": "excluded"
    },
    "recent_events": [
     {
@@ -3267,14 +3906,121 @@
      "status": "lead"
     }
    ],
-   "links": [
+   "links": []
+  },
+  {
+   "company": "Протеко Россия",
+   "key": "протеко россия",
+   "status": "второй заход",
+   "signal_count": 2,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 8,
+   "last_date": "2026-12-28",
+   "types": [
     {
-     "label": "Лента, пресс-релиз",
-     "url": "https://www.lentagroup.ru/ru/media/news-and-press-releases/dom-lenta-zapustila-tsifrovuyu-platformu-dlya-razvitiya-omnikanalnogo-biznesa-/"
+     "id": "hiring",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-17",
+     "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
+     "types": [
+      "hiring"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
     },
     {
-     "label": "Telegram, AdIndex",
-     "url": "https://t.me/adindex/29735"
+     "date": "",
+     "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/140505773"
+    },
+    {
+     "label": "Сайт и контакты",
+     "url": "https://protecogroup.com/"
+    }
+   ]
+  },
+  {
+   "company": "METRO Россия",
+   "key": "metro россия",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 8,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "people",
+     "count": 3
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-14",
+    "title": "METRO Россия сменила структуру управления: и.о. генерального директора стал Сергей Куропатов, в правление вошел Александр Федосов как директор по маркетингу и электронной коммерции. Компания заявила инвестиции в ИТ-платформы и клиентские сервисы и стратегию ра",
+    "types": [
+     "people",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-14",
+     "title": "METRO Россия сменила структуру управления: и.о. генерального директора стал Сергей Куропатов, в правление вошел Александр Федосов как директор по маркетингу и электронной коммерции. Компания заявила инвестиции в ИТ-платф",
+     "types": [
+      "people",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "",
+     "title": "Перестройка структуры управления, маркетинг за Александром Федосовым. Сигнал сильный, но третий FMCG-ритейл в дне 11.12, снят по лимиту две на отрасль.",
+     "types": [
+      "people"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": [
+    {
+     "label": "METRO Россия, пресс-центр",
+     "url": "https://www.metro-cc.ru/about/press"
+    },
+    {
+     "label": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9160215"
     }
    ]
   },
@@ -3333,122 +4079,6 @@
     {
      "label": "Сайт",
      "url": "https://moyklass.com/"
-    }
-   ]
-  },
-  {
-   "company": "Протеко Россия",
-   "key": "протеко россия",
-   "status": "второй заход",
-   "signal_count": 2,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 1,
-   "hot_score": 8,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "hiring",
-     "count": 2
-    }
-   ],
-   "latest": {
-    "date": "2026-12-17",
-    "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
-    "types": [
-     "hiring"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-17",
-     "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
-     "types": [
-      "hiring"
-     ],
-     "origin": "excluded",
-     "status": "excluded"
-    },
-    {
-     "date": "",
-     "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
-     "types": [
-      "hiring"
-     ],
-     "origin": "watch",
-     "status": "vacancy"
-    }
-   ],
-   "links": [
-    {
-     "label": "Вакансия hh",
-     "url": "https://hh.ru/vacancy/140505773"
-    },
-    {
-     "label": "Сайт и контакты",
-     "url": "https://protecogroup.com/"
-    }
-   ]
-  },
-  {
-   "company": "METRO Россия",
-   "key": "metro россия",
-   "status": "в отчёте",
-   "signal_count": 2,
-   "lead_count": 1,
-   "excluded_count": 1,
-   "watch_count": 1,
-   "hot_score": 8,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "people",
-     "count": 3
-    },
-    {
-     "id": "business",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-14",
-    "title": "METRO Россия сменила структуру управления: и.о. генерального директора стал Сергей Куропатов, в правление вошел Александр Федосов как директор по маркетингу и электронной коммерции. Компания заявила инвестиции в ИТ-платформы и клиентские сервисы и стратегию ра",
-    "types": [
-     "people",
-     "business"
-    ],
-    "origin": "report"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-14",
-     "title": "METRO Россия сменила структуру управления: и.о. генерального директора стал Сергей Куропатов, в правление вошел Александр Федосов как директор по маркетингу и электронной коммерции. Компания заявила инвестиции в ИТ-платф",
-     "types": [
-      "people",
-      "business"
-     ],
-     "origin": "report",
-     "status": "lead"
-    },
-    {
-     "date": "",
-     "title": "Перестройка структуры управления, маркетинг за Александром Федосовым. Сигнал сильный, но третий FMCG-ритейл в дне 11.12, снят по лимиту две на отрасль.",
-     "types": [
-      "people"
-     ],
-     "origin": "watch",
-     "status": "event"
-    }
-   ],
-   "links": [
-    {
-     "label": "METRO Россия, пресс-центр",
-     "url": "https://www.metro-cc.ru/about/press"
-    },
-    {
-     "label": "Коммерсантъ",
-     "url": "https://www.kommersant.ru/doc/9160215"
     }
    ]
   },
@@ -5094,60 +5724,18 @@
    ]
   },
   {
-   "company": "Вита",
-   "key": "вита",
-   "status": "не взяли",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 1,
-   "watch_count": 1,
-   "hot_score": 7,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "competitor",
-     "count": 2
-    },
-    {
-     "id": "cases",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-08",
-    "title": "клиенты Mindbox из вчерашнего отчёта. Держим как карту конкурента, в работу не берём.",
-    "types": [
-     "competitor"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [
-    {
-     "date": "",
-     "title": "Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.",
-     "types": [
-      "competitor",
-      "cases"
-     ],
-     "origin": "watch",
-     "status": "client"
-    }
-   ],
-   "links": []
-  },
-  {
-   "company": "МТС Ads",
-   "key": "мтс ads",
+   "company": "РЕСО-Гарантия",
+   "key": "ресо гарантия",
    "status": "в отчёте",
    "signal_count": 1,
    "lead_count": 1,
    "excluded_count": 0,
    "watch_count": 0,
    "hot_score": 6,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
-     "id": "people",
+     "id": "hiring",
      "count": 1
     },
     {
@@ -5156,13 +5744,64 @@
     }
    ],
    "latest": {
-    "date": "2026-12-25",
-    "title": "25 декабря Коммерсантъ сообщил, что новым генеральным директором МТС Ads назначен Игорь Богачев, он сменит Олега Алдошина. МТС Ads продает рекламу и работает с ритейлерами и крупными рекламодателями. Отдельная линия МТС в клиентских данных реализована собствен",
+    "date": "2026-12-28",
+    "title": "25 декабря РЕСО-Гарантия открыла вакансию кампейн-менеджера и CRM-маркетолога в бэк-офисе, Москва (141100586). В задачах: согласовывать продуктовые предложения, аудитории и каналы, формировать сценарии и календарь кампаний, запускать кампании через участников",
     "types": [
-     "people",
+     "hiring",
      "business"
     ],
     "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "25 декабря РЕСО-Гарантия открыла вакансию кампейн-менеджера и CRM-маркетолога в бэк-офисе, Москва (141100586). В задачах: согласовывать продуктовые предложения, аудитории и каналы, формировать сценарии и календарь кампан",
+     "types": [
+      "hiring",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 141100586",
+     "url": "https://hh.ru/vacancy/141100586"
+    },
+    {
+     "label": "reso.ru, пресс-служба",
+     "url": "https://www.reso.ru/About/press/"
+    }
+   ]
+  },
+  {
+   "company": "МТС Ads",
+   "key": "мтс ads",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "people",
+     "count": 2
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "новый гендиректор, карточка 25.12",
+    "types": [
+     "people"
+    ],
+    "origin": "excluded"
    },
    "recent_events": [
     {
@@ -5176,16 +5815,48 @@
      "status": "lead"
     }
    ],
-   "links": [
+   "links": []
+  },
+  {
+   "company": "Giper.fm (ООО Гипер)",
+   "key": "giper fm",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-28",
+   "types": [
     {
-     "label": "Коммерсантъ",
-     "url": "https://www.kommersant.ru/doc/9208749"
+     "id": "other",
+     "count": 1
     },
     {
-     "label": "МТС Ads",
-     "url": "https://ads.mts.ru/"
+     "id": "business",
+     "count": 1
     }
-   ]
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "контроль над брендом Moroshka, карточка 25.12",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "24 декабря Oborot.ru сообщил, что Giper.fm получила контроль над брендом товаров для дома Moroshka по лицензионному договору. Ассортимент нетипичный для компании: ершики, мыльницы, зеркала, шторки, дозаторы жидкого мыла,",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": []
   },
   {
    "company": "VK",
@@ -5196,7 +5867,7 @@
    "excluded_count": 2,
    "watch_count": 1,
    "hot_score": 6,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
      "id": "people",
@@ -6177,6 +6848,126 @@
    ]
   },
   {
+   "company": "Uniqlo",
+   "key": "uniqlo",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "24 декабря Uniqlo подала заявку на регистрацию товарного знака «Юникло» в расширенном перечне категорий, не только для одежды и обуви. Российский сайт uniqlo.com отдаёт 503, в HTML осталась только почта поддержки help@uniqlo.ru. Сигнал о возможном возврате бре",
+    "types": [
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "24 декабря Uniqlo подала заявку на регистрацию товарного знака «Юникло» в расширенном перечне категорий, не только для одежды и обуви. Российский сайт uniqlo.com отдаёт 503, в HTML осталась только почта поддержки help@un",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "New Retail, 24.12.2026",
+     "url": "https://new-retail.ru/novosti/retail/uniqlo_podala_zayavku_na_registratsiyu_tovarnogo_znaka_yuniklo/"
+    },
+    {
+     "label": "uniqlo.com/ru",
+     "url": "https://www.uniqlo.com/ru/ru/"
+    }
+   ]
+  },
+  {
+   "company": "MWS AI",
+   "key": "mws ai",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "people",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "Максим Алексеенко назначен гендиректором 24.12, до 10 карточек не дотянул, сигнал кадровый без CRM-контекста",
+    "types": [
+     "people"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Максим Алексеенко назначен гендиректором 24.12",
+     "types": [
+      "people"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Яндекс",
+   "key": "яндекс",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "people",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "Дмитрий Ким назначен замгендиректора 24.12, политическое назначение, к клиентскому маркетингу отношения нет",
+    "types": [
+     "people"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Дмитрий Ким назначен замгендиректора 24.12",
+     "types": [
+      "people"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": []
+  },
+  {
    "company": "Легко собраться",
    "key": "легко собраться",
    "status": "лента",
@@ -6219,50 +7010,253 @@
    ]
   },
   {
-   "company": "Giper.fm (ООО Гипер)",
-   "key": "giper fm",
-   "status": "в отчёте",
+   "company": "ВинЛаб",
+   "key": "винлаб",
+   "status": "второй заход",
    "signal_count": 1,
-   "lead_count": 1,
-   "excluded_count": 0,
-   "watch_count": 0,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
    "hot_score": 4,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "types": [
     {
-     "id": "business",
-     "count": 1
+     "id": "competitor",
+     "count": 2
     }
    ],
    "latest": {
     "date": "2026-12-25",
-    "title": "24 декабря Oborot.ru сообщил, что Giper.fm получила контроль над брендом товаров для дома Moroshka по лицензионному договору. Ассортимент нетипичный для компании: ершики, мыльницы, зеркала, шторки, дозаторы жидкого мыла, сиденья для унитаза, пледы, подушки, по",
+    "title": "клиент Mindbox, вторая карточка той же темы после Kassir.ru, при лимите 10 отдано адресату с подтвержденным руководителем маркетинга",
     "types": [
-     "business"
+     "competitor"
     ],
-    "origin": "report"
+    "origin": "excluded"
    },
    "recent_events": [
     {
-     "date": "2026-12-25",
-     "title": "24 декабря Oborot.ru сообщил, что Giper.fm получила контроль над брендом товаров для дома Moroshka по лицензионному договору. Ассортимент нетипичный для компании: ершики, мыльницы, зеркала, шторки, дозаторы жидкого мыла,",
+     "date": "",
+     "title": "клиент Mindbox, участник эфира 08.12, отсеян при лимите 10 карточек",
      "types": [
-      "business"
+      "competitor"
      ],
-     "origin": "report",
-     "status": "lead"
+     "origin": "watch",
+     "status": "client"
     }
    ],
    "links": [
     {
-     "label": "Oborot.ru",
-     "url": "https://oborot.ru/news/yorshiki-mylnicy-i-shtorki-krupnejshij-prodavec-bytovoj-tehniki-na-marketplejsah-poluchil-kontrol-nad-brendom-moroshka-i286506.html"
+     "label": "Mindbox: анонс эфира 08.12.2026",
+     "url": "https://mindbox.ru/journal/events/todo2027/"
     },
     {
-     "label": "giper.fm, о компании",
-     "url": "https://giper.fm/company"
+     "label": "Telegram, helpfulmarketing: разбор эфира",
+     "url": "https://t.me/helpfulmarketing/1357"
     }
    ]
+  },
+  {
+   "company": "КИОН",
+   "key": "кион",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "people",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-18",
+    "title": "назначение генпродюсера Ильи Буреца касается контента, а не клиентских данных и CRM",
+    "types": [
+     "people"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "18.12.2026 Илья Бурец назначен генеральным продюсером, должность восстановлена",
+     "types": [
+      "people"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": [
+    {
+     "label": "RB.ru: новый генеральный продюсер КИОН, 18.12.2026",
+     "url": "https://rb.ru/news/onlajn-kinoteatr-kion-naznachil-novogo-generalnogo-prodyusera-v-2025-godu-dolzhnost-uprazdnili/"
+    },
+    {
+     "label": "КИОН: сайт",
+     "url": "https://kion.ru/"
+    }
+   ]
+  },
+  {
+   "company": "АкадемСити",
+   "key": "академсити",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-15",
+    "title": "Клиент Mindbox, уже в карте конкурента и в watch.json, повторный первый контакт не нужен",
+    "types": [
+     "competitor"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
+     "types": [
+      "competitor"
+     ],
+     "origin": "watch",
+     "status": "client"
+    }
+   ],
+   "links": [
+    {
+     "label": "Вакансия hh",
+     "url": "https://hh.ru/vacancy/140473905"
+    },
+    {
+     "label": "Сайт и контакты",
+     "url": "https://academcity.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Крупная федеральная компания",
+   "key": "крупная федеральная компания",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "вакансия руководителя управления клиентского маркетинга и CVM от 25.12, имя работодателя скрыто",
+    "types": [
+     "hiring"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "вакансия руководителя управления клиентского маркетинга и CVM от 25.12, имя работодателя скрыто",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "ECCO Россия",
+   "key": "ecco россия",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "competitor",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "клиент Mindbox по дайджесту 22.12",
+    "types": [
+     "competitor"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "клиент Mindbox по дайджесту 22.12",
+     "types": [
+      "competitor"
+     ],
+     "origin": "watch",
+     "status": "client"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Домклик",
+   "key": "домклик",
+   "status": "наблюдение",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 4,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "",
+    "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
+    "types": [
+     "hiring"
+    ],
+    "origin": "watch"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": []
   },
   {
    "company": "Пьер Фабр Россия (Pierre Fabre)",
@@ -6311,52 +7305,6 @@
    ]
   },
   {
-   "company": "ВинЛаб",
-   "key": "винлаб",
-   "status": "второй заход",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 1,
-   "watch_count": 1,
-   "hot_score": 4,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "competitor",
-     "count": 2
-    }
-   ],
-   "latest": {
-    "date": "2026-12-25",
-    "title": "клиент Mindbox, вторая карточка той же темы после Kassir.ru, при лимите 10 отдано адресату с подтвержденным руководителем маркетинга",
-    "types": [
-     "competitor"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [
-    {
-     "date": "",
-     "title": "клиент Mindbox, участник эфира 08.12, отсеян при лимите 10 карточек",
-     "types": [
-      "competitor"
-     ],
-     "origin": "watch",
-     "status": "client"
-    }
-   ],
-   "links": [
-    {
-     "label": "Mindbox: анонс эфира 08.12.2026",
-     "url": "https://mindbox.ru/journal/events/todo2027/"
-    },
-    {
-     "label": "Telegram, helpfulmarketing: разбор эфира",
-     "url": "https://t.me/helpfulmarketing/1357"
-    }
-   ]
-  },
-  {
    "company": "Ведомости",
    "key": "ведомости",
    "status": "лента",
@@ -6395,48 +7343,6 @@
     {
      "label": "RB.ru",
      "url": "https://rb.ru/news/v-rossii-mogut-nachat-proveryat-tvorcheskie-zadaniya-na-ege-pri-pomoshi-ii-pravo-na-apellyaciyu-sohranitsya/"
-    }
-   ]
-  },
-  {
-   "company": "Триколор",
-   "key": "триколор",
-   "status": "лента",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 4,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "cases",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-25",
-    "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
-    "types": [
-     "cases"
-    ],
-    "origin": "feed"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-25",
-     "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
-     "types": [
-      "cases"
-     ],
-     "origin": "feed",
-     "status": "feed"
-    }
-   ],
-   "links": [
-    {
-     "label": "Sostav",
-     "url": "https://www.sostav.ru/publication/kejs-trikolor-89745.html"
     }
    ]
   },
@@ -6523,135 +7429,6 @@
      "url": "https://t.me/adindex/29760"
     }
    ]
-  },
-  {
-   "company": "КИОН",
-   "key": "кион",
-   "status": "второй заход",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 1,
-   "watch_count": 1,
-   "hot_score": 4,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "people",
-     "count": 2
-    }
-   ],
-   "latest": {
-    "date": "2026-12-18",
-    "title": "назначение генпродюсера Ильи Буреца касается контента, а не клиентских данных и CRM",
-    "types": [
-     "people"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [
-    {
-     "date": "",
-     "title": "18.12.2026 Илья Бурец назначен генеральным продюсером, должность восстановлена",
-     "types": [
-      "people"
-     ],
-     "origin": "watch",
-     "status": "event"
-    }
-   ],
-   "links": [
-    {
-     "label": "RB.ru: новый генеральный продюсер КИОН, 18.12.2026",
-     "url": "https://rb.ru/news/onlajn-kinoteatr-kion-naznachil-novogo-generalnogo-prodyusera-v-2025-godu-dolzhnost-uprazdnili/"
-    },
-    {
-     "label": "КИОН: сайт",
-     "url": "https://kion.ru/"
-    }
-   ]
-  },
-  {
-   "company": "АкадемСити",
-   "key": "академсити",
-   "status": "второй заход",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 1,
-   "watch_count": 1,
-   "hot_score": 4,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "competitor",
-     "count": 2
-    }
-   ],
-   "latest": {
-    "date": "2026-12-15",
-    "title": "Клиент Mindbox, уже в карте конкурента и в watch.json, повторный первый контакт не нужен",
-    "types": [
-     "competitor"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [
-    {
-     "date": "",
-     "title": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
-     "types": [
-      "competitor"
-     ],
-     "origin": "watch",
-     "status": "client"
-    }
-   ],
-   "links": [
-    {
-     "label": "Вакансия hh",
-     "url": "https://hh.ru/vacancy/140473905"
-    },
-    {
-     "label": "Сайт и контакты",
-     "url": "https://academcity.ru/"
-    }
-   ]
-  },
-  {
-   "company": "Домклик",
-   "key": "домклик",
-   "status": "наблюдение",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 1,
-   "hot_score": 4,
-   "last_date": "2026-12-25",
-   "types": [
-    {
-     "id": "hiring",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "",
-    "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
-    "types": [
-     "hiring"
-    ],
-    "origin": "watch"
-   },
-   "recent_events": [
-    {
-     "date": "",
-     "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
-     "types": [
-      "hiring"
-     ],
-     "origin": "watch",
-     "status": "vacancy"
-    }
-   ],
-   "links": []
   },
   {
    "company": "Технопарк Офис",
@@ -7676,42 +8453,6 @@
    ]
   },
   {
-   "company": "Ozon",
-   "key": "ozon",
-   "status": "второй заход",
-   "signal_count": 0,
-   "lead_count": 0,
-   "excluded_count": 1,
-   "watch_count": 0,
-   "hot_score": 2,
-   "last_date": "2026-12-18",
-   "types": [
-    {
-     "id": "other",
-     "count": 2
-    }
-   ],
-   "latest": {
-    "date": "2026-12-18",
-    "title": "сбой приложения на Android 17.12, повода для письма нет",
-    "types": [
-     "other"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [],
-   "links": [
-    {
-     "label": "Коммерсантъ: Ozon восстановил приложение, 17.12.2026",
-     "url": "https://www.kommersant.ru/doc/9187110"
-    },
-    {
-     "label": "Ozon: корпоративный сайт",
-     "url": "https://corp.ozon.ru/"
-    }
-   ]
-  },
-  {
    "company": "УК Колизеум",
    "key": "ук колизеум",
    "status": "второй заход",
@@ -7975,6 +8716,42 @@
  ],
  "loyalty": [
   {
+   "company": "ТОИНБИ",
+   "status": "программа",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "25 декабря образовательная платформа ТОИНБИ открыла вакансию менеджера маркетинговых проектов (141103281) в Томске, зарплата 80000. В департаменте маркетинга уже работают маркетолог, интернет-маркетолог, контент-маркетолог и аналитик, новая роль объединяет их ",
+   "url": "https://hh.ru/vacancy/141103281",
+   "status_company": "в отчёте"
+  },
+  {
+   "company": "ИНВИТРО",
+   "status": "упоминание",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "28 декабря ИНВИТРО открыла две вакансии в московском офисе: старший CRM-менеджер и CRM-менеджер (141119538, 141119686, опубликованы 28.12.2026). В задачах старшего: проектирование сложных автоматических сценариев в Mindbox, сегментация по демографии, гео, исто",
+   "url": "https://hh.ru/vacancy/141119538",
+   "status_company": "в отчёте"
+  },
+  {
+   "company": "UZUM (Uzum Technologies)",
+   "status": "упоминание",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "28 декабря Uzum Technologies открыла в Москве две вакансии в управлении продуктом: Product Owner партнёрской лояльности и Product Owner digital партнёрской лояльности (141117678, 139980525, опубликованы 28.12.2026). Задачи в цифровой роли: аналитика витрины па",
+   "url": "https://hh.ru/vacancy/141117678",
+   "status_company": "в отчёте"
+  },
+  {
+   "company": "Fix Price",
+   "status": "программа",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "25 декабря Fix Price Group PLC (AIX: FIXP.Y) объявила о старте программы лояльности для розничных покупателей в Сербии, первой стране за пределами России, где сеть запускает такую программу. В России сеть работает с бонусной программой, приложение и email-кана",
+   "url": "https://new-retail.ru/novosti/retail/v_serbii_startovala_programma_loyalnosti_fix_price/",
+   "status_company": "в отчёте"
+  },
+  {
    "company": "Kassir.ru (Кассир.ру)",
    "status": "программа",
    "count": 1,
@@ -8203,87 +8980,22 @@
  "competitor_groups": [
   {
    "vendor": "Mindbox",
-   "total": 31,
-   "clients": 9,
+   "total": 35,
+   "clients": 11,
    "items": [
     {
-     "company": "Вита",
-     "date": "2026-12-25",
-     "quote": "Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.",
-     "confirmed": true,
-     "origin": "watch",
-     "status": "client",
-     "url": ""
-    },
-    {
-     "company": "ВинЛаб",
-     "date": "2026-12-25",
-     "quote": "клиент Mindbox, вторая карточка той же темы после Kassir.ru, при лимите 10 отдано адресату с подтвержденным руководителем маркетинга",
-     "confirmed": true,
-     "origin": "excluded",
-     "status": "excluded",
-     "url": "https://mindbox.ru/journal/events/todo2027/"
-    },
-    {
-     "company": "АкадемСити",
-     "date": "2026-12-25",
-     "quote": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
-     "confirmed": true,
-     "origin": "watch",
-     "status": "client",
-     "url": ""
-    },
-    {
-     "company": "Kassir.ru (Кассир.ру)",
-     "date": "2026-12-25",
-     "quote": "24 декабря канал helpfulmarketing опубликовал разбор эфира Mindbox «Маркетинг после январских» от 8 декабря: топ-менеджеры «Детского мира», Kassir.ru, «ВинЛаба» и Mindbox рассказывали, что изменилось в маркетинге за 2026",
+     "company": "Триколор",
+     "date": "2026-12-28",
+     "quote": "25 декабря Mindbox Журнал выпустил кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино, шесть форматов и продление контакта с жителями после городских праздников. Это клиент Mindbox, значит б",
      "confirmed": true,
      "origin": "report",
      "status": "lead",
-     "url": "https://t.me/helpfulmarketing/1357"
+     "url": "https://t.me/helpfulmarketing/1364"
     },
-    {
-     "company": "Inventive Retail Group",
-     "date": "2026-12-25",
-     "quote": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
-     "confirmed": true,
-     "origin": "watch",
-     "status": "client",
-     "url": ""
-    },
-    {
-     "company": "Сурсил-Орто",
-     "date": "2026-12-24",
-     "quote": "В квартальном дайджесте Mindbox: кейс «Сурсил-Орто» про B2B-программу лояльности, с которой оптовая выручка выросла на 43%. Там же кейсы «Виты» (+8,1% к частоте покупок) и ECCO (ML для СМС, +32% к выручке канала).",
-     "confirmed": true,
-     "origin": "report",
-     "status": "lead",
-     "url": "https://t.me/helpfulmarketing/1352"
-    },
-    {
-     "company": "Prime Foods",
-     "date": "2026-12-24",
-     "quote": "22.12 в разборе Mindbox на канале helpfulmarketing описан кейс Prime Foods: в компании не было отдельного CRM-маркетолога, рассылки делает директор e-commerce. После перехода на Mindbox запустили сценарии и автоматизиров",
-     "confirmed": true,
-     "origin": "report",
-     "status": "lead",
-     "url": "https://t.me/helpfulmarketing/1351"
-    },
-    {
-     "company": "ECCO",
-     "date": "2026-12-24",
-     "quote": "В квартальном дайджесте Mindbox опубликован кейс ECCO: ML-модель для СМС повысила выручку канала на 32%. В том же дайджесте кейсы «Виты» (+8,1% к частоте покупок) и «Сурсил-Орто» (+43% оптовой выручки).",
-     "confirmed": true,
-     "origin": "report",
-     "status": "lead",
-     "url": "https://t.me/helpfulmarketing/1352"
-    }
-   ],
-   "mentions": [
     {
      "company": "Вита",
-     "date": "2026-12-25",
-     "quote": "Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.",
+     "date": "2026-12-28",
+     "quote": "клиент Mindbox, проверено 28.12, сайт не открылся",
      "confirmed": true,
      "origin": "watch",
      "status": "client",
@@ -8291,16 +9003,7 @@
     },
     {
      "company": "ВинЛаб",
-     "date": "2026-12-25",
-     "quote": "клиент Mindbox, вторая карточка той же темы после Kassir.ru, при лимите 10 отдано адресату с подтвержденным руководителем маркетинга",
-     "confirmed": true,
-     "origin": "excluded",
-     "status": "excluded",
-     "url": "https://mindbox.ru/journal/events/todo2027/"
-    },
-    {
-     "company": "ВинЛаб",
-     "date": "2026-12-25",
+     "date": "2026-12-28",
      "quote": "клиент Mindbox, участник эфира 08.12, отсеян при лимите 10 карточек",
      "confirmed": true,
      "origin": "watch",
@@ -8309,8 +9012,26 @@
     },
     {
      "company": "АкадемСити",
-     "date": "2026-12-25",
+     "date": "2026-12-28",
      "quote": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
+    },
+    {
+     "company": "Inventive Retail Group",
+     "date": "2026-12-28",
+     "quote": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
+    },
+    {
+     "company": "ECCO Россия",
+     "date": "2026-12-28",
+     "quote": "клиент Mindbox по дайджесту 22.12",
      "confirmed": true,
      "origin": "watch",
      "status": "client",
@@ -8326,24 +9047,6 @@
      "url": "https://t.me/helpfulmarketing/1357"
     },
     {
-     "company": "Inventive Retail Group",
-     "date": "2026-12-25",
-     "quote": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
-     "confirmed": true,
-     "origin": "watch",
-     "status": "client",
-     "url": ""
-    },
-    {
-     "company": "Технопарк Офис",
-     "date": "2026-12-24",
-     "quote": "два найма подряд, один с Mindbox; сайт 401; разобрано во Втором заходе",
-     "confirmed": false,
-     "origin": "excluded",
-     "status": "excluded",
-     "url": "https://hh.ru/vacancy/141055157"
-    },
-    {
      "company": "Сурсил-Орто",
      "date": "2026-12-24",
      "quote": "В квартальном дайджесте Mindbox: кейс «Сурсил-Орто» про B2B-программу лояльности, с которой оптовая выручка выросла на 43%. Там же кейсы «Виты» (+8,1% к частоте покупок) и ECCO (ML для СМС, +32% к выручке канала).",
@@ -8351,6 +9054,80 @@
      "origin": "report",
      "status": "lead",
      "url": "https://t.me/helpfulmarketing/1352"
+    }
+   ],
+   "mentions": [
+    {
+     "company": "Триколор",
+     "date": "2026-12-28",
+     "quote": "25 декабря Mindbox Журнал выпустил кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино, шесть форматов и продление контакта с жителями после городских праздников. Это клиент Mindbox, значит б",
+     "confirmed": true,
+     "origin": "report",
+     "status": "lead",
+     "url": "https://t.me/helpfulmarketing/1364"
+    },
+    {
+     "company": "ИНВИТРО",
+     "date": "2026-12-28",
+     "quote": "28 декабря ИНВИТРО открыла две вакансии в московском офисе: старший CRM-менеджер и CRM-менеджер (141119538, 141119686, опубликованы 28.12.2026). В задачах старшего: проектирование сложных автоматических сценариев в Mindb",
+     "confirmed": false,
+     "origin": "report",
+     "status": "lead",
+     "url": "https://hh.ru/vacancy/141119538"
+    },
+    {
+     "company": "Вита",
+     "date": "2026-12-28",
+     "quote": "клиент Mindbox, проверено 28.12, сайт не открылся",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
+    },
+    {
+     "company": "Вита",
+     "date": "2026-12-28",
+     "quote": "Клиент Mindbox, кейс на 2000 аптек и 41 регион, геймификация в приложении. Адресат отчёта 08.12, повторно не пишем.",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
+    },
+    {
+     "company": "ВинЛаб",
+     "date": "2026-12-28",
+     "quote": "клиент Mindbox, участник эфира 08.12, отсеян при лимите 10 карточек",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
+    },
+    {
+     "company": "АкадемСити",
+     "date": "2026-12-28",
+     "quote": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
+    },
+    {
+     "company": "Inventive Retail Group",
+     "date": "2026-12-28",
+     "quote": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
+    },
+    {
+     "company": "ECCO Россия",
+     "date": "2026-12-28",
+     "quote": "клиент Mindbox по дайджесту 22.12",
+     "confirmed": true,
+     "origin": "watch",
+     "status": "client",
+     "url": ""
     }
    ]
   },
@@ -8435,6 +9212,146 @@
  ],
  "hiring": [
   {
+   "company": "ИНВИТРО",
+   "role": "Руководитель направления CRM-маркетинга, вход через отклик на вакансию и LinkedIn по компании ИНВИТРО",
+   "date": "2026-12-28",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "28 декабря ИНВИТРО открыла две вакансии в московском офисе: старший CRM-менеджер и CRM-менеджер (141119538, 141119686, опубликованы 28.12.2026). В задачах старшего: проектирование сложных автоматических сценариев в Mindb",
+   "url": "https://hh.ru/vacancy/141119538"
+  },
+  {
+   "company": "UZUM (Uzum Technologies)",
+   "role": "Директор по продукту партнёрской лояльности или Head of CRM, поиск в LinkedIn по компании Uzum",
+   "date": "2026-12-28",
+   "family": "Лояльность",
+   "status": "lead",
+   "origin": "report",
+   "title": "28 декабря Uzum Technologies открыла в Москве две вакансии в управлении продуктом: Product Owner партнёрской лояльности и Product Owner digital партнёрской лояльности (141117678, 139980525, опубликованы 28.12.2026). Зада",
+   "url": "https://hh.ru/vacancy/141117678"
+  },
+  {
+   "company": "РЕСО-Гарантия",
+   "role": "Вице-президент по маркетингу, рекламе и PR, подтверждено пресс-разделом reso.ru",
+   "date": "2026-12-28",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "25 декабря РЕСО-Гарантия открыла вакансию кампейн-менеджера и CRM-маркетолога в бэк-офисе, Москва (141100586). В задачах: согласовывать продуктовые предложения, аудитории и каналы, формировать сценарии и календарь кампан",
+   "url": "https://hh.ru/vacancy/141100586"
+  },
+  {
+   "company": "ТАТТЕЛЕКОМ",
+   "role": "Директор по маркетингу или руководитель клиентского маркетинга, поиск в LinkedIn по компании Таттелеком",
+   "date": "2026-12-28",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "25 декабря Таттелеком открыл вакансию CRM-маркетолога в Казани (138931070), зарплата 84500. Задача роли: строить систему привлечения пользователей в приложения Летай 2.0 и Мой Дом Летай, выводить их на новый уровень прод",
+   "url": "https://hh.ru/vacancy/138931070"
+  },
+  {
+   "company": "Fix Price",
+   "role": "Директор по маркетингу или руководитель CRM-направления Fix Price Россия, поиск в LinkedIn по компании Fix Price",
+   "date": "2026-12-28",
+   "family": "Лояльность",
+   "status": "lead",
+   "origin": "report",
+   "title": "25 декабря Fix Price Group PLC (AIX: FIXP.Y) объявила о старте программы лояльности для розничных покупателей в Сербии, первой стране за пределами России, где сеть запускает такую программу. В России сеть работает с бону",
+   "url": "https://new-retail.ru/novosti/retail/v_serbii_startovala_programma_loyalnosti_fix_price/"
+  },
+  {
+   "company": "ТОИНБИ",
+   "role": "Руководитель департамента маркетинга, поиск в LinkedIn по компании TOINBE; в департаменте маркетолог, интернет-маркетолог, контент-маркетолог и аналитик",
+   "date": "2026-12-28",
+   "family": "Данные и CDP",
+   "status": "lead",
+   "origin": "report",
+   "title": "25 декабря образовательная платформа ТОИНБИ открыла вакансию менеджера маркетинговых проектов (141103281) в Томске, зарплата 80000. В департаменте маркетинга уже работают маркетолог, интернет-маркетолог, контент-маркетол",
+   "url": "https://hh.ru/vacancy/141103281"
+  },
+  {
+   "company": "Astro7 (Aura7)",
+   "role": "Руководитель маркетинга или роста Aura7, поиск в LinkedIn по компании Aura7; задача роли AI Builder подчинена росту",
+   "date": "2026-12-28",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерич",
+   "url": "https://hh.ru/vacancy/140950474"
+  },
+  {
+   "company": "Inventive Retail Group",
+   "role": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа",
+   "date": "",
+   "family": "CRM и маркетинг",
+   "status": "client",
+   "origin": "watch",
+   "title": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
+   "url": ""
+  },
+  {
+   "company": "СДЭК",
+   "role": "Анна Панарина",
+   "date": "",
+   "family": "CRM и маркетинг",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "Адресат отчёта 08.12: 07.12 открыта вакансия CRM-маркетолога. Статус касания в pipeline.json не отмечен.",
+   "url": ""
+  },
+  {
+   "company": "Протеко Россия",
+   "role": "директор по маркетингу",
+   "date": "",
+   "family": "Данные и CDP",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
+   "url": ""
+  },
+  {
+   "company": "2ГИС",
+   "role": "18.12.2026 вакансия Ведущий CRM-маркетолог: переезд на новую инфраструктуру, триггерные сценарии на своей CDP",
+   "date": "",
+   "family": "Данные и CDP",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "18.12.2026 вакансия Ведущий CRM-маркетолог: переезд на новую инфраструктуру, триггерные сценарии на своей CDP",
+   "url": ""
+  },
+  {
+   "company": "Хайерлэб",
+   "role": "CRM-маркетолог",
+   "date": "",
+   "family": "CRM и маркетинг",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "вакансия 139588576 от 17.12, на сайте нет контактов",
+   "url": ""
+  },
+  {
+   "company": "Крупная федеральная компания",
+   "role": "вакансия 141103348",
+   "date": "",
+   "family": "CRM и маркетинг",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "вакансия руководителя управления клиентского маркетинга и CVM от 25.12, имя работодателя скрыто",
+   "url": ""
+  },
+  {
+   "company": "Домклик",
+   "role": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
+   "date": "",
+   "family": "CRM и маркетинг",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
+   "url": ""
+  },
+  {
    "company": "О'Кей (ГК О'КЕЙ)",
    "role": "Директор по маркетингу или директор по клиентскому опыту, выход через пресс-службу и LinkedIn по компании О'Кей",
    "date": "2026-12-25",
@@ -8493,66 +9410,6 @@
    "origin": "report",
    "title": "24 декабря Делимобиль открыл вакансию 140185414 «Руководитель группы CRM-маркетинга» в Москве. Это второй CRM-найм за восемь дней: ранее была вакансия 139967160. Каршеринг работает с базой водителей, у которых короткий ц",
    "url": "https://hh.ru/vacancy/140185414"
-  },
-  {
-   "company": "Inventive Retail Group",
-   "role": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа",
-   "date": "",
-   "family": "CRM и маркетинг",
-   "status": "client",
-   "origin": "watch",
-   "title": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
-   "url": ""
-  },
-  {
-   "company": "СДЭК",
-   "role": "Анна Панарина",
-   "date": "",
-   "family": "CRM и маркетинг",
-   "status": "vacancy",
-   "origin": "watch",
-   "title": "Адресат отчёта 08.12: 07.12 открыта вакансия CRM-маркетолога. Статус касания в pipeline.json не отмечен.",
-   "url": ""
-  },
-  {
-   "company": "Протеко Россия",
-   "role": "директор по маркетингу",
-   "date": "",
-   "family": "Данные и CDP",
-   "status": "vacancy",
-   "origin": "watch",
-   "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
-   "url": ""
-  },
-  {
-   "company": "2ГИС",
-   "role": "18.12.2026 вакансия Ведущий CRM-маркетолог: переезд на новую инфраструктуру, триггерные сценарии на своей CDP",
-   "date": "",
-   "family": "Данные и CDP",
-   "status": "vacancy",
-   "origin": "watch",
-   "title": "18.12.2026 вакансия Ведущий CRM-маркетолог: переезд на новую инфраструктуру, триггерные сценарии на своей CDP",
-   "url": ""
-  },
-  {
-   "company": "Хайерлэб",
-   "role": "CRM-маркетолог",
-   "date": "",
-   "family": "CRM и маркетинг",
-   "status": "vacancy",
-   "origin": "watch",
-   "title": "вакансия 139588576 от 17.12, на сайте нет контактов",
-   "url": ""
-  },
-  {
-   "company": "Домклик",
-   "role": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
-   "date": "",
-   "family": "CRM и маркетинг",
-   "status": "vacancy",
-   "origin": "watch",
-   "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
-   "url": ""
   },
   {
    "company": "Банк ПСБ (Промсвязьбанк)",
@@ -8953,96 +9810,16 @@
    "origin": "report",
    "title": "ТракМоторс открыл две вакансии менеджеров по продажам B2B в Москве и Екатеринбурге (hh.ru, 16.12.2026). В задачах: работать со своей клиентской базой и расширять её, вести дебиторскую задолженность, выстраивать долгосроч",
    "url": "https://ryazan.hh.ru/vacancy/140541406"
-  },
-  {
-   "company": "Тэпла производство",
-   "role": "Руководитель отдела продаж",
-   "date": "2026-12-16",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "Тэпла открыла вакансию менеджера по продажам B2B в Тольятти (hh.ru, 16.12.2026). В задачах: работать с существующей клиентской базой на строительном рынке, привлекать новых клиентов, заносить оборудование в ТЗ заказчика ",
-   "url": "https://ryazan.hh.ru/vacancy/138290173"
-  },
-  {
-   "company": "Двери Прованс (Provance)",
-   "role": "Владелец, ИП Соломин Александр Александрович",
-   "date": "2026-12-16",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "Provance открыл вакансию менеджера по оптовым продажам и развитию дилерской сети в Москве (hh.ru, 15.12.2026). В тексте: «Сейчас мы усиливаем оптовое направление», нужно работать с квалифицированной базой из CRM без холо",
-   "url": "https://ryazan.hh.ru/vacancy/140311530"
-  },
-  {
-   "company": "Элекс",
-   "role": "Генеральный директор и владелец",
-   "date": "2026-12-16",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "Элекс открыл четыре вакансии менеджеров по оптовым продажам в Сургуте, Федоровском, Лянторе и Барсово (hh.ru, 16.12.2026). В тексте: «Сейчас мы расширяем направление», задачи включают развивать действующих клиентов, увел",
-   "url": "https://ryazan.hh.ru/vacancy/140542351"
-  },
-  {
-   "company": "Команда мечты",
-   "role": "Управляющий сети, ИП Варяников Вячеслав Сергеевич",
-   "date": "2026-12-16",
-   "family": "Данные и CDP",
-   "status": "lead",
-   "origin": "report",
-   "title": "3 декабря 2026 года в Ульяновске открылась стоматология сети «Команда мечты». Сеть работает в 22 городах, у неё более 20 клиник и 100 тысяч пациентов. В декабре сеть открыла вакансию маркетолога на всю сеть: в задачах ре",
-   "url": "https://ulpressa.ru/2026/12/08/s-planom-lecheniya-i-profilaktikoj-federalnaya-komanda-mechty-otkryla-stomatologiyu-v-ulyanovske/"
-  },
-  {
-   "company": "Комус",
-   "role": "",
-   "date": "2026-12-16",
-   "family": "Другое",
-   "status": "excluded",
-   "origin": "excluded",
-   "title": "эта же вакансия настроена в отчёте 08.12.2026",
-   "url": "https://hh.ru/vacancy/139629455"
-  },
-  {
-   "company": "Земля МО",
-   "role": "Руководитель отдела маркетинга, по профилю RBC Companies",
-   "date": "2026-12-15",
-   "family": "Данные и CDP",
-   "status": "lead",
-   "origin": "report",
-   "title": "Земля МО открыла вакансию «Эксперт по клиентскому маркетингу». Оклад 250 000 рублей плюс KPI, целевой доход до 400 000 рублей, подчинение директору по продажам. Задачи: выстраивать коммуникации с действующими клиентами ч",
-   "url": "https://ryazan.hh.ru/vacancy/140474537"
-  },
-  {
-   "company": "Просвещение",
-   "role": "Директор по маркетингу и коммуникациям ГК «Просвещение», с мая 2026",
-   "date": "2026-12-15",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "Просвещение ищет руководителя направления CRM-маркетинга в Москве. Задача: построение единой системы коммуникаций брендов и продуктов на единой CRM-платформе, выбор подрядчика, интеграция, настройка каскадных сценариев. ",
-   "url": "https://ryazan.hh.ru/vacancy/138759704"
-  },
-  {
-   "company": "Faberlic",
-   "role": "Директор по электронной коммерции Faberlic, по публикации 2024 года",
-   "date": "2026-12-15",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "ООО «Эксперт», аккредитованный ИТ-подрядчик Faberlic, открыл вакансию CRM/email-маркетолога в отдел онлайн-маркетинга. Требуют опыт работы в Mindbox и с базами рассылок от 500 000 адресов. Задачи: CRM-стратегия, триггерн",
-   "url": "https://ryazan.hh.ru/vacancy/136180789"
   }
  ],
  "role_families": [
   {
    "family": "CRM и маркетинг",
-   "count": 46
+   "count": 51
   },
   {
    "family": "Данные и CDP",
-   "count": 18
+   "count": 19
   },
   {
    "family": "Другое",
@@ -9050,7 +9827,7 @@
   },
   {
    "family": "Лояльность",
-   "count": 6
+   "count": 8
   }
  ],
  "people": [
@@ -9118,6 +9895,15 @@
    "status": "lead"
   },
   {
+   "company": "Яндекс",
+   "person": "",
+   "role": "",
+   "date": "",
+   "title": "Дмитрий Ким назначен замгендиректора 24.12",
+   "url": "",
+   "status": "event"
+  },
+  {
    "company": "КИОН",
    "person": "",
    "role": "",
@@ -9132,6 +9918,15 @@
    "role": "",
    "date": "",
    "title": "15.12 перешла в VK из Арнест ЮниРусь, работает в коммерческом департаменте по FMCG. Это продажи рекламы, не CRM VK.",
+   "url": "",
+   "status": "event"
+  },
+  {
+   "company": "MWS AI",
+   "person": "",
+   "role": "",
+   "date": "",
+   "title": "Максим Алексеенко назначен гендиректором 24.12",
    "url": "",
    "status": "event"
   },
@@ -9157,6 +9952,243 @@
  "latest_events": [
   {
    "date": "2026-12-28",
+   "company": "ИНВИТРО",
+   "title": "28 декабря ИНВИТРО открыла две вакансии в московском офисе: старший CRM-менеджер и CRM-менеджер (141119538, 141119686, опубликованы 28.12.2026). В задачах старшего: проектирование сложных автоматических сценариев в Mindbox, сегмен",
+   "types": [
+    "hiring",
+    "loyalty",
+    "product",
+    "competitor",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/141119538",
+   "person": "Имя не найдено",
+   "role": "Руководитель направления CRM-маркетинга, вход через отклик на вакансию и LinkedIn по компании ИНВИТРО"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "UZUM (Uzum Technologies)",
+   "title": "28 декабря Uzum Technologies открыла в Москве две вакансии в управлении продуктом: Product Owner партнёрской лояльности и Product Owner digital партнёрской лояльности (141117678, 139980525, опубликованы 28.12.2026). Задачи в цифро",
+   "types": [
+    "hiring",
+    "loyalty",
+    "product",
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/141117678",
+   "person": "Имя не найдено",
+   "role": "Директор по продукту партнёрской лояльности или Head of CRM, поиск в LinkedIn по компании Uzum"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "РЕСО-Гарантия",
+   "title": "25 декабря РЕСО-Гарантия открыла вакансию кампейн-менеджера и CRM-маркетолога в бэк-офисе, Москва (141100586). В задачах: согласовывать продуктовые предложения, аудитории и каналы, формировать сценарии и календарь кампаний, запуск",
+   "types": [
+    "hiring",
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/141100586",
+   "person": "Игорь Иванов",
+   "role": "Вице-президент по маркетингу, рекламе и PR, подтверждено пресс-разделом reso.ru"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "ТАТТЕЛЕКОМ",
+   "title": "25 декабря Таттелеком открыл вакансию CRM-маркетолога в Казани (138931070), зарплата 84500. Задача роли: строить систему привлечения пользователей в приложения Летай 2.0 и Мой Дом Летай, выводить их на новый уровень продаж. В обяз",
+   "types": [
+    "hiring",
+    "product",
+    "business",
+    "readiness",
+    "cases"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/138931070",
+   "person": "Имя не найдено",
+   "role": "Директор по маркетингу или руководитель клиентского маркетинга, поиск в LinkedIn по компании Таттелеком"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Fix Price",
+   "title": "25 декабря Fix Price Group PLC (AIX: FIXP.Y) объявила о старте программы лояльности для розничных покупателей в Сербии, первой стране за пределами России, где сеть запускает такую программу. В России сеть работает с бонусной прогр",
+   "types": [
+    "hiring",
+    "loyalty",
+    "product",
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://new-retail.ru/novosti/retail/v_serbii_startovala_programma_loyalnosti_fix_price/",
+   "person": "Имя не найдено",
+   "role": "Директор по маркетингу или руководитель CRM-направления Fix Price Россия, поиск в LinkedIn по компании Fix Price"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "ТОИНБИ",
+   "title": "25 декабря образовательная платформа ТОИНБИ открыла вакансию менеджера маркетинговых проектов (141103281) в Томске, зарплата 80000. В департаменте маркетинга уже работают маркетолог, интернет-маркетолог, контент-маркетолог и анали",
+   "types": [
+    "hiring",
+    "loyalty",
+    "product",
+    "business",
+    "speakers"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/141103281",
+   "person": "Имя не найдено",
+   "role": "Руководитель департамента маркетинга, поиск в LinkedIn по компании TOINBE; в департаменте маркетолог, интернет-маркетолог, контент-маркетолог и аналитик"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Astro7 (Aura7)",
+   "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерических конс",
+   "types": [
+    "hiring",
+    "product",
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/140950474",
+   "person": "Имя не найдено",
+   "role": "Руководитель маркетинга или роста Aura7, поиск в LinkedIn по компании Aura7; задача роли AI Builder подчинена росту"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Ozon",
+   "title": "25 декабря Ozon объявил, что селлеры должны покупать у площадки специальные защитные пломбы на одежду и не могут ставить свои. Это очередная смена правил для продавцов, а каждая такая смена требует адресных коммуникаций по категор",
+   "types": [
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://oborot.ru/news/ozon-hochet-poluchat-s-sellerov-dengi-za-kazhduyu-plombu-na-odezhde-i286281.html",
+   "person": "Имя не найдено",
+   "role": "Руководитель направления клиентских коммуникаций или CRM в e-commerce, поиск в LinkedIn по компании Ozon"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Uniqlo",
+   "title": "24 декабря Uniqlo подала заявку на регистрацию товарного знака «Юникло» в расширенном перечне категорий, не только для одежды и обуви. Российский сайт uniqlo.com отдаёт 503, в HTML осталась только почта поддержки help@uniqlo.ru. С",
+   "types": [
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://new-retail.ru/novosti/retail/uniqlo_podala_zayavku_na_registratsiyu_tovarnogo_znaka_yuniklo/",
+   "person": "Имя не найдено",
+   "role": "Руководитель маркетинга и e-commerce по России, имя не найдено; решение по рынку РФ принимает головной офис Fast Retailing"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Триколор",
+   "title": "25 декабря Mindbox Журнал выпустил кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино, шесть форматов и продление контакта с жителями после городских праздников. Это клиент Mindbox, значит бюджет на C",
+   "types": [
+    "competitor",
+    "readiness",
+    "cases"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://t.me/helpfulmarketing/1364",
+   "person": "Имя не найдено",
+   "role": "Директор по маркетингу или руководитель клиентского маркетинга НАО «Национальная спутниковая компания», поиск в LinkedIn по компании Триколор"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Inventive Retail Group",
+   "title": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
+   "types": [
+    "hiring",
+    "competitor"
+   ],
+   "status": "client",
+   "origin": "watch",
+   "strength": 3,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "СДЭК",
+   "title": "Адресат отчёта 08.12: 07.12 открыта вакансия CRM-маркетолога. Статус касания в pipeline.json не отмечен.",
+   "types": [
+    "hiring"
+   ],
+   "status": "vacancy",
+   "origin": "watch",
+   "strength": 3,
+   "url": "",
+   "person": "",
+   "role": "Анна Панарина"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Протеко Россия",
+   "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
+   "types": [
+    "hiring"
+   ],
+   "status": "vacancy",
+   "origin": "watch",
+   "strength": 3,
+   "url": "",
+   "person": "",
+   "role": "директор по маркетингу"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "2ГИС",
+   "title": "18.12.2026 вакансия Ведущий CRM-маркетолог: переезд на новую инфраструктуру, триггерные сценарии на своей CDP",
+   "types": [
+    "hiring",
+    "readiness"
+   ],
+   "status": "vacancy",
+   "origin": "watch",
+   "strength": 3,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Хайерлэб",
+   "title": "вакансия 139588576 от 17.12, на сайте нет контактов",
+   "types": [
+    "hiring"
+   ],
+   "status": "vacancy",
+   "origin": "watch",
+   "strength": 3,
+   "url": "",
+   "person": "",
+   "role": "CRM-маркетолог"
+  },
+  {
+   "date": "2026-12-28",
    "company": "Легко собраться",
    "title": "Кейс «Легко собраться»: как с помощью пазла напомнили о ценности небольших пожертвований",
    "types": [
@@ -9166,6 +10198,174 @@
    "origin": "feed",
    "strength": 2,
    "url": "https://www.sostav.ru/publication/kejs-legko-sobratsya-89832.html",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "METRO Россия",
+   "title": "Перестройка структуры управления, маркетинг за Александром Федосовым. Сигнал сильный, но третий FMCG-ритейл в дне 11.12, снят по лимиту две на отрасль.",
+   "types": [
+    "people"
+   ],
+   "status": "event",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "АкадемСити",
+   "title": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
+   "types": [
+    "competitor"
+   ],
+   "status": "client",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "VK",
+   "title": "15.12 перешла в VK из Арнест ЮниРусь, работает в коммерческом департаменте по FMCG. Это продажи рекламы, не CRM VK.",
+   "types": [
+    "people"
+   ],
+   "status": "event",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "КИОН",
+   "title": "18.12.2026 Илья Бурец назначен генеральным продюсером, должность восстановлена",
+   "types": [
+    "people"
+   ],
+   "status": "event",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "ВинЛаб",
+   "title": "клиент Mindbox, участник эфира 08.12, отсеян при лимите 10 карточек",
+   "types": [
+    "competitor"
+   ],
+   "status": "client",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Вита",
+   "title": "клиент Mindbox, проверено 28.12, сайт не открылся",
+   "types": [
+    "competitor"
+   ],
+   "status": "client",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "MWS AI",
+   "title": "Максим Алексеенко назначен гендиректором 24.12",
+   "types": [
+    "people"
+   ],
+   "status": "event",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Яндекс",
+   "title": "Дмитрий Ким назначен замгендиректора 24.12",
+   "types": [
+    "people"
+   ],
+   "status": "event",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Крупная федеральная компания",
+   "title": "вакансия руководителя управления клиентского маркетинга и CVM от 25.12, имя работодателя скрыто",
+   "types": [
+    "hiring"
+   ],
+   "status": "vacancy",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": "вакансия 141103348"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "ECCO Россия",
+   "title": "клиент Mindbox по дайджесту 22.12",
+   "types": [
+    "competitor"
+   ],
+   "status": "client",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Домклик",
+   "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
+   "types": [
+    "hiring"
+   ],
+   "status": "vacancy",
+   "origin": "watch",
+   "strength": 1,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Магнит",
+   "title": "развернул ИИ-ассистента Лею на всю сеть 16.12",
+   "types": [
+    "business"
+   ],
+   "status": "event",
+   "origin": "watch",
+   "strength": 1,
+   "url": "",
    "person": "",
    "role": ""
   },
@@ -9341,78 +10541,6 @@
   },
   {
    "date": "2026-12-25",
-   "company": "Inventive Retail Group",
-   "title": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
-   "types": [
-    "hiring",
-    "competitor"
-   ],
-   "status": "client",
-   "origin": "watch",
-   "strength": 3,
-   "url": "",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "СДЭК",
-   "title": "Адресат отчёта 08.12: 07.12 открыта вакансия CRM-маркетолога. Статус касания в pipeline.json не отмечен.",
-   "types": [
-    "hiring"
-   ],
-   "status": "vacancy",
-   "origin": "watch",
-   "strength": 3,
-   "url": "",
-   "person": "",
-   "role": "Анна Панарина"
-  },
-  {
-   "date": "2026-12-25",
-   "company": "Протеко Россия",
-   "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
-   "types": [
-    "hiring"
-   ],
-   "status": "vacancy",
-   "origin": "watch",
-   "strength": 3,
-   "url": "",
-   "person": "",
-   "role": "директор по маркетингу"
-  },
-  {
-   "date": "2026-12-25",
-   "company": "2ГИС",
-   "title": "18.12.2026 вакансия Ведущий CRM-маркетолог: переезд на новую инфраструктуру, триггерные сценарии на своей CDP",
-   "types": [
-    "hiring",
-    "readiness"
-   ],
-   "status": "vacancy",
-   "origin": "watch",
-   "strength": 3,
-   "url": "",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "Хайерлэб",
-   "title": "вакансия 139588576 от 17.12, на сайте нет контактов",
-   "types": [
-    "hiring"
-   ],
-   "status": "vacancy",
-   "origin": "watch",
-   "strength": 3,
-   "url": "",
-   "person": "",
-   "role": "CRM-маркетолог"
-  },
-  {
-   "date": "2026-12-25",
    "company": "Ведомости",
    "title": "В России могут начать проверять творческие задания на ЕГЭ при помощи ИИ - право на апелляцию сохранится",
    "types": [
@@ -9464,90 +10592,6 @@
    "origin": "feed",
    "strength": 2,
    "url": "https://t.me/adindex/29760",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "METRO Россия",
-   "title": "Перестройка структуры управления, маркетинг за Александром Федосовым. Сигнал сильный, но третий FMCG-ритейл в дне 11.12, снят по лимиту две на отрасль.",
-   "types": [
-    "people"
-   ],
-   "status": "event",
-   "origin": "watch",
-   "strength": 2,
-   "url": "",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "АкадемСити",
-   "title": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
-   "types": [
-    "competitor"
-   ],
-   "status": "client",
-   "origin": "watch",
-   "strength": 2,
-   "url": "",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "VK",
-   "title": "15.12 перешла в VK из Арнест ЮниРусь, работает в коммерческом департаменте по FMCG. Это продажи рекламы, не CRM VK.",
-   "types": [
-    "people"
-   ],
-   "status": "event",
-   "origin": "watch",
-   "strength": 2,
-   "url": "",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "КИОН",
-   "title": "18.12.2026 Илья Бурец назначен генеральным продюсером, должность восстановлена",
-   "types": [
-    "people"
-   ],
-   "status": "event",
-   "origin": "watch",
-   "strength": 2,
-   "url": "",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "ВинЛаб",
-   "title": "клиент Mindbox, участник эфира 08.12, отсеян при лимите 10 карточек",
-   "types": [
-    "competitor"
-   ],
-   "status": "client",
-   "origin": "watch",
-   "strength": 2,
-   "url": "",
-   "person": "",
-   "role": ""
-  },
-  {
-   "date": "2026-12-25",
-   "company": "Домклик",
-   "title": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
-   "types": [
-    "hiring"
-   ],
-   "status": "vacancy",
-   "origin": "watch",
-   "strength": 1,
-   "url": "",
    "person": "",
    "role": ""
   },
@@ -10744,259 +11788,6 @@
    "url": "https://ryazan.hh.ru/vacancy/139786752",
    "person": "роль без имени",
    "role": "Senior CRM маркетолог (e-commerce), вакансия от 11.12.2026"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "Банк Санкт-Петербург",
-   "title": "Банк открыл вакансию «Руководитель управления CRM и CVM» в Санкт-Петербурге. В описании: управление кампаниями, сегментация клиентской базы, CVM-модели, рост повторных продаж в рознице и малом бизнесе, руководство командой CRM-мен",
-   "types": [
-    "hiring",
-    "competitor",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/137962521",
-   "person": "роль без имени",
-   "role": "Руководитель управления CRM и CVM (вакансия открыта 12.12.2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "Паззл Инглиш Технолоджиз (Puzzle English)",
-   "title": "Puzzle English открыл вакансию системного и маркетингового аналитика с зарплатой от 200 000 рублей. Задача на стыке данных и маркетинга: связать продуктовые события, оплаты и коммуникации в одну картину.",
-   "types": [
-    "hiring"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140435942",
-   "person": "роль без имени",
-   "role": "Системный / Data / Маркетинговый аналитик, вакансия от 14.12.2026"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "METRO Россия",
-   "title": "METRO Россия сменила структуру управления: и.о. генерального директора стал Сергей Куропатов, в правление вошел Александр Федосов как директор по маркетингу и электронной коммерции. Компания заявила инвестиции в ИТ-платформы и кли",
-   "types": [
-    "people",
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.metro-cc.ru/about/press",
-   "person": "Александр Федосов",
-   "role": "директор по маркетингу и электронной коммерции"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "One+ (One Price Coffee)",
-   "title": "Сеть One Price Coffee перешла на бренд One+ и сменила CRM-систему вместе с технологической основой программы лояльности. Предзаказ через приложение подключен в 100 кофейнях, в ребрендинг вошли 155 точек из более 370. Гендиректор Н",
-   "types": [
-    "people",
-    "loyalty",
-    "product",
-    "business",
-    "cases"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.retail.ru/news/set-one-price-coffee-otkazalas-ot-kontseptsii-edinoy-tseny-12-noyabrya-2026-284368/",
-   "person": "Наталья Кисимова",
-   "role": "генеральный директор сети One+"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "Gulliver Group (Gulliver)",
-   "title": "В кейсе Retail.ru Любаев рассказал, что в 2026 году группа отказалась от регулярных массовых промо в пользу индивидуальных предложений: сеть собирает данные о ребёнке (пол, возраст) и истории покупок, чтобы не давать скидку тем, к",
-   "types": [
-    "competitor",
-    "business",
-    "cases"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.retail.ru/cases/chetyre-dilemmy-marketinga-perekryestok-il-de-bote-gulliver-group-i-tutu-o-vovlechenii-ii-skidkakh-i/",
-   "person": "Никита Любаев",
-   "role": "директор по маркетингу и электронной коммерции"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "ИЛЬ ДЕ БОТЭ",
-   "title": "В кейсе Retail.ru Косарева рассказала, что email остаётся основным каналом сети, мессенджеры дают меньший отклик, а ставка смещается с максимальной скидки на контент и частоту контактов. Компания тестирует контентные письма против",
-   "types": [
-    "business",
-    "cases"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.retail.ru/cases/chetyre-dilemmy-marketinga-perekryestok-il-de-bote-gulliver-group-i-tutu-o-vovlechenii-ii-skidkakh-i/",
-   "person": "Анна Косарева",
-   "role": "руководитель департамента управления отношениями с клиентами"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "Туту.ру (Глобус Медиа)",
-   "title": "В кейсе Retail.ru Николаев рассказал, что за год объём коммуникаций вырос в десять раз. Команда построила внутренние сервисы: оркестратор «Маэстро», который решает, когда и в каком канале отправлять, исключает неактуальные сообщен",
-   "types": [
-    "hiring",
-    "business",
-    "cases"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.retail.ru/cases/chetyre-dilemmy-marketinga-perekryestok-il-de-bote-gulliver-group-i-tutu-o-vovlechenii-ii-skidkakh-i/",
-   "person": "Александр Николаев",
-   "role": "руководитель CRM сервиса"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "WebZaim (ООО МКК Академическая, ФинтехПартнер)",
-   "title": "МФО WebZaim ищет CRM-маркетолога на удаленке, 201-500 сотрудников. В обязанностях прямо: помогать во внедрении и настройке CDP-платформы. В требованиях опыт CDP (Mindbox, Altcraft), ESP (Unisender, Sendsay), сегментация, триггерны",
-   "types": [
-    "hiring",
-    "competitor",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://alion.io/job/webzaim-crm-marketolog-4",
-   "person": "роль без имени",
-   "role": "CRM-маркетолог, вакансия от 02.12.2026"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "X5 Group",
-   "title": "Х5 внедрила собственную технологическую платформу для программы лояльности. Баллы «Х5 Клуба» за покупки в магазинах и в онлайн-доставке раньше начислялись до двух суток, теперь почти мгновенно. Архитектура рассчитана на масштабиро",
-   "types": [
-    "loyalty",
-    "product",
-    "business",
-    "cases"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.ridus.ru/h5-vnedrila-platformu-dlya-mgnovennogo-nachisleniya-ballov-loyalnosti-1010770.html",
-   "person": "Михаил Ярцев",
-   "role": "управляющий директор бизнес-единицы «Х5 Клиентский опыт»"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "Магнит",
-   "title": "«Магнит» и Т2 объявили долгосрочное партнерство: эксклюзивный кешбэк 30% на категорию месяца для абонентов Т2, предложения в приложении ритейлера и в разделе «Выгода на связи» в приложении оператора. Если абонент не в «Магнит Плюс",
-   "types": [
-    "loyalty",
-    "product",
-    "business",
-    "pain"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://www.magnit.com/ru/media/press-releases/magnit-i-t2-obedinyayut-vozmozhnosti-riteyla-i-telekoma-v-ramkakh-dolgosrochnogo-partnerstva/",
-   "person": "Антон Маликов",
-   "role": "директор по развитию партнерских сетей «Магнит Плюс»"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "ВТБ",
-   "title": "ВТБ запустил в «ВТБ Онлайн» ИИ-агентов: они ведут диалог с клиентом, отвечают на вопросы по продуктам и подсказывают следующий шаг. Розничный блок банка называет это частью перехода к персональным предложениям внутри приложения, а",
-   "types": [
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://bankinform.ru/news/143931",
-   "person": "Георгий Горшков",
-   "role": "заместитель президента-председателя правления, розничный бизнес"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "GRI",
-   "title": "Наталья Дудина назначена директором по маркетингу бренда одежды для спорта и жизни GRI. До этого пять лет возглавляла маркетинг сервиса «Фитмост», работала в Inventive Retail Group и в школе онлайн-фитнеса #sekta. Для нас важны дв",
-   "types": [
-    "people",
-    "competitor",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://theblueprint.ru/career/43376",
-   "person": "Наталья Дудина",
-   "role": "директор по маркетингу"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "РСХБ-Интех (ИТ-контур Россельхозбанка)",
-   "title": "РСХБ-Интех, ИТ-компания экосистемы Россельхозбанка, открыла вакансию Team Lead CRM (РСХБ-Экосистема), Москва, опубликована 10.12.2026. Это senior-найм в CRM на экосистему, а не на один продукт: в задачи такого лида обычно входит с",
-   "types": [
-    "hiring"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140340250",
-   "person": "роль без имени",
-   "role": "Team Lead CRM, РСХБ-Экосистема"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "Rendez-Vous",
-   "title": "Rendez-Vous, федеральная сеть обуви и одежды более 100 магазинов плюс интернет-магазин, открыла вакансию CRM-маркетолога в Москве, публикация 10.12.2026. Сеть живет на сезонных коллекциях и программе лояльности, у нее есть отдельн",
-   "types": [
-    "hiring",
-    "loyalty",
-    "product",
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139737268",
-   "person": "роль без имени",
-   "role": "руководитель CRM, дирекция по маркетингу"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "SMart",
-   "title": "Федеральная сеть комиссионных магазинов SMart открыла вакансию CRM-маркетолога в Новосибирске с зарплатой от 200 000 рублей, публикация 08.12.2026. Сеть работает как комиссионные магазины и ломбард: около тридцати точек в Новосиби",
-   "types": [
-    "hiring",
-    "business",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139701469",
-   "person": "роль без имени",
-   "role": "руководитель CRM, Новосибирск"
-  },
-  {
-   "date": "2026-12-11",
-   "company": "GymTeam",
-   "title": "GymTeam (ООО ЛТВ), онлайн-фитнес с собственной платформой и сетью клубов-партнеров, открыла вакансию CRM-маркетолога (lifecycle) в Москве с зарплатой от 180 000, публикация 10.12.2026. Компания зарегистрировала свою платформу в ре",
-   "types": [
-    "hiring",
-    "business",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139851796",
-   "person": "роль без имени",
-   "role": "руководитель CRM, lifecycle-маркетинг"
   }
  ],
  "series": {
@@ -11036,7 +11827,7 @@
    4,
    10,
    14,
-   1
+   11
   ],
   "addressees": [
    0,
@@ -11055,7 +11846,7 @@
    4,
    9,
    10,
-   0
+   10
   ],
   "excluded": [
    0,
@@ -11074,7 +11865,7 @@
    3,
    6,
    5,
-   0
+   7
   ],
   "by_type": {
    "hiring": [
@@ -11094,7 +11885,7 @@
     1,
     5,
     6,
-    0
+    7
    ],
    "people": [
     0,
@@ -11132,7 +11923,7 @@
     0,
     2,
     1,
-    0
+    4
    ],
    "product": [
     0,
@@ -11151,7 +11942,7 @@
     1,
     2,
     2,
-    0
+    6
    ],
    "competitor": [
     0,
@@ -11170,7 +11961,7 @@
     1,
     4,
     1,
-    0
+    2
    ],
    "business": [
     0,
@@ -11189,7 +11980,7 @@
     3,
     4,
     8,
-    0
+    8
    ],
    "pain": [
     0,
@@ -11246,7 +12037,7 @@
     1,
     3,
     2,
-    0
+    5
    ],
    "speakers": [
     1,
@@ -11265,7 +12056,7 @@
     0,
     0,
     1,
-    0
+    1
    ],
    "cases": [
     0,
@@ -11284,7 +12075,7 @@
     0,
     5,
     6,
-    1
+    3
    ],
    "other": [
     0,
@@ -11419,13 +12210,13 @@
   }
  ],
  "journal": {
-  "count": 209,
+  "count": 232,
   "origins": {
+   "report": 117,
+   "excluded": 81,
    "feed": 12,
-   "report": 107,
-   "excluded": 74,
    "second_look": 3,
-   "watch": 13
+   "watch": 19
   }
  },
  "outcomes": {
