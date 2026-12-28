@@ -13,7 +13,7 @@
    "description": "Открытые вакансии CRM, CDP, лояльности, маркетинга и аналитики. Компания выделяет бюджет и строит команду.",
    "count": 63,
    "companies": 61,
-   "total": 89
+   "total": 90
   },
   {
    "id": "business",
@@ -157,8 +157,8 @@
  "totals": {
   "companies": 136,
   "companies_all": 154,
-  "events": 228,
-  "active_events": 157,
+  "events": 229,
+  "active_events": 158,
   "events_14d": 101,
   "events_7d": 53,
   "hot": 7,
@@ -2915,6 +2915,73 @@
    ]
   },
   {
+   "company": "Astro7 (Aura7)",
+   "key": "astro7",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 10,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 3
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерических консультаций, большая лояльная ауд",
+    "types": [
+     "hiring",
+     "product",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерич",
+     "types": [
+      "hiring",
+      "product",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "",
+     "title": "вакансия Growth-маркетолога с AI-агентами от 28.12, снята на лимит hh",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 140950474",
+     "url": "https://hh.ru/vacancy/140950474"
+    },
+    {
+     "label": "aura7.ru",
+     "url": "https://aura7.ru/"
+    }
+   ]
+  },
+  {
    "company": "О'Кей (ГК О'КЕЙ)",
    "key": "о кей",
    "status": "в отчёте",
@@ -3750,64 +3817,6 @@
     }
    ],
    "links": []
-  },
-  {
-   "company": "Astro7 (Aura7)",
-   "key": "astro7",
-   "status": "в отчёте",
-   "signal_count": 1,
-   "lead_count": 1,
-   "excluded_count": 1,
-   "watch_count": 0,
-   "hot_score": 8,
-   "last_date": "2026-12-28",
-   "types": [
-    {
-     "id": "hiring",
-     "count": 2
-    },
-    {
-     "id": "product",
-     "count": 1
-    },
-    {
-     "id": "business",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-28",
-    "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерических консультаций, большая лояльная ауд",
-    "types": [
-     "hiring",
-     "product",
-     "business"
-    ],
-    "origin": "report"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-28",
-     "title": "28 декабря онлайн-сервис эзотерических консультаций Astro7 (бренд Aura7, сайт aura7.ru) открыл вакансию Growth-маркетолога и AI Builder (140950474) в Москве. В тексте: один из крупнейших в России онлайн-сервисов эзотерич",
-     "types": [
-      "hiring",
-      "product",
-      "business"
-     ],
-     "origin": "report",
-     "status": "lead"
-    }
-   ],
-   "links": [
-    {
-     "label": "hh.ru, вакансия 140950474",
-     "url": "https://hh.ru/vacancy/140950474"
-    },
-    {
-     "label": "aura7.ru",
-     "url": "https://aura7.ru/"
-    }
-   ]
   },
   {
    "company": "Ozon",
@@ -9342,6 +9351,16 @@
    "url": ""
   },
   {
+   "company": "Astro7 (Aura7)",
+   "role": "вакансия Growth-маркетолога с AI-агентами от 28.12, снята на лимит hh",
+   "date": "",
+   "family": "CRM и маркетинг",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "вакансия Growth-маркетолога с AI-агентами от 28.12, снята на лимит hh",
+   "url": ""
+  },
+  {
    "company": "Домклик",
    "role": "Директор по маркетингу вакантен с июня 2026: Лисовский ушёл, преемник не назван, поиск идёт с апреля. Писать некому, но должность стратегическая.",
    "date": "",
@@ -9800,22 +9819,12 @@
    "origin": "report",
    "title": "Промлайн открыл вакансию менеджера по развитию клиентской базы в Нижнем Новгороде (hh.ru, 14.12.2026). Задачи: звонить существующим клиентам, обновлять контакты, возвращать спящих клиентов, находить новых и передавать на",
    "url": "https://ryazan.hh.ru/vacancy/140091867"
-  },
-  {
-   "company": "ТракМоторс",
-   "role": "Генеральный директор и владелец",
-   "date": "2026-12-16",
-   "family": "Другое",
-   "status": "lead",
-   "origin": "report",
-   "title": "ТракМоторс открыл две вакансии менеджеров по продажам B2B в Москве и Екатеринбурге (hh.ru, 16.12.2026). В задачах: работать со своей клиентской базой и расширять её, вести дебиторскую задолженность, выстраивать долгосроч",
-   "url": "https://ryazan.hh.ru/vacancy/140541406"
   }
  ],
  "role_families": [
   {
    "family": "CRM и маркетинг",
-   "count": 51
+   "count": 52
   },
   {
    "family": "Данные и CDP",
@@ -10335,6 +10344,20 @@
     "competitor"
    ],
    "status": "client",
+   "origin": "watch",
+   "strength": 2,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Astro7 (Aura7)",
+   "title": "вакансия Growth-маркетолога с AI-агентами от 28.12, снята на лимит hh",
+   "types": [
+    "hiring"
+   ],
+   "status": "vacancy",
    "origin": "watch",
    "strength": 2,
    "url": "",
@@ -11774,20 +11797,6 @@
    "url": "https://ryazan.hh.ru/vacancy/139885488",
    "person": "Дмитрий Поляков",
    "role": "Ректор Академии медицинского образования"
-  },
-  {
-   "date": "2026-12-14",
-   "company": "Праймфлора (Flor2u)",
-   "title": "Интернет-магазин цветов Flor2u ищет Senior CRM маркетолога в Москве с зарплатой 230 000 - 300 000 рублей. Это верхний диапазон для CRM в e-commerce и признак, что под функцию выделен серьезный бюджет и ждут быстрый рост повторных ",
-   "types": [
-    "hiring"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139786752",
-   "person": "роль без имени",
-   "role": "Senior CRM маркетолог (e-commerce), вакансия от 11.12.2026"
   }
  ],
  "series": {
@@ -12210,13 +12219,13 @@
   }
  ],
  "journal": {
-  "count": 233,
+  "count": 234,
   "origins": {
    "report": 117,
    "excluded": 82,
    "feed": 12,
    "second_look": 3,
-   "watch": 19
+   "watch": 20
   }
  },
  "outcomes": {
