@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 10:21",
+ "updated": "2026-12-28 10:23",
  "as_of": "2026-12-28",
  "period_start": "2026-10-06",
  "period_end": "2026-12-28",
@@ -157,7 +157,7 @@
  "totals": {
   "companies": 136,
   "companies_all": 154,
-  "events": 227,
+  "events": 228,
   "active_events": 157,
   "events_14d": 101,
   "events_7d": 53,
@@ -167,8 +167,8 @@
   "competitor_clients": 11,
   "people": 12,
   "reports": 15,
-  "addressees": 117,
-  "excluded": 81
+  "addressees": 116,
+  "excluded": 82
  },
  "hot": [
   {
@@ -3757,14 +3757,14 @@
    "status": "в отчёте",
    "signal_count": 1,
    "lead_count": 1,
-   "excluded_count": 0,
+   "excluded_count": 1,
    "watch_count": 0,
    "hot_score": 8,
    "last_date": "2026-12-28",
    "types": [
     {
      "id": "hiring",
-     "count": 1
+     "count": 2
     },
     {
      "id": "product",
@@ -11846,7 +11846,7 @@
    4,
    9,
    10,
-   10
+   9
   ],
   "excluded": [
    0,
@@ -11865,7 +11865,7 @@
    3,
    6,
    5,
-   7
+   8
   ],
   "by_type": {
    "hiring": [
@@ -12210,10 +12210,10 @@
   }
  ],
  "journal": {
-  "count": 232,
+  "count": 233,
   "origins": {
    "report": 117,
-   "excluded": 81,
+   "excluded": 82,
    "feed": 12,
    "second_look": 3,
    "watch": 19
