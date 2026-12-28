@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:32",
+ "updated": "2026-12-28 11:48",
  "as_of": "2026-12-28",
  "period_start": "2026-10-06",
  "period_end": "2026-12-28",
@@ -23,7 +23,7 @@
    "description": "Ребрендинг, запуск направлений, новые рынки и регионы, сделки, инвестиции, рост сети и ассортимента.",
    "count": 55,
    "companies": 53,
-   "total": 77
+   "total": 78
   },
   {
    "id": "readiness",
@@ -53,7 +53,7 @@
    "description": "Программы лояльности, баллы, кешбэк, кобренд, уровни, подписка и изменения в механиках.",
    "count": 21,
    "companies": 20,
-   "total": 28
+   "total": 29
   },
   {
    "id": "competitor",
@@ -71,9 +71,9 @@
    "short": "Кейсы",
    "color": "#80602f",
    "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
-   "count": 18,
-   "companies": 18,
-   "total": 25
+   "count": 19,
+   "companies": 19,
+   "total": 26
   },
   {
    "id": "other",
@@ -96,6 +96,16 @@
    "total": 6
   },
   {
+   "id": "speakers",
+   "label": "Спикеры и выступления",
+   "short": "Спикеры",
+   "color": "#2f7f7a",
+   "description": "Люди, которые выступают на конференциях, форумах, вебинарах и в подкастах по CRM, клиентскому маркетингу и электронной коммерции.",
+   "count": 4,
+   "companies": 4,
+   "total": 6
+  },
+  {
    "id": "people",
    "label": "Кадровые изменения",
    "short": "Люди",
@@ -103,17 +113,7 @@
    "description": "Назначения, переходы и уходы директоров по маркетингу, CRM, электронной коммерции и клиентскому опыту.",
    "count": 3,
    "companies": 3,
-   "total": 12
-  },
-  {
-   "id": "speakers",
-   "label": "Спикеры и выступления",
-   "short": "Спикеры",
-   "color": "#2f7f7a",
-   "description": "Люди, которые выступают на конференциях, форумах, вебинарах и в подкастах по CRM, клиентскому маркетингу и электронной коммерции.",
-   "count": 3,
-   "companies": 3,
-   "total": 5
+   "total": 13
   },
   {
    "id": "market",
@@ -157,15 +157,15 @@
  "totals": {
   "companies": 136,
   "companies_all": 154,
-  "events": 230,
-  "active_events": 159,
-  "events_14d": 102,
+  "events": 231,
+  "active_events": 160,
+  "events_14d": 103,
   "events_7d": 54,
   "hot": 8,
   "hiring": 64,
-  "loyalty": 29,
+  "loyalty": 30,
   "competitor_clients": 10,
-  "people": 12,
+  "people": 13,
   "reports": 15,
   "addressees": 116,
   "excluded": 82
@@ -1331,6 +1331,67 @@
     {
      "label": "Сайт М.Видео",
      "url": "https://www.mvideo.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Hoff",
+   "key": "hoff",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 14,
+   "last_date": "2026-12-21",
+   "types": [
+    {
+     "id": "speakers",
+     "count": 1
+    },
+    {
+     "id": "cases",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "title": "Кейс Hoff на «Дне Бренда 2026»: партнерство и общие витрины с данными",
+    "types": [
+     "speakers",
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-21",
+     "title": "Кейс Hoff на «Дне Бренда 2026»: партнерство и общие витрины с данными",
+     "types": [
+      "speakers",
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Hoff вышел на маркетплейс М.Видео: более 4 тыс. позиций, заказы принимают в Москве, Санкт-Петербурге, Екатеринбурге и Краснодаре.",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "AdIndex, 21.12.2026",
+     "url": "https://adindex.ru/case/2026/12/21/352307.phtml"
     }
    ]
   },
@@ -3828,6 +3889,64 @@
     }
    ],
    "links": []
+  },
+  {
+   "company": "PIMS",
+   "key": "pims",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 9,
+   "last_date": "2026-12-01",
+   "types": [
+    {
+     "id": "people",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "speakers",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-01",
+    "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
+    "types": [
+     "people",
+     "loyalty",
+     "speakers"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-01",
+     "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
+     "types": [
+      "people",
+      "loyalty",
+      "speakers"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sostav, 01.12.2026",
+     "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html"
+    },
+    {
+     "label": "Сайт PIMS",
+     "url": "https://pimstea.com/"
+    }
+   ]
   },
   {
    "company": "Ozon",
@@ -6721,6 +6840,58 @@
    ]
   },
   {
+   "company": "Агроном-сад",
+   "key": "агроном сад",
+   "status": "лента",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-10-06",
+   "types": [
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "speakers",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-10-06",
+    "title": "«Собрано в саду»: бренд «Агроном-сад» переходит от отгрузки урожая к потребительскому бренду",
+    "types": [
+     "business",
+     "speakers"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-10-06",
+     "title": "«Собрано в саду»: бренд «Агроном-сад» переходит от отгрузки урожая к потребительскому бренду",
+     "types": [
+      "business",
+      "speakers"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sostav, 06.10.2026",
+     "url": "https://www.sostav.ru/publication/intervyu-soyurano-v-sadu-87435.html"
+    },
+    {
+     "label": "Сайт бренда",
+     "url": "https://sobranovsadu.ru/"
+    }
+   ]
+  },
+  {
    "company": "Моя Сибирь",
    "key": "моя сибирь",
    "status": "второй заход",
@@ -6897,90 +7068,6 @@
     {
      "label": "tg/retailtoday",
      "url": "https://t.me/retailtoday/11237"
-    }
-   ]
-  },
-  {
-   "company": "Не все должны быть визионерами",
-   "key": "не все должны быть визионерами",
-   "status": "лента",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 5,
-   "last_date": "2026-12-01",
-   "types": [
-    {
-     "id": "speakers",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-01",
-    "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
-    "types": [
-     "speakers"
-    ],
-    "origin": "feed"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-01",
-     "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
-     "types": [
-      "speakers"
-     ],
-     "origin": "feed",
-     "status": "feed"
-    }
-   ],
-   "links": [
-    {
-     "label": "Sostav",
-     "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html"
-    }
-   ]
-  },
-  {
-   "company": "Забота как часть продукта",
-   "key": "забота как часть продукта",
-   "status": "лента",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 5,
-   "last_date": "2026-10-06",
-   "types": [
-    {
-     "id": "speakers",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-10-06",
-    "title": "«Забота как часть продукта»: интервью с Евгенией Паленовой",
-    "types": [
-     "speakers"
-    ],
-    "origin": "feed"
-   },
-   "recent_events": [
-    {
-     "date": "2026-10-06",
-     "title": "«Забота как часть продукта»: интервью с Евгенией Паленовой",
-     "types": [
-      "speakers"
-     ],
-     "origin": "feed",
-     "status": "feed"
-    }
-   ],
-   "links": [
-    {
-     "label": "Sostav",
-     "url": "https://www.sostav.ru/publication/intervyu-soyurano-v-sadu-87435.html"
     }
    ]
   },
@@ -8166,48 +8253,6 @@
    ]
   },
   {
-   "company": "Hoff",
-   "key": "hoff",
-   "status": "в отчёте",
-   "signal_count": 1,
-   "lead_count": 1,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 4,
-   "last_date": "2026-12-10",
-   "types": [
-    {
-     "id": "business",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-10",
-    "title": "Hoff вышел на маркетплейс М.Видео: более 4 тыс. позиций, заказы принимают в Москве, Санкт-Петербурге, Екатеринбурге и Краснодаре.",
-    "types": [
-     "business"
-    ],
-    "origin": "report"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "title": "Hoff вышел на маркетплейс М.Видео: более 4 тыс. позиций, заказы принимают в Москве, Санкт-Петербурге, Екатеринбурге и Краснодаре.",
-     "types": [
-      "business"
-     ],
-     "origin": "report",
-     "status": "lead"
-    }
-   ],
-   "links": [
-    {
-     "label": "RB.ru",
-     "url": "https://rb.ru/news/mebel-hoff-poyavilas-na-marketplejse-mvideo-zakazy-mozhno-oformit-v-chetyryoh-gorodah-rossii/"
-    }
-   ]
-  },
-  {
    "company": "Озерки (Эркафарм)",
    "key": "озерки",
    "status": "в отчёте",
@@ -9066,6 +9111,15 @@
    "quote": "сами продают платформу лояльности и коммуникаций, 380 сетей. Конкурент, а не клиент. Переведён в наблюдение как источник их клиентской базы.",
    "url": "",
    "status_company": "не взяли"
+  },
+  {
+   "company": "PIMS",
+   "status": "упоминание",
+   "count": 1,
+   "date": "2026-12-01",
+   "quote": "Летом 2026 года Надежда Божкова возглавила маркетинг PIMS. В интервью Sostav она называет своей задачей пересборку клиентской коммуникации: бренду важно понимать, где клиент узнает о PIMS, как с ним коммуницирует и что для него становится важным. У PIMS три ау",
+   "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html",
+   "status_company": "лента"
   }
  ],
  "competitor_groups": [
@@ -9984,6 +10038,15 @@
    "title": "01.12.2026 Наталья Денисова назначена директором по электронной коммерции Ленты. В разборе ecomhub приоритеты названы прямо: рост доли онлайна в общих продажах, эффективность трафика и конверсии, развитие партнерств с ци",
    "url": "https://www.lentagroup.ru/ru/media/news-and-press-releases/gruppa-lenta-obyavlyaet-o-naznachenii-direktora-po-elektronnoy-kommertsii/",
    "status": "lead"
+  },
+  {
+   "company": "PIMS",
+   "person": "Надежда Божкова",
+   "role": "директор по маркетингу PIMS",
+   "date": "2026-12-01",
+   "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
+   "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html",
+   "status": "feed"
   },
   {
    "company": "Яндекс",
@@ -11250,6 +11313,21 @@
    "role": "Руководитель продукта WB Chat"
   },
   {
+   "date": "2026-12-21",
+   "company": "Hoff",
+   "title": "Кейс Hoff на «Дне Бренда 2026»: партнерство и общие витрины с данными",
+   "types": [
+    "speakers",
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 3,
+   "url": "https://adindex.ru/case/2026/12/21/352307.phtml",
+   "person": "Кирилл Сухачев",
+   "role": "руководитель интернет-маркетинга Hoff"
+  },
+  {
    "date": "2026-12-18",
    "company": "Детский мир (ДМ-тех)",
    "title": "ДМ-тех, ИТ-контур ГК «Детский мир», открыл вакансию Team Lead ML персонализации (Москва). В описании: развивать ML-направление в e-commerce на десятки миллионов пользователей, управлять командой ML-инженеров, отвечать за рекоменда",
@@ -11863,22 +11941,6 @@
    "url": "https://ryazan.hh.ru/vacancy/136180789",
    "person": "Александр Спиридонов",
    "role": "Директор по электронной коммерции Faberlic, по публикации 2024 года"
-  },
-  {
-   "date": "2026-12-15",
-   "company": "Онлайн Фитнес (Ongym)",
-   "title": "Онлайн Фитнес открыл вакансию CRM-маркетолога с доходом от 200 000 рублей на испытательный срок. Задачи: повышать конверсию в первую покупку после регистрации и повторные продажи, сегментировать аудиторию, запускать цепочки в emai",
-   "types": [
-    "hiring",
-    "product",
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140461743",
-   "person": "Юлия Голубцова",
-   "role": "Генеральный директор, по данным ЕГРЮЛ"
   }
  ],
  "series": {
@@ -11913,7 +11975,7 @@
    16,
    15,
    6,
-   6,
+   7,
    14,
    4,
    10,
@@ -11980,7 +12042,7 @@
    ],
    "people": [
     0,
-    0,
+    1,
     0,
     1,
     0,
@@ -11999,7 +12061,7 @@
    ],
    "loyalty": [
     0,
-    0,
+    1,
     2,
     1,
     0,
@@ -12055,7 +12117,7 @@
     2
    ],
    "business": [
-    0,
+    1,
     0,
     1,
     3,
@@ -12142,7 +12204,7 @@
     0,
     1,
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -12161,7 +12223,7 @@
     1,
     1,
     1,
-    1,
+    2,
     1,
     0,
     5,
@@ -12190,122 +12252,13 @@
   }
  },
  "method": "Сигнал считается событием с датой, компанией и источником. В динамике учитываются события с датой; список наблюдения без даты входит в общий итог и профили компаний.",
- "review": [
-  {
-   "id": "4522e88655c423",
-   "company": "Легко собраться",
-   "company_key": "легко собраться",
-   "date": "2026-12-28",
-   "title": "Кейс «Легко собраться»: как с помощью пазла напомнили о ценности небольших пожертвований",
-   "origin": "feed",
-   "strength": 2,
-   "confidence": 0.6,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "95b639dfedfc8e",
-   "company": "Ведомости",
-   "company_key": "ведомости",
-   "date": "2026-12-25",
-   "title": "В России могут начать проверять творческие задания на ЕГЭ при помощи ИИ - право на апелляцию сохранится",
-   "origin": "feed",
-   "strength": 2,
-   "confidence": 0.6,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "f5e34e56b7d248",
-   "company": "Триколор",
-   "company_key": "триколор",
-   "date": "2026-12-25",
-   "title": "Кейс «Триколор»: системное присутствие в регионах через фестивали, квесты и кино",
-   "origin": "feed",
-   "strength": 2,
-   "confidence": 0.6,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "6a74d510a55b2f",
-   "company": "Мы улучшили LLM-модель",
-   "company_key": "мы улучшили llm модель",
-   "date": "2026-12-25",
-   "title": "«Мы улучшили LLM-модель», - гордится инженер проекта. Но как об этом рассказать широкой аудитории и превратить внедрение",
-   "origin": "feed",
-   "strength": 2,
-   "confidence": 0.6,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "24b77c7a11b6d3",
-   "company": "День Бренда",
-   "company_key": "день бренда",
-   "date": "2026-12-25",
-   "title": "Все кейсы с конференции «День Бренда» в одной подборке Собрали выступления представителей брендов и агентств, которые",
-   "origin": "feed",
-   "strength": 2,
-   "confidence": 0.6,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "a0371205c7f71b",
-   "company": "Магнит",
-   "company_key": "магнит",
-   "date": "2026-12-16",
-   "title": "Пара новостей про технологии у FMCG-ритейлеров. • «Магнит» развернул Лею на всю торговую сеть. ИИ-ассистент помогает сот",
-   "origin": "feed",
-   "strength": 2,
-   "confidence": 0.6,
-   "reason": "нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "6be0434e528d89",
-   "company": "последней миле",
-   "company_key": "последней миле",
-   "date": "2026-12-11",
-   "title": "Пара зарубежных партнерств. • Ocado Group и Marks & Spencer наконец договорились . Компании вели финансовый спор, касающ",
-   "origin": "feed",
-   "strength": 3,
-   "confidence": 0.72,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "1c0408378dd903",
-   "company": "Не все должны быть визионерами",
-   "company_key": "не все должны быть визионерами",
-   "date": "2026-12-01",
-   "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
-   "origin": "feed",
-   "strength": 3,
-   "confidence": 0.72,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  },
-  {
-   "id": "7149c5d3ae0547",
-   "company": "Забота как часть продукта",
-   "company_key": "забота как часть продукта",
-   "date": "2026-10-06",
-   "title": "«Забота как часть продукта»: интервью с Евгенией Паленовой",
-   "origin": "feed",
-   "strength": 3,
-   "confidence": 0.72,
-   "reason": "новая компания, нет ссылки",
-   "status": "на проверке"
-  }
- ],
+ "review": [],
  "journal": {
-  "count": 237,
+  "count": 238,
   "origins": {
    "report": 120,
    "excluded": 82,
-   "feed": 12,
+   "feed": 13,
    "second_look": 3,
    "watch": 20
   }
