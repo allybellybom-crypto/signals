@@ -625,3 +625,34 @@ h1 a.h1link:hover{color:var(--blue)}
 .sum-expert ul{margin:0;padding-left:20px}
 .sum-expert li{font-size:13.5px;line-height:1.5;margin-bottom:6px}
 @media(max-width:760px){.sum-metrics,.sum-cuts{grid-template-columns:1fr}}
+
+/* unified filter pills */
+.co-filters,.ev-filters,.watch-filters,.sl-filters,.an-filters{display:flex;flex-wrap:wrap;gap:6px}
+.co-filters{margin:0 0 14px}
+.ev-filters{margin:4px 0 12px}
+.watch-filters,.sl-filters{margin:0 0 14px}
+.an-filters{margin:12px 0 0}
+.co-filters button,.ev-filters button,.watch-filters button,.sl-filters button,.an-filters button{
+  appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fbf9f4;color:#43413c;border-radius:999px;
+  padding:6px 12px;font:inherit;font-size:12.5px;line-height:1.2;cursor:pointer;
+  transition:background .12s,border-color .12s,color .12s;
+}
+.co-filters button:hover,.ev-filters button:hover,.watch-filters button:hover,.sl-filters button:hover,.an-filters button:hover{
+  background:#fffdf9;border-color:#b9b2a3;color:var(--ink)
+}
+.co-filters button:focus-visible,.ev-filters button:focus-visible,.watch-filters button:focus-visible,.sl-filters button:focus-visible,.an-filters button:focus-visible{
+  outline:2px solid var(--blue);outline-offset:2px
+}
+.co-filters button.on,.ev-filters button.on,.watch-filters button.on,.sl-filters button.on,.an-filters button.on{
+  background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600
+}
+.co-filters button.on:hover,.ev-filters button.on:hover,.watch-filters button.on:hover,.sl-filters button.on:hover,.an-filters button.on:hover{
+  background:var(--ink);border-color:var(--ink);color:#fff
+}
+.co-filters button span,.co-filters button b,.ev-filters button span,.ev-filters button b,
+.watch-filters button span,.watch-filters button b,.sl-filters button span,.sl-filters button b,
+.an-filters button span,.an-filters button b{font-variant-numeric:tabular-nums;font-weight:inherit;opacity:.72}
+.co-filters button.on span,.co-filters button.on b,.ev-filters button.on span,.ev-filters button.on b,
+.watch-filters button.on span,.watch-filters button.on b,.sl-filters button.on span,.sl-filters button.on b,
+.an-filters button.on span,.an-filters button.on b{opacity:.78}
