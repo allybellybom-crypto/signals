@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:59",
+ "updated": "2026-12-28 12:06",
  "as_of": "2026-12-28",
  "period_start": "2026-10-06",
  "period_end": "2026-12-28",
@@ -21,9 +21,9 @@
    "short": "Рост",
    "color": "#5a6b2f",
    "description": "Ребрендинг, запуск направлений, новые рынки и регионы, сделки, инвестиции, рост сети и ассортимента.",
-   "count": 55,
-   "companies": 53,
-   "total": 78
+   "count": 57,
+   "companies": 55,
+   "total": 80
   },
   {
    "id": "readiness",
@@ -41,9 +41,9 @@
    "short": "Продукт",
    "color": "#1f5f8b",
    "description": "Новые приложения, личные кабинеты, чат-боты, каналы коммуникаций, персонализация и рекомендации.",
-   "count": 26,
-   "companies": 25,
-   "total": 38
+   "count": 27,
+   "companies": 26,
+   "total": 39
   },
   {
    "id": "loyalty",
@@ -51,19 +51,9 @@
    "short": "Лояльность",
    "color": "#b06a1f",
    "description": "Программы лояльности, баллы, кешбэк, кобренд, уровни, подписка и изменения в механиках.",
-   "count": 21,
-   "companies": 20,
+   "count": 22,
+   "companies": 21,
    "total": 29
-  },
-  {
-   "id": "cases",
-   "label": "Кейсы и внедрения",
-   "short": "Кейсы",
-   "color": "#80602f",
-   "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
-   "count": 19,
-   "companies": 19,
-   "total": 26
   },
   {
    "id": "competitor",
@@ -74,6 +64,16 @@
    "count": 18,
    "companies": 18,
    "total": 34
+  },
+  {
+   "id": "cases",
+   "label": "Кейсы и внедрения",
+   "short": "Кейсы",
+   "color": "#80602f",
+   "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
+   "count": 18,
+   "companies": 18,
+   "total": 25
   },
   {
    "id": "other",
@@ -96,24 +96,24 @@
    "total": 6
   },
   {
-   "id": "speakers",
-   "label": "Спикеры и выступления",
-   "short": "Спикеры",
-   "color": "#2f7f7a",
-   "description": "Люди, которые выступают на конференциях, форумах, вебинарах и в подкастах по CRM, клиентскому маркетингу и электронной коммерции.",
-   "count": 4,
-   "companies": 4,
-   "total": 6
-  },
-  {
    "id": "people",
    "label": "Кадровые изменения",
    "short": "Люди",
    "color": "#7a4b8f",
    "description": "Назначения, переходы и уходы директоров по маркетингу, CRM, электронной коммерции и клиентскому опыту.",
+   "count": 4,
+   "companies": 4,
+   "total": 13
+  },
+  {
+   "id": "speakers",
+   "label": "Спикеры и выступления",
+   "short": "Спикеры",
+   "color": "#2f7f7a",
+   "description": "Люди, которые выступают на конференциях, форумах, вебинарах и в подкастах по CRM, клиентскому маркетингу и электронной коммерции.",
    "count": 3,
    "companies": 3,
-   "total": 13
+   "total": 4
   },
   {
    "id": "market",
@@ -159,15 +159,15 @@
   "companies_all": 154,
   "events": 231,
   "active_events": 160,
-  "events_14d": 103,
-  "events_7d": 54,
+  "events_14d": 104,
+  "events_7d": 56,
   "hot": 8,
   "hiring": 64,
   "loyalty": 30,
   "competitor_clients": 10,
   "people": 13,
   "reports": 15,
-  "addressees": 116,
+  "addressees": 118,
   "excluded": 82
  },
  "hot": [
@@ -1331,67 +1331,6 @@
     {
      "label": "Сайт М.Видео",
      "url": "https://www.mvideo.ru/"
-    }
-   ]
-  },
-  {
-   "company": "Hoff",
-   "key": "hoff",
-   "status": "в отчёте",
-   "signal_count": 2,
-   "lead_count": 1,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 14,
-   "last_date": "2026-12-21",
-   "types": [
-    {
-     "id": "speakers",
-     "count": 1
-    },
-    {
-     "id": "cases",
-     "count": 1
-    },
-    {
-     "id": "business",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-21",
-    "title": "Кейс Hoff на «Дне Бренда 2026»: партнерство и общие витрины с данными",
-    "types": [
-     "speakers",
-     "cases"
-    ],
-    "origin": "feed"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-21",
-     "title": "Кейс Hoff на «Дне Бренда 2026»: партнерство и общие витрины с данными",
-     "types": [
-      "speakers",
-      "cases"
-     ],
-     "origin": "feed",
-     "status": "feed"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "Hoff вышел на маркетплейс М.Видео: более 4 тыс. позиций, заказы принимают в Москве, Санкт-Петербурге, Екатеринбурге и Краснодаре.",
-     "types": [
-      "business"
-     ],
-     "origin": "report",
-     "status": "lead"
-    }
-   ],
-   "links": [
-    {
-     "label": "AdIndex, 21.12.2026",
-     "url": "https://adindex.ru/case/2026/12/21/352307.phtml"
     }
    ]
   },
@@ -2928,6 +2867,67 @@
    ]
   },
   {
+   "company": "Hoff",
+   "key": "hoff",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 2,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 11,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    },
+    {
+     "id": "product",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "21.12 на конференции «День Бренда 2026» Кирилл Сухачев, руководитель интернет-маркетинга Hoff, рассказал о партнёрстве, доверии и общих витринах с данными. У Hoff своя база покупателей и медиа. 10.12 компания вышла на маркетплейс М.Видео с более чем 4 тыс. поз",
+    "types": [
+     "product",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "21.12 на конференции «День Бренда 2026» Кирилл Сухачев, руководитель интернет-маркетинга Hoff, рассказал о партнёрстве, доверии и общих витринах с данными. У Hoff своя база покупателей и медиа. 10.12 компания вышла на ма",
+     "types": [
+      "product",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Hoff вышел на маркетплейс М.Видео: более 4 тыс. позиций, заказы принимают в Москве, Санкт-Петербурге, Екатеринбурге и Краснодаре.",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "AdIndex, 21.12.2026",
+     "url": "https://adindex.ru/case/2026/12/21/352307.phtml"
+    },
+    {
+     "label": "RB.ru, 10.12.2026",
+     "url": "https://rb.ru/news/mebel-hoff-poyavilas-na-marketplejse-mvideo-zakazy-mozhno-oformit-v-chetyryoh-gorodah-rossii/"
+    }
+   ]
+  },
+  {
    "company": "СДЭК",
    "key": "сдэк",
    "status": "второй заход",
@@ -3891,64 +3891,6 @@
    "links": []
   },
   {
-   "company": "PIMS",
-   "key": "pims",
-   "status": "лента",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 9,
-   "last_date": "2026-12-01",
-   "types": [
-    {
-     "id": "people",
-     "count": 1
-    },
-    {
-     "id": "loyalty",
-     "count": 1
-    },
-    {
-     "id": "speakers",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-01",
-    "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
-    "types": [
-     "people",
-     "loyalty",
-     "speakers"
-    ],
-    "origin": "feed"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-01",
-     "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
-     "types": [
-      "people",
-      "loyalty",
-      "speakers"
-     ],
-     "origin": "feed",
-     "status": "feed"
-    }
-   ],
-   "links": [
-    {
-     "label": "Sostav, 01.12.2026",
-     "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html"
-    },
-    {
-     "label": "Сайт PIMS",
-     "url": "https://pimstea.com/"
-    }
-   ]
-  },
-  {
    "company": "Ozon",
    "key": "ozon",
    "status": "в отчёте",
@@ -3997,6 +3939,64 @@
     {
      "label": "Oborot.ru, 25.12.2026",
      "url": "https://oborot.ru/news/ozon-hochet-poluchat-s-sellerov-dengi-za-kazhduyu-plombu-na-odezhde-i286281.html"
+    }
+   ]
+  },
+  {
+   "company": "PIMS",
+   "key": "pims",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 8,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "people",
+     "count": 1
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "01.12 Sostav опубликовал интервью с Надеждой Божковой, которая летом 2026 года возглавила маркетинг PIMS. Она называет задачей пересборку клиентской коммуникации: бренду нужно понимать, где гость узнаёт о PIMS, как с ним говорят и что для него важно. У компани",
+    "types": [
+     "people",
+     "loyalty",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "01.12 Sostav опубликовал интервью с Надеждой Божковой, которая летом 2026 года возглавила маркетинг PIMS. Она называет задачей пересборку клиентской коммуникации: бренду нужно понимать, где гость узнаёт о PIMS, как с ним",
+     "types": [
+      "people",
+      "loyalty",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sostav, 01.12.2026",
+     "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html"
+    },
+    {
+     "label": "Сайт PIMS",
+     "url": "https://pimstea.com/"
     }
    ]
   },
@@ -8867,6 +8867,15 @@
    "status_company": "в отчёте"
   },
   {
+   "company": "PIMS",
+   "status": "упоминание",
+   "count": 1,
+   "date": "2026-12-28",
+   "quote": "01.12 Sostav опубликовал интервью с Надеждой Божковой, которая летом 2026 года возглавила маркетинг PIMS. Она называет задачей пересборку клиентской коммуникации: бренду нужно понимать, где гость узнаёт о PIMS, как с ним говорят и что для него важно. У компани",
+   "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html",
+   "status_company": "в отчёте"
+  },
+  {
    "company": "Fix Price",
    "status": "программа",
    "count": 2,
@@ -9099,15 +9108,6 @@
    "quote": "сами продают платформу лояльности и коммуникаций, 380 сетей. Конкурент, а не клиент. Переведён в наблюдение как источник их клиентской базы.",
    "url": "",
    "status_company": "не взяли"
-  },
-  {
-   "company": "PIMS",
-   "status": "упоминание",
-   "count": 1,
-   "date": "2026-12-01",
-   "quote": "Летом 2026 года Надежда Божкова возглавила маркетинг PIMS. В интервью Sostav она называет своей задачей пересборку клиентской коммуникации: бренду важно понимать, где клиент узнает о PIMS, как с ним коммуницирует и что для него становится важным. У PIMS три ау",
-   "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html",
-   "status_company": "лента"
   }
  ],
  "competitor_groups": [
@@ -9965,6 +9965,15 @@
  ],
  "people": [
   {
+   "company": "PIMS",
+   "person": "Надежда Божкова",
+   "role": "директор по маркетингу PIMS",
+   "date": "2026-12-28",
+   "title": "01.12 Sostav опубликовал интервью с Надеждой Божковой, которая летом 2026 года возглавила маркетинг PIMS. Она называет задачей пересборку клиентской коммуникации: бренду нужно понимать, где гость узнаёт о PIMS, как с ним",
+   "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html",
+   "status": "lead"
+  },
+  {
    "company": "О'Кей (ГК О'КЕЙ)",
    "person": "Имя не найдено",
    "role": "Директор по маркетингу или директор по клиентскому опыту, выход через пресс-службу и LinkedIn по компании О'Кей",
@@ -10026,15 +10035,6 @@
    "title": "01.12.2026 Наталья Денисова назначена директором по электронной коммерции Ленты. В разборе ecomhub приоритеты названы прямо: рост доли онлайна в общих продажах, эффективность трафика и конверсии, развитие партнерств с ци",
    "url": "https://www.lentagroup.ru/ru/media/news-and-press-releases/gruppa-lenta-obyavlyaet-o-naznachenii-direktora-po-elektronnoy-kommertsii/",
    "status": "lead"
-  },
-  {
-   "company": "PIMS",
-   "person": "Надежда Божкова",
-   "role": "директор по маркетингу PIMS",
-   "date": "2026-12-01",
-   "title": "«Не все должны быть визионерами»: интервью с Надеждой Божковой, PIMS",
-   "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html",
-   "status": "feed"
   },
   {
    "company": "Яндекс",
@@ -10271,6 +10271,37 @@
    "url": "https://www.sostav.ru/publication/kejs-trikolor-89745.html",
    "person": "",
    "role": "Директор по маркетингу или руководитель клиентского маркетинга НАО «Национальная спутниковая компания», поиск в LinkedIn по компании Триколор"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "PIMS",
+   "title": "01.12 Sostav опубликовал интервью с Надеждой Божковой, которая летом 2026 года возглавила маркетинг PIMS. Она называет задачей пересборку клиентской коммуникации: бренду нужно понимать, где гость узнаёт о PIMS, как с ним говорят и",
+   "types": [
+    "people",
+    "loyalty",
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://www.sostav.ru/publication/ne-vse-dolzhny-byt-vizionerami-intervyu-s-nadezhdoj-bozhkovoj-direktorom-po-marketingu-pims-89047.html",
+   "person": "Надежда Божкова",
+   "role": "директор по маркетингу PIMS"
+  },
+  {
+   "date": "2026-12-28",
+   "company": "Hoff",
+   "title": "21.12 на конференции «День Бренда 2026» Кирилл Сухачев, руководитель интернет-маркетинга Hoff, рассказал о партнёрстве, доверии и общих витринах с данными. У Hoff своя база покупателей и медиа. 10.12 компания вышла на маркетплейс ",
+   "types": [
+    "product",
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://adindex.ru/case/2026/12/21/352307.phtml",
+   "person": "Кирилл Сухачев",
+   "role": "руководитель интернет-маркетинга Hoff"
   },
   {
    "date": "2026-12-28",
@@ -11299,21 +11330,6 @@
    "role": "Руководитель продукта WB Chat"
   },
   {
-   "date": "2026-12-21",
-   "company": "Hoff",
-   "title": "Кейс Hoff на «Дне Бренда 2026»: партнерство и общие витрины с данными",
-   "types": [
-    "speakers",
-    "cases"
-   ],
-   "status": "feed",
-   "origin": "feed",
-   "strength": 3,
-   "url": "https://adindex.ru/case/2026/12/21/352307.phtml",
-   "person": "Кирилл Сухачев",
-   "role": "руководитель интернет-маркетинга Hoff"
-  },
-  {
    "date": "2026-12-18",
    "company": "Детский мир (ДМ-тех)",
    "title": "ДМ-тех, ИТ-контур ГК «Детский мир», открыл вакансию Team Lead ML персонализации (Москва). В описании: развивать ML-направление в e-commerce на десятки миллионов пользователей, управлять командой ML-инженеров, отвечать за рекоменда",
@@ -11910,29 +11926,11 @@
    "url": "https://ryazan.hh.ru/vacancy/138759704",
    "person": "Игорь Соломатин",
    "role": "Директор по маркетингу и коммуникациям ГК «Просвещение», с мая 2026"
-  },
-  {
-   "date": "2026-12-15",
-   "company": "Faberlic",
-   "title": "ООО «Эксперт», аккредитованный ИТ-подрядчик Faberlic, открыл вакансию CRM/email-маркетолога в отдел онлайн-маркетинга. Требуют опыт работы в Mindbox и с базами рассылок от 500 000 адресов. Задачи: CRM-стратегия, триггерные цепочки",
-   "types": [
-    "hiring",
-    "product",
-    "competitor",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/136180789",
-   "person": "Александр Спиридонов",
-   "role": "Директор по электронной коммерции Faberlic, по публикации 2024 года"
   }
  ],
  "series": {
   "dates": [
    "2026-10-06",
-   "2026-12-01",
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
@@ -11951,7 +11949,6 @@
   ],
   "total": [
    1,
-   1,
    4,
    3,
    10,
@@ -11961,15 +11958,14 @@
    16,
    15,
    6,
-   7,
+   6,
    14,
    4,
    10,
    13,
-   13
+   15
   ],
   "addressees": [
-   0,
    0,
    4,
    3,
@@ -11985,10 +11981,9 @@
    4,
    9,
    10,
-   9
+   11
   ],
   "excluded": [
-   0,
    0,
    6,
    3,
@@ -12009,7 +12004,6 @@
   "by_type": {
    "hiring": [
     0,
-    0,
     4,
     0,
     5,
@@ -12028,7 +12022,6 @@
    ],
    "people": [
     0,
-    1,
     0,
     1,
     0,
@@ -12043,11 +12036,10 @@
     0,
     0,
     2,
-    0
+    1
    ],
    "loyalty": [
     0,
-    1,
     2,
     1,
     0,
@@ -12062,10 +12054,9 @@
     0,
     2,
     1,
-    5
+    6
    ],
    "product": [
-    0,
     0,
     3,
     3,
@@ -12081,10 +12072,9 @@
     1,
     2,
     2,
-    6
+    7
    ],
    "competitor": [
-    0,
     0,
     4,
     0,
@@ -12104,7 +12094,6 @@
    ],
    "business": [
     1,
-    0,
     1,
     3,
     5,
@@ -12119,10 +12108,9 @@
     3,
     4,
     8,
-    10
+    12
    ],
    "pain": [
-    0,
     0,
     0,
     0,
@@ -12147,7 +12135,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -12160,7 +12147,6 @@
     0
    ],
    "readiness": [
-    0,
     0,
     2,
     1,
@@ -12180,7 +12166,6 @@
    ],
    "speakers": [
     1,
-    1,
     0,
     0,
     0,
@@ -12190,7 +12175,7 @@
     0,
     1,
     0,
-    1,
+    0,
     0,
     0,
     0,
@@ -12202,14 +12187,13 @@
     0,
     0,
     0,
-    0,
     2,
     4,
     0,
     1,
     1,
     1,
-    2,
+    1,
     1,
     0,
     5,
@@ -12217,7 +12201,6 @@
     3
    ],
    "other": [
-    0,
     0,
     0,
     0,
@@ -12240,9 +12223,9 @@
  "method": "Сигнал считается событием с датой, компанией и источником. В динамике учитываются события с датой; список наблюдения без даты входит в общий итог и профили компаний.",
  "review": [],
  "journal": {
-  "count": 238,
+  "count": 240,
   "origins": {
-   "report": 120,
+   "report": 122,
    "excluded": 82,
    "feed": 13,
    "second_look": 3,
