@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28 16:40",
- "as_of": "2026-12-28",
+ "updated": "2026-12-29 10:21",
+ "as_of": "2026-12-29",
  "period_start": "2026-10-06",
- "period_end": "2026-12-28",
+ "period_end": "2026-12-29",
  "note": "Журнал событий и справочник компаний. События из отчётов, списка наблюдения, второго захода и ежедневной ленты.",
  "groups": [
   {
@@ -11,9 +11,9 @@
    "short": "Найм",
    "color": "#1d5c4a",
    "description": "Открытые вакансии CRM, CDP, лояльности, маркетинга и аналитики. Компания выделяет бюджет и строит команду.",
-   "count": 68,
-   "companies": 66,
-   "total": 94
+   "count": 66,
+   "companies": 64,
+   "total": 98
   },
   {
    "id": "business",
@@ -21,9 +21,9 @@
    "short": "Рост",
    "color": "#5a6b2f",
    "description": "Ребрендинг, запуск направлений, новые рынки и регионы, сделки, инвестиции, рост сети и ассортимента.",
-   "count": 59,
-   "companies": 58,
-   "total": 81
+   "count": 62,
+   "companies": 61,
+   "total": 88
   },
   {
    "id": "readiness",
@@ -31,9 +31,9 @@
    "short": "Готовность",
    "color": "#2f6f62",
    "description": "Повторные покупки, удержание, отток, единый профиль, сегментация, качество данных и работа с базой.",
-   "count": 42,
-   "companies": 42,
-   "total": 53
+   "count": 43,
+   "companies": 43,
+   "total": 57
   },
   {
    "id": "product",
@@ -41,9 +41,9 @@
    "short": "Продукт",
    "color": "#1f5f8b",
    "description": "Новые приложения, личные кабинеты, чат-боты, каналы коммуникаций, персонализация и рекомендации.",
-   "count": 30,
-   "companies": 29,
-   "total": 42
+   "count": 31,
+   "companies": 30,
+   "total": 46
   },
   {
    "id": "cases",
@@ -51,9 +51,9 @@
    "short": "Кейсы",
    "color": "#80602f",
    "description": "Опубликованные кейсы, внедрения CRM, CDP и программ лояльности, миграции и измеримые результаты.",
-   "count": 29,
-   "companies": 28,
-   "total": 36
+   "count": 31,
+   "companies": 29,
+   "total": 38
   },
   {
    "id": "loyalty",
@@ -63,7 +63,7 @@
    "description": "Программы лояльности, баллы, кешбэк, кобренд, уровни, подписка и изменения в механиках.",
    "count": 24,
    "companies": 24,
-   "total": 31
+   "total": 32
   },
   {
    "id": "competitor",
@@ -71,9 +71,9 @@
    "short": "Конкуренты",
    "color": "#8b3a2f",
    "description": "Компании, у которых подтвержден или упоминается стек конкурента, а также кейсы, спикеры и вакансии с названием платформы.",
-   "count": 20,
-   "companies": 20,
-   "total": 36
+   "count": 19,
+   "companies": 19,
+   "total": 38
   },
   {
    "id": "other",
@@ -121,8 +121,8 @@
    "short": "Рынок",
    "color": "#55506a",
    "description": "152-ФЗ, персональные данные, маркировка рекламы, ограничения, импортозамещение, уход вендоров и on-prem.",
-   "count": 2,
-   "companies": 2,
+   "count": 1,
+   "companies": 1,
    "total": 2
   }
  ],
@@ -155,19 +155,19 @@
   "other": "#8a857a"
  },
  "totals": {
-  "companies": 123,
-  "companies_all": 167,
-  "events": 236,
-  "active_events": 170,
+  "companies": 129,
+  "companies_all": 175,
+  "events": 253,
+  "active_events": 178,
   "events_14d": 116,
-  "events_7d": 68,
+  "events_7d": 61,
   "hot": 6,
-  "hiring": 68,
-  "loyalty": 33,
+  "hiring": 66,
+  "loyalty": 34,
   "competitor_clients": 10,
   "people": 13,
-  "reports": 15,
-  "excluded": 82
+  "reports": 16,
+  "excluded": 91
  },
  "hot": [
   {
@@ -176,13 +176,17 @@
    "status": "в отчёте",
    "signal_count": 4,
    "lead_count": 1,
-   "excluded_count": 2,
+   "excluded_count": 3,
    "watch_count": 1,
    "hot_score": 29,
-   "last_date": "2026-12-28",
+   "last_date": "2026-12-29",
    "types": [
     {
      "id": "business",
+     "count": 2
+    },
+    {
+     "id": "pain",
      "count": 2
     },
     {
@@ -199,10 +203,6 @@
     },
     {
      "id": "product",
-     "count": 1
-    },
-    {
-     "id": "pain",
      "count": 1
     },
     {
@@ -600,16 +600,16 @@
    "company": "РОСТ",
    "key": "рост",
    "status": "лента",
-   "signal_count": 2,
+   "signal_count": 3,
    "lead_count": 0,
    "excluded_count": 0,
    "watch_count": 0,
-   "hot_score": 9,
+   "hot_score": 11,
    "last_date": "2026-12-28",
    "types": [
     {
      "id": "cases",
-     "count": 2
+     "count": 3
     }
    ],
    "latest": {
@@ -624,6 +624,15 @@
     {
      "date": "2026-12-28",
      "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "Кейс BIODERMA и Hybrid: как раскрыть силу креатива и повысить Brand Awareness",
      "types": [
       "cases"
      ],
@@ -655,13 +664,17 @@
    "status": "в отчёте",
    "signal_count": 4,
    "lead_count": 1,
-   "excluded_count": 2,
+   "excluded_count": 3,
    "watch_count": 1,
    "hot_score": 29,
-   "last_date": "2026-12-28",
+   "last_date": "2026-12-29",
    "types": [
     {
      "id": "business",
+     "count": 2
+    },
+    {
+     "id": "pain",
      "count": 2
     },
     {
@@ -678,10 +691,6 @@
     },
     {
      "id": "product",
-     "count": 1
-    },
-    {
-     "id": "pain",
      "count": 1
     },
     {
@@ -1014,6 +1023,88 @@
    ]
   },
   {
+   "company": "М.Видео (бренд Эльдорадо)",
+   "key": "м видео",
+   "status": "в отчёте",
+   "signal_count": 3,
+   "lead_count": 2,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 17,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "business",
+     "count": 3
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-09",
+    "title": "М.Видео-Эльдорадо перезапустила Эльдо на собственной платформе М.Тех. Новые микросервисы отвечают за поиск, каталог, карточки товаров, рекомендации, оформление заказов и оплату. Ключевые страницы работают до 10 раз быстрее. Ассортимент вышел за пределы бытовой",
+    "types": [
+     "loyalty",
+     "product",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-09",
+     "title": "М.Видео-Эльдорадо перезапустила Эльдо на собственной платформе М.Тех. Новые микросервисы отвечают за поиск, каталог, карточки товаров, рекомендации, оформление заказов и оплату. Ключевые страницы работают до 10 раз быстр",
+     "types": [
+      "loyalty",
+      "product",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "Retail.ru: «М.Видео» масштабирует сервис экспресс-доставки «М.Курьер» на три новых города.",
+     "types": [
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "",
+     "title": "17.12 переход к маркетплейсу и долги перед поставщиками 16,6 млрд, кредиторы говорят о банкротстве. Писать рано",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": [
+    {
+     "label": "Пресс-релиз М.Видео-Эльдорадо",
+     "url": "https://www.mvideoeldorado.ru/ru/press-centr/press-relizy/detail/4493"
+    },
+    {
+     "label": "ComNews",
+     "url": "https://www.comnews.ru/content/240866/2026-12-08/2026-w49/eldorado-pereehal-na-mtech"
+    }
+   ]
+  },
+  {
    "company": "Лента",
    "key": "лента",
    "status": "в отчёте",
@@ -1161,79 +1252,6 @@
     {
      "label": "РБК Новосибирск",
      "url": "https://nsk.rbc.ru/nsk/15/12/2026/6b211d2755e53f66ce4f0805"
-    }
-   ]
-  },
-  {
-   "company": "М.Видео (бренд Эльдорадо)",
-   "key": "м видео",
-   "status": "в отчёте",
-   "signal_count": 2,
-   "lead_count": 2,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 15,
-   "last_date": "2026-12-24",
-   "types": [
-    {
-     "id": "business",
-     "count": 2
-    },
-    {
-     "id": "loyalty",
-     "count": 1
-    },
-    {
-     "id": "product",
-     "count": 1
-    },
-    {
-     "id": "readiness",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-09",
-    "title": "М.Видео-Эльдорадо перезапустила Эльдо на собственной платформе М.Тех. Новые микросервисы отвечают за поиск, каталог, карточки товаров, рекомендации, оформление заказов и оплату. Ключевые страницы работают до 10 раз быстрее. Ассортимент вышел за пределы бытовой",
-    "types": [
-     "loyalty",
-     "product",
-     "business",
-     "readiness"
-    ],
-    "origin": "report"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-09",
-     "title": "М.Видео-Эльдорадо перезапустила Эльдо на собственной платформе М.Тех. Новые микросервисы отвечают за поиск, каталог, карточки товаров, рекомендации, оформление заказов и оплату. Ключевые страницы работают до 10 раз быстр",
-     "types": [
-      "loyalty",
-      "product",
-      "business",
-      "readiness"
-     ],
-     "origin": "report",
-     "status": "lead"
-    },
-    {
-     "date": "2026-12-24",
-     "title": "Retail.ru: «М.Видео» масштабирует сервис экспресс-доставки «М.Курьер» на три новых города.",
-     "types": [
-      "business"
-     ],
-     "origin": "report",
-     "status": "lead"
-    }
-   ],
-   "links": [
-    {
-     "label": "Пресс-релиз М.Видео-Эльдорадо",
-     "url": "https://www.mvideoeldorado.ru/ru/press-centr/press-relizy/detail/4493"
-    },
-    {
-     "label": "ComNews",
-     "url": "https://www.comnews.ru/content/240866/2026-12-08/2026-w49/eldorado-pereehal-na-mtech"
     }
    ]
   },
@@ -1600,6 +1618,144 @@
     {
      "label": "Справка RuStore",
      "url": "https://www.rustore.ru/help/users/loyalty-program"
+    }
+   ]
+  },
+  {
+   "company": "Технопарк Офис",
+   "key": "технопарк офис",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 12,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    },
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "22 и 23 декабря Технопарк Офис открыл две вакансии в отдел продвижения: CRM-маркетолог (141055157, Москва, от 175 000) и CRM/Email-маркетолог (140197975, Москва, от 130 000), обе активны 29.12.2026. В первой прямо требуется опыт CDP, в том числе Mindbox: анали",
+    "types": [
+     "hiring",
+     "product",
+     "competitor",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-29",
+     "title": "22 и 23 декабря Технопарк Офис открыл две вакансии в отдел продвижения: CRM-маркетолог (141055157, Москва, от 175 000) и CRM/Email-маркетолог (140197975, Москва, от 130 000), обе активны 29.12.2026. В первой прямо требуе",
+     "types": [
+      "hiring",
+      "product",
+      "competitor",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 141055157",
+     "url": "https://ryazan.hh.ru/vacancy/141055157"
+    },
+    {
+     "label": "hh.ru, вакансия 140197975",
+     "url": "https://ryazan.hh.ru/vacancy/140197975"
+    }
+   ]
+  },
+  {
+   "company": "Альфадженис",
+   "key": "альфадженис",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 12,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "competitor",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "28 декабря Альфадженис открыл вакансию «Бренд-менеджер/CRM маркетолог» (141133247, Москва, 150 000 рублей на руки, опубликована 28.12.2026 в 18:04). Задачи: разработка промо-акций и анализ их эффективности, ценообразование по продуктам, анализ конкурентного ок",
+    "types": [
+     "hiring",
+     "product",
+     "competitor",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-29",
+     "title": "28 декабря Альфадженис открыл вакансию «Бренд-менеджер/CRM маркетолог» (141133247, Москва, 150 000 рублей на руки, опубликована 28.12.2026 в 18:04). Задачи: разработка промо-акций и анализ их эффективности, ценообразован",
+     "types": [
+      "hiring",
+      "product",
+      "competitor",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 141133247",
+     "url": "https://ryazan.hh.ru/vacancy/141133247"
+    },
+    {
+     "label": "Альфадженис, контакты",
+     "url": "https://agenyz.ru/about/contacts"
     }
    ]
   },
@@ -2798,15 +2954,82 @@
    ]
   },
   {
+   "company": "Протеко Россия",
+   "key": "протеко россия",
+   "status": "в отчёте",
+   "signal_count": 2,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 1,
+   "hot_score": 11,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 2
+    },
+    {
+     "id": "loyalty",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "16 декабря на hh вышла вакансия 140505773 «Директор по маркетингу и рекламе (e-com)», Москва. ГК Протеко это дистрибьютор стоматологических товаров и сервисов, на сайте заявлены опт, сервис, лояльность и акции. Кандидат 17.12 не вошёл в отчёт из-за дневного ли",
+    "types": [
+     "hiring",
+     "loyalty",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-29",
+     "title": "16 декабря на hh вышла вакансия 140505773 «Директор по маркетингу и рекламе (e-com)», Москва. ГК Протеко это дистрибьютор стоматологических товаров и сервисов, на сайте заявлены опт, сервис, лояльность и акции. Кандидат ",
+     "types": [
+      "hiring",
+      "loyalty",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    },
+    {
+     "date": "",
+     "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
+     "types": [
+      "hiring"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 140505773",
+     "url": "https://hh.ru/vacancy/140505773"
+    },
+    {
+     "label": "ГК Протеко, сайт",
+     "url": "https://protecogroup.com/"
+    }
+   ]
+  },
+  {
    "company": "СДЭК",
    "key": "сдэк",
    "status": "второй заход",
    "signal_count": 2,
    "lead_count": 0,
-   "excluded_count": 1,
+   "excluded_count": 2,
    "watch_count": 1,
    "hot_score": 11,
-   "last_date": "2026-12-28",
+   "last_date": "2026-12-29",
    "types": [
     {
      "id": "hiring",
@@ -2814,7 +3037,7 @@
     },
     {
      "id": "other",
-     "count": 1
+     "count": 2
     }
    ],
    "latest": {
@@ -2853,6 +3076,128 @@
     {
      "label": "hh: вакансия СДЭК 140155008, CRM-маркетолог",
      "url": "https://hh.ru/vacancy/140155008"
+    }
+   ]
+  },
+  {
+   "company": "РОСТ",
+   "key": "рост",
+   "status": "лента",
+   "signal_count": 3,
+   "lead_count": 0,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 11,
+   "last_date": "2026-12-28",
+   "types": [
+    {
+     "id": "cases",
+     "count": 3
+    }
+   ],
+   "latest": {
+    "date": "2026-12-28",
+    "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+    "types": [
+     "cases"
+    ],
+    "origin": "feed"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-28",
+     "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "Кейс BIODERMA и Hybrid: как раскрыть силу креатива и повысить Brand Awareness",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "Интернет-магазин получил рост продаж +252% и снижение ДРР на 33% благодаря предиктивной оптимизации",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Habr news",
+     "url": "https://habr.com/ru/companies/ru_mts/articles/1126020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126020"
+    }
+   ]
+  },
+  {
+   "company": "О'Кей (ГК О'КЕЙ)",
+   "key": "о кей",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 2,
+   "watch_count": 0,
+   "hot_score": 10,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "other",
+     "count": 2
+    },
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "people",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-25",
+    "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора магазина до дивизионного директора. Назн",
+    "types": [
+     "hiring",
+     "people",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-25",
+     "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора ",
+     "types": [
+      "hiring",
+      "people",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "Telegram, AdIndex",
+     "url": "https://t.me/adindex/29734"
+    },
+    {
+     "label": "Oborot.ru",
+     "url": "https://oborot.ru/news/gendirektorom-okej-naznachen-byvshij-rukovoditel-odnogo-iz-magazinov-lenta-i286794.html"
     }
    ]
   },
@@ -3045,68 +3390,6 @@
     {
      "label": "careers.rmixed.ru",
      "url": "https://careers.rmixed.ru/"
-    }
-   ]
-  },
-  {
-   "company": "О'Кей (ГК О'КЕЙ)",
-   "key": "о кей",
-   "status": "в отчёте",
-   "signal_count": 1,
-   "lead_count": 1,
-   "excluded_count": 1,
-   "watch_count": 0,
-   "hot_score": 10,
-   "last_date": "2026-12-28",
-   "types": [
-    {
-     "id": "hiring",
-     "count": 1
-    },
-    {
-     "id": "people",
-     "count": 1
-    },
-    {
-     "id": "business",
-     "count": 1
-    },
-    {
-     "id": "other",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-25",
-    "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора магазина до дивизионного директора. Назн",
-    "types": [
-     "hiring",
-     "people",
-     "business"
-    ],
-    "origin": "report"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-25",
-     "title": "24-25.12 «О'Кей» объявила о смене гендиректора: Евгений Джумаев назначен на пять лет с 30 декабря 2026 года, до 29 декабря 2031 года, он сменил Андрея Кришнева. Джумаев 13 лет работал в «Ленте», прошёл путь от директора ",
-     "types": [
-      "hiring",
-      "people",
-      "business"
-     ],
-     "origin": "report",
-     "status": "lead"
-    }
-   ],
-   "links": [
-    {
-     "label": "Telegram, AdIndex",
-     "url": "https://t.me/adindex/29734"
-    },
-    {
-     "label": "Oborot.ru",
-     "url": "https://oborot.ru/news/gendirektorom-okej-naznachen-byvshij-rukovoditel-odnogo-iz-magazinov-lenta-i286794.html"
     }
    ]
   },
@@ -4038,6 +4321,53 @@
    ]
   },
   {
+   "company": "СберЗдоровье",
+   "key": "сберздоровье",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 9,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 2
+    },
+    {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "вакансия младшего CRM-маркетолога 28.12, третий медицинский при лимите два, перенесён в наблюдение",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "28.12 вакансия младшего CRM-маркетолога: каналы email, push, SMS, Max, опыт CDP и базы от 1 млн. Снято на лимит отрасли, третий медицинский за день",
+     "types": [
+      "hiring",
+      "product",
+      "readiness"
+     ],
+     "origin": "watch",
+     "status": "vacancy"
+    }
+   ],
+   "links": []
+  },
+  {
    "company": "Вита",
    "key": "вита",
    "status": "не взяли",
@@ -4089,53 +4419,118 @@
    "links": []
   },
   {
-   "company": "РОСТ",
-   "key": "рост",
-   "status": "лента",
-   "signal_count": 2,
-   "lead_count": 0,
+   "company": "Ашан Ритейл Россия",
+   "key": "ашан ритейл россия",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
    "excluded_count": 0,
    "watch_count": 0,
-   "hot_score": 9,
-   "last_date": "2026-12-28",
+   "hot_score": 8,
+   "last_date": "2026-12-29",
    "types": [
     {
+     "id": "product",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
      "id": "cases",
-     "count": 2
+     "count": 1
     }
    ],
    "latest": {
-    "date": "2026-12-28",
-    "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+    "date": "2026-12-29",
+    "title": "28 декабря CNews сообщил: «Ашан Ритейл Россия» вместе с интегратором «Клиентоматика» внедрила и продолжает развивать систему управления B2B-продажами на российской low-code платформе BPMSoft (холдинг Lansoft). В CRM автоматизированы лиды и контрагенты, сделки,",
     "types": [
+     "product",
+     "business",
      "cases"
     ],
-    "origin": "feed"
+    "origin": "report"
    },
    "recent_events": [
     {
-     "date": "2026-12-28",
-     "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+     "date": "2026-12-29",
+     "title": "28 декабря CNews сообщил: «Ашан Ритейл Россия» вместе с интегратором «Клиентоматика» внедрила и продолжает развивать систему управления B2B-продажами на российской low-code платформе BPMSoft (холдинг Lansoft). В CRM авто",
      "types": [
+      "product",
+      "business",
       "cases"
      ],
-     "origin": "feed",
-     "status": "feed"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "Интернет-магазин получил рост продаж +252% и снижение ДРР на 33% благодаря предиктивной оптимизации",
-     "types": [
-      "cases"
-     ],
-     "origin": "feed",
-     "status": "feed"
+     "origin": "report",
+     "status": "lead"
     }
    ],
    "links": [
     {
-     "label": "Habr news",
-     "url": "https://habr.com/ru/companies/ru_mts/articles/1126020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126020"
+     "label": "CNews, 28.12.2026",
+     "url": "https://www.cnews.ru/news/line/2026-12-28_ashan_ritejl_rossiya_avtomatizirovala"
+    },
+    {
+     "label": "Ашан Ритейл Россия, сайт",
+     "url": "https://www.auchan.ru/"
+    }
+   ]
+  },
+  {
+   "company": "Maxler",
+   "key": "maxler",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 8,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 2
+    },
+    {
+     "id": "business",
+     "count": 1
+    },
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "17 декабря на hh вышла вакансия 140574593 «E-commerce & CRM Manager», Москва. Вакансия оформлена на ИП, за брендом спортивного питания Maxler по реестру стоит ООО «ГРИНСПОРТ». Бренд продаёт протеины, креатин, витамины и добавки через сайт maxler.ru и маркетпле",
+    "types": [
+     "hiring",
+     "business",
+     "readiness"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-29",
+     "title": "17 декабря на hh вышла вакансия 140574593 «E-commerce & CRM Manager», Москва. Вакансия оформлена на ИП, за брендом спортивного питания Maxler по реестру стоит ООО «ГРИНСПОРТ». Бренд продаёт протеины, креатин, витамины и ",
+     "types": [
+      "hiring",
+      "business",
+      "readiness"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 140574593",
+     "url": "https://hh.ru/vacancy/140574593"
+    },
+    {
+     "label": "Maxler, контакты",
+     "url": "https://maxler.ru/about-us/contacts/"
     }
    ]
   },
@@ -4423,61 +4818,6 @@
     {
      "label": "aura7.ru",
      "url": "https://aura7.ru/"
-    }
-   ]
-  },
-  {
-   "company": "Протеко Россия",
-   "key": "протеко россия",
-   "status": "второй заход",
-   "signal_count": 2,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 1,
-   "hot_score": 8,
-   "last_date": "2026-12-28",
-   "types": [
-    {
-     "id": "hiring",
-     "count": 2
-    }
-   ],
-   "latest": {
-    "date": "2026-12-17",
-    "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
-    "types": [
-     "hiring"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [
-    {
-     "date": "",
-     "title": "16.12 на профильном ресурсе открыта вакансия директора по маркетингу, шестая вакансия за день, вне hh.",
-     "types": [
-      "hiring"
-     ],
-     "origin": "watch",
-     "status": "vacancy"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
-     "types": [
-      "hiring"
-     ],
-     "origin": "excluded",
-     "status": "excluded"
-    }
-   ],
-   "links": [
-    {
-     "label": "Вакансия hh",
-     "url": "https://hh.ru/vacancy/140505773"
-    },
-    {
-     "label": "Сайт и контакты",
-     "url": "https://protecogroup.com/"
     }
    ]
   },
@@ -6094,6 +6434,58 @@
    ]
   },
   {
+   "company": "Лендер-Инвест",
+   "key": "лендер инвест",
+   "status": "в отчёте",
+   "signal_count": 1,
+   "lead_count": 1,
+   "excluded_count": 0,
+   "watch_count": 0,
+   "hot_score": 6,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    },
+    {
+     "id": "business",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "28 декабря на hh вышла вакансия 140542579 «Маркетолог в инвестиционную платформу» (Москва, опубликована 28.12.2026 в 11:05). Задачи: формировать и исполнять стратегию привлечения розничных и квалифицированных инвесторов в краудлендинг, руководить командами dig",
+    "types": [
+     "hiring",
+     "business"
+    ],
+    "origin": "report"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-29",
+     "title": "28 декабря на hh вышла вакансия 140542579 «Маркетолог в инвестиционную платформу» (Москва, опубликована 28.12.2026 в 11:05). Задачи: формировать и исполнять стратегию привлечения розничных и квалифицированных инвесторов ",
+     "types": [
+      "hiring",
+      "business"
+     ],
+     "origin": "report",
+     "status": "lead"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh.ru, вакансия 140542579",
+     "url": "https://ryazan.hh.ru/vacancy/140542579"
+    },
+    {
+     "label": "Лендер-Инвест, сайт",
+     "url": "https://lender-invest.ru/"
+    }
+   ]
+  },
+  {
    "company": "РЕСО-Гарантия",
    "key": "ресо гарантия",
    "status": "в отчёте",
@@ -6594,52 +6986,6 @@
     {
      "label": "hh.ru",
      "url": "https://hh.ru/vacancy/139890789"
-    }
-   ]
-  },
-  {
-   "company": "Maxler",
-   "key": "maxler",
-   "status": "второй заход",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 6,
-   "last_date": "2026-12-17",
-   "types": [
-    {
-     "id": "hiring",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-17",
-    "title": "E-commerce & CRM Manager, Москва. Вакансия оформлена на ИП, малый работодатель.",
-    "types": [
-     "hiring"
-    ],
-    "origin": "second_look"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-17",
-     "title": "E-commerce & CRM Manager, Москва. Вакансия оформлена на ИП, малый работодатель.",
-     "types": [
-      "hiring"
-     ],
-     "origin": "second_look",
-     "status": "return"
-    }
-   ],
-   "links": [
-    {
-     "label": "Вакансия hh",
-     "url": "https://hh.ru/vacancy/140574593"
-    },
-    {
-     "label": "Контакты",
-     "url": "https://maxler.ru/about-us/contacts/"
     }
    ]
   },
@@ -7194,6 +7540,89 @@
    ]
   },
   {
+   "company": "GOODDOM",
+   "key": "gooddom",
+   "status": "не взяли",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 1,
+   "hot_score": 5,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "business",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "публикация про выручку на маркетплейсах есть, сайт и каналы не подтверждены",
+    "types": [
+     "business"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "",
+     "title": "28.12 New Retail: мебельный бренд вырос на маркетплейсах и контрактной фабрике, выручка июля 202 млн рублей. Сайт и контакты не подтверждены, домены на продаже",
+     "types": [
+      "business"
+     ],
+     "origin": "watch",
+     "status": "event"
+    }
+   ],
+   "links": []
+  },
+  {
+   "company": "Dau Relationship Marketing",
+   "key": "dau relationship marketing",
+   "status": "второй заход",
+   "signal_count": 1,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 5,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "other",
+     "count": 2
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "title": "CRM-агентство, не клиент и не работодатель платформы",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [
+    {
+     "date": "2026-12-22",
+     "title": "CRM-агентство, не клиент и не работодатель платформы",
+     "types": [
+      "other"
+     ],
+     "origin": "excluded",
+     "status": "excluded"
+    }
+   ],
+   "links": [
+    {
+     "label": "hh: вакансия 140883050, руководитель отдела CRM-маркетинга",
+     "url": "https://hh.ru/vacancy/140883050"
+    },
+    {
+     "label": "hh: работодатель 3805596, Dau Relationship Marketing",
+     "url": "https://hh.ru/employer/3805596"
+    }
+   ]
+  },
+  {
    "company": "Город",
    "key": "город",
    "status": "лента",
@@ -7320,52 +7749,6 @@
     {
      "label": "hh: работодатель 11954628, Моя Сибирь",
      "url": "https://hh.ru/employer/11954628"
-    }
-   ]
-  },
-  {
-   "company": "Dau Relationship Marketing",
-   "key": "dau relationship marketing",
-   "status": "второй заход",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 5,
-   "last_date": "2026-12-22",
-   "types": [
-    {
-     "id": "other",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-22",
-    "title": "CRM-агентство, не клиент и не работодатель платформы",
-    "types": [
-     "other"
-    ],
-    "origin": "excluded"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-22",
-     "title": "CRM-агентство, не клиент и не работодатель платформы",
-     "types": [
-      "other"
-     ],
-     "origin": "excluded",
-     "status": "excluded"
-    }
-   ],
-   "links": [
-    {
-     "label": "hh: вакансия 140883050, руководитель отдела CRM-маркетинга",
-     "url": "https://hh.ru/vacancy/140883050"
-    },
-    {
-     "label": "hh: работодатель 3805596, Dau Relationship Marketing",
-     "url": "https://hh.ru/employer/3805596"
     }
    ]
   },
@@ -7781,48 +8164,6 @@
    "links": []
   },
   {
-   "company": "Ашан Ритейл Россия",
-   "key": "ашан ритейл россия",
-   "status": "лента",
-   "signal_count": 1,
-   "lead_count": 0,
-   "excluded_count": 0,
-   "watch_count": 0,
-   "hot_score": 4,
-   "last_date": "2026-12-28",
-   "types": [
-    {
-     "id": "cases",
-     "count": 1
-    }
-   ],
-   "latest": {
-    "date": "2026-12-28",
-    "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
-    "types": [
-     "cases"
-    ],
-    "origin": "feed"
-   },
-   "recent_events": [
-    {
-     "date": "2026-12-28",
-     "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
-     "types": [
-      "cases"
-     ],
-     "origin": "feed",
-     "status": "feed"
-    }
-   ],
-   "links": [
-    {
-     "label": "CNews",
-     "url": "https://www.cnews.ru/news/line/2026-12-28_ashan_ritejl_rossiya_avtomatizirovala"
-    }
-   ]
-  },
-  {
    "company": "Легко собраться",
    "key": "легко собраться",
    "status": "лента",
@@ -8121,42 +8462,44 @@
    ]
   },
   {
-   "company": "Технопарк Офис",
-   "key": "технопарк офис",
-   "status": "второй заход",
-   "signal_count": 0,
+   "company": "МАХ",
+   "key": "мах",
+   "status": "лента",
+   "signal_count": 1,
    "lead_count": 0,
-   "excluded_count": 2,
+   "excluded_count": 0,
    "watch_count": 0,
    "hot_score": 4,
    "last_date": "2026-12-24",
    "types": [
     {
-     "id": "competitor",
-     "count": 1
-    },
-    {
-     "id": "other",
+     "id": "cases",
      "count": 1
     }
    ],
    "latest": {
     "date": "2026-12-24",
-    "title": "два найма подряд, один с Mindbox; сайт 401; разобрано во Втором заходе",
+    "title": "ИИ стал обязательной темой российских тех-конференций. Пора представлять результаты",
     "types": [
-     "competitor"
+     "cases"
     ],
-    "origin": "excluded"
+    "origin": "feed"
    },
-   "recent_events": [],
+   "recent_events": [
+    {
+     "date": "2026-12-24",
+     "title": "ИИ стал обязательной темой российских тех-конференций. Пора представлять результаты",
+     "types": [
+      "cases"
+     ],
+     "origin": "feed",
+     "status": "feed"
+    }
+   ],
    "links": [
     {
-     "label": "hh: вакансия 141055157, CRM-маркетолог (Mindbox)",
-     "url": "https://hh.ru/vacancy/141055157"
-    },
-    {
-     "label": "hh: вакансия 140197975, CRM/Email-маркетолог",
-     "url": "https://hh.ru/vacancy/140197975"
+     "label": "Inc Russia",
+     "url": "https://incrussia.ru/news/ii-stal-obyazatelnoj-temoj-rossijskih-teh-konferentsij-pora-predstavlyat-rezultaty/"
     }
    ]
   },
@@ -8987,6 +9330,87 @@
    ]
   },
   {
+   "company": "Спорт Групп",
+   "key": "спорт групп",
+   "status": "не взяли",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "hiring",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "вакансия с нуля по CRM сильная, но сайта и подтверждённых контактов нет, работодатель на hh без сайта",
+    "types": [
+     "hiring"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": []
+  },
+  {
+   "company": "Montevista",
+   "key": "montevista",
+   "status": "не взяли",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "readiness",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "кадровое агентство, executive search для финтеха, CDP не покупает",
+    "types": [
+     "readiness"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": []
+  },
+  {
+   "company": "Московская биржа",
+   "key": "московская биржа",
+   "status": "не взяли",
+   "signal_count": 0,
+   "lead_count": 0,
+   "excluded_count": 1,
+   "watch_count": 0,
+   "hot_score": 2,
+   "last_date": "2026-12-29",
+   "types": [
+    {
+     "id": "other",
+     "count": 1
+    }
+   ],
+   "latest": {
+    "date": "2026-12-29",
+    "title": "сигнал MCP-сервера ушёл в отдельный контур LMCraft",
+    "types": [
+     "other"
+    ],
+    "origin": "excluded"
+   },
+   "recent_events": [],
+   "links": []
+  },
+  {
    "company": "Додо Пицца",
    "key": "додо пицца",
    "status": "второй заход",
@@ -9494,6 +9918,16 @@
  ],
  "loyalty": [
   {
+   "company": "Протеко Россия",
+   "company_key": "протеко россия",
+   "status": "упоминание",
+   "count": 1,
+   "date": "2026-12-29",
+   "quote": "16 декабря на hh вышла вакансия 140505773 «Директор по маркетингу и рекламе (e-com)», Москва. ГК Протеко это дистрибьютор стоматологических товаров и сервисов, на сайте заявлены опт, сервис, лояльность и акции. Кандидат 17.12 не вошёл в отчёт из-за дневного ли",
+   "url": "https://hh.ru/vacancy/140505773",
+   "status_company": "в отчёте"
+  },
+  {
    "company": "ТОИНБИ",
    "company_key": "тоинби",
    "status": "программа",
@@ -9827,7 +10261,7 @@
  "competitor_groups": [
   {
    "vendor": "Mindbox",
-   "total": 35,
+   "total": 36,
    "clients": 10,
    "items": [
     {
@@ -9905,6 +10339,24 @@
    ],
    "mentions": [
     {
+     "company": "Технопарк Офис",
+     "date": "2026-12-29",
+     "quote": "22 и 23 декабря Технопарк Офис открыл две вакансии в отдел продвижения: CRM-маркетолог (141055157, Москва, от 175 000) и CRM/Email-маркетолог (140197975, Москва, от 130 000), обе активны 29.12.2026. В первой прямо требуе",
+     "confirmed": false,
+     "origin": "report",
+     "status": "lead",
+     "url": "https://ryazan.hh.ru/vacancy/141055157"
+    },
+    {
+     "company": "Альфадженис",
+     "date": "2026-12-29",
+     "quote": "28 декабря Альфадженис открыл вакансию «Бренд-менеджер/CRM маркетолог» (141133247, Москва, 150 000 рублей на руки, опубликована 28.12.2026 в 18:04). Задачи: разработка промо-акций и анализ их эффективности, ценообразован",
+     "confirmed": false,
+     "origin": "report",
+     "status": "lead",
+     "url": "https://ryazan.hh.ru/vacancy/141133247"
+    },
+    {
      "company": "ИНВИТРО",
      "date": "2026-12-28",
      "quote": "28 декабря ИНВИТРО открыла две вакансии в московском офисе: старший CRM-менеджер и CRM-менеджер (141119538, 141119686, опубликованы 28.12.2026). Старший разрабатывает CRM-план по направлениям, ведёт коммуникации по жизне",
@@ -9953,24 +10405,6 @@
      "company": "АкадемСити",
      "date": "2026-12-28",
      "quote": "Клиент Mindbox, вытаскивали домены из спама, open rate был около 7% при медиане 9,6%. В интервью CMO называет работу с CRM-базой первым фокусом 2026 года и говорит, что WhatsApp перестал быть каналом.",
-     "confirmed": true,
-     "origin": "watch",
-     "status": "client",
-     "url": ""
-    },
-    {
-     "company": "Inventive Retail Group",
-     "date": "2026-12-28",
-     "quote": "Клиент Mindbox, в канале идут CRM-вакансии. Карта конкурента. RuStore и Фоксфорд 17.12 ушли в отчёт как адресаты по своим сигналам, здесь остаётся только группа Inventive.",
-     "confirmed": true,
-     "origin": "watch",
-     "status": "client",
-     "url": ""
-    },
-    {
-     "company": "ECCO Россия",
-     "date": "2026-12-28",
-     "quote": "клиент Mindbox по дайджесту 22.12",
      "confirmed": true,
      "origin": "watch",
      "status": "client",
@@ -10075,6 +10509,56 @@
   }
  ],
  "hiring": [
+  {
+   "company": "Технопарк Офис",
+   "role": "Руководитель отдела продвижения, имя не найдено; вход через отклик на вакансию 141055157 и LinkedIn",
+   "date": "2026-12-29",
+   "family": "Данные и CDP",
+   "status": "lead",
+   "origin": "report",
+   "title": "22 и 23 декабря Технопарк Офис открыл две вакансии в отдел продвижения: CRM-маркетолог (141055157, Москва, от 175 000) и CRM/Email-маркетолог (140197975, Москва, от 130 000), обе активны 29.12.2026. В первой прямо требуе",
+   "url": "https://ryazan.hh.ru/vacancy/141055157"
+  },
+  {
+   "company": "Альфадженис",
+   "role": "Руководитель CRM и бренд-маркетинга, вход через отклик на вакансию 141133247 и LinkedIn по компании Альфадженис",
+   "date": "2026-12-29",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "28 декабря Альфадженис открыл вакансию «Бренд-менеджер/CRM маркетолог» (141133247, Москва, 150 000 рублей на руки, опубликована 28.12.2026 в 18:04). Задачи: разработка промо-акций и анализ их эффективности, ценообразован",
+   "url": "https://ryazan.hh.ru/vacancy/141133247"
+  },
+  {
+   "company": "Протеко Россия",
+   "role": "Директор по маркетингу и рекламе e-com (роль в найме), вход через info@protecogroup.com с пометкой для маркетинга и LinkedIn",
+   "date": "2026-12-29",
+   "family": "Лояльность",
+   "status": "lead",
+   "origin": "report",
+   "title": "16 декабря на hh вышла вакансия 140505773 «Директор по маркетингу и рекламе (e-com)», Москва. ГК Протеко это дистрибьютор стоматологических товаров и сервисов, на сайте заявлены опт, сервис, лояльность и акции. Кандидат ",
+   "url": "https://hh.ru/vacancy/140505773"
+  },
+  {
+   "company": "Лендер-Инвест",
+   "role": "Руководитель маркетинга (роль в найме), вход через отклик на вакансию 140542579 и pr@lender-invest.ru",
+   "date": "2026-12-29",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "28 декабря на hh вышла вакансия 140542579 «Маркетолог в инвестиционную платформу» (Москва, опубликована 28.12.2026 в 11:05). Задачи: формировать и исполнять стратегию привлечения розничных и квалифицированных инвесторов ",
+   "url": "https://ryazan.hh.ru/vacancy/140542579"
+  },
+  {
+   "company": "Maxler",
+   "role": "E-commerce & CRM Manager (роль в найме), вход через отклик на вакансию 140574593 и service@maxler.ru",
+   "date": "2026-12-29",
+   "family": "CRM и маркетинг",
+   "status": "lead",
+   "origin": "report",
+   "title": "17 декабря на hh вышла вакансия 140574593 «E-commerce & CRM Manager», Москва. Вакансия оформлена на ИП, за брендом спортивного питания Maxler по реестру стоит ООО «ГРИНСПОРТ». Бренд продаёт протеины, креатин, витамины и ",
+   "url": "https://hh.ru/vacancy/140574593"
+  },
   {
    "company": "Fix Price",
    "role": "Директор по маркетингу или руководитель CRM-направления Fix Price Россия, поиск в LinkedIn по компании Fix Price",
@@ -10243,6 +10727,16 @@
    "status": "vacancy",
    "origin": "watch",
    "title": "18.12.2026 вакансия Ведущий CRM-маркетолог: переезд на новую инфраструктуру, триггерные сценарии на своей CDP",
+   "url": ""
+  },
+  {
+   "company": "СберЗдоровье",
+   "role": "28.12 вакансия младшего CRM-маркетолога: каналы email, push, SMS, Max, опыт CDP и базы от 1 млн. Снято на лимит отрасли, третий медицинский за день",
+   "date": "",
+   "family": "Данные и CDP",
+   "status": "vacancy",
+   "origin": "watch",
+   "title": "28.12 вакансия младшего CRM-маркетолога: каналы email, push, SMS, Max, опыт CDP и базы от 1 млн. Снято на лимит отрасли, третий медицинский за день",
    "url": ""
   },
   {
@@ -10614,83 +11108,23 @@
    "origin": "report",
    "title": "16.12.2026 Coral Club открыл вакансию CRM-маркетолога, Москва. Coral Club работает в сегменте здоровья и wellness, продажи идут через сеть партнёров и онлайн. Вакансия означает, что компания усиливает коммуникации с клие",
    "url": "https://hh.ru/vacancy/139890789"
-  },
-  {
-   "company": "МПРТОРГ",
-   "role": "CRM-маркетолог",
-   "date": "2026-12-17",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "16.12.2026 сеть МПРТОРГ открыла вакансию CRM-маркетолога в Ростове-на-Дону. МПРТОРГ развивает магазины постоянных распродаж. Вакансия предполагает построение коммуникаций с базой покупателей, которой у сети может не быть",
-   "url": "https://hh.ru/vacancy/140569691"
-  },
-  {
-   "company": "Центр психологии Психология Просто",
-   "role": "продуктовый маркетолог / CRM-маркетолог",
-   "date": "2026-12-17",
-   "family": "CRM и маркетинг",
-   "status": "lead",
-   "origin": "report",
-   "title": "17.12.2026 центр «Психология Просто» открыл вакансию «Продуктовый маркетолог / CRM-маркетолог (EdTech, Mental Health)» в Москве, доход до 120 000 рублей. Компания работает на стыке образования и психологии, продвигает пр",
-   "url": "https://hh.ru/vacancy/140583228"
-  },
-  {
-   "company": "Maxler",
-   "role": "",
-   "date": "2026-12-17",
-   "family": "CRM и маркетинг",
-   "status": "return",
-   "origin": "second_look",
-   "title": "E-commerce & CRM Manager, Москва. Вакансия оформлена на ИП, малый работодатель.",
-   "url": "https://hh.ru/vacancy/140574593"
-  },
-  {
-   "company": "Магнит",
-   "role": "",
-   "date": "2026-12-17",
-   "family": "Другое",
-   "status": "excluded",
-   "origin": "excluded",
-   "title": "вакансия 17.12 свежая, но компания была адресатом 11.12, повтор подряд не берём",
-   "url": "https://hh.ru/vacancy/140508684"
-  },
-  {
-   "company": "Протеко Россия",
-   "role": "",
-   "date": "2026-12-17",
-   "family": "Другое",
-   "status": "excluded",
-   "origin": "excluded",
-   "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
-   "url": "https://hh.ru/vacancy/140505773"
-  },
-  {
-   "company": "Команда мечты",
-   "role": "Управляющий сети, ИП Варяников Вячеслав Сергеевич",
-   "date": "2026-12-16",
-   "family": "Данные и CDP",
-   "status": "lead",
-   "origin": "report",
-   "title": "3 декабря 2026 года в Ульяновске открылась стоматология сети «Команда мечты». Сеть работает в 22 городах, у неё более 20 клиник и 100 тысяч пациентов. В декабре сеть открыла вакансию маркетолога на всю сеть: в задачах ре",
-   "url": "https://ulpressa.ru/2026/12/08/s-planom-lecheniya-i-profilaktikoj-federalnaya-komanda-mechty-otkryla-stomatologiyu-v-ulyanovske/"
   }
  ],
  "role_families": [
   {
    "family": "CRM и маркетинг",
-   "count": 52
+   "count": 54
   },
   {
    "family": "Данные и CDP",
-   "count": 19
-  },
-  {
-   "family": "Другое",
-   "count": 12
+   "count": 21
   },
   {
    "family": "Лояльность",
+   "count": 12
+  },
+  {
+   "family": "Другое",
    "count": 11
   }
  ],
@@ -10830,6 +11264,116 @@
   }
  ],
  "latest_events": [
+  {
+   "id": "d6d3efab05f88d",
+   "date": "2026-12-29",
+   "company": "Технопарк Офис",
+   "company_key": "технопарк офис",
+   "title": "22 и 23 декабря Технопарк Офис открыл две вакансии в отдел продвижения: CRM-маркетолог (141055157, Москва, от 175 000) и CRM/Email-маркетолог (140197975, Москва, от 130 000), обе активны 29.12.2026. В первой прямо требуется опыт C",
+   "types": [
+    "hiring",
+    "product",
+    "competitor",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://ryazan.hh.ru/vacancy/141055157",
+   "person": "",
+   "role": "Руководитель отдела продвижения, имя не найдено; вход через отклик на вакансию 141055157 и LinkedIn"
+  },
+  {
+   "id": "f987de5f034aec",
+   "date": "2026-12-29",
+   "company": "Альфадженис",
+   "company_key": "альфадженис",
+   "title": "28 декабря Альфадженис открыл вакансию «Бренд-менеджер/CRM маркетолог» (141133247, Москва, 150 000 рублей на руки, опубликована 28.12.2026 в 18:04). Задачи: разработка промо-акций и анализ их эффективности, ценообразование по прод",
+   "types": [
+    "hiring",
+    "product",
+    "competitor",
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://ryazan.hh.ru/vacancy/141133247",
+   "person": "",
+   "role": "Руководитель CRM и бренд-маркетинга, вход через отклик на вакансию 141133247 и LinkedIn по компании Альфадженис"
+  },
+  {
+   "id": "b187be184aabf3",
+   "date": "2026-12-29",
+   "company": "Протеко Россия",
+   "company_key": "протеко россия",
+   "title": "16 декабря на hh вышла вакансия 140505773 «Директор по маркетингу и рекламе (e-com)», Москва. ГК Протеко это дистрибьютор стоматологических товаров и сервисов, на сайте заявлены опт, сервис, лояльность и акции. Кандидат 17.12 не в",
+   "types": [
+    "hiring",
+    "loyalty",
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/140505773",
+   "person": "",
+   "role": "Директор по маркетингу и рекламе e-com (роль в найме), вход через info@protecogroup.com с пометкой для маркетинга и LinkedIn"
+  },
+  {
+   "id": "98fe96f8dad825",
+   "date": "2026-12-29",
+   "company": "Лендер-Инвест",
+   "company_key": "лендер инвест",
+   "title": "28 декабря на hh вышла вакансия 140542579 «Маркетолог в инвестиционную платформу» (Москва, опубликована 28.12.2026 в 11:05). Задачи: формировать и исполнять стратегию привлечения розничных и квалифицированных инвесторов в краудлен",
+   "types": [
+    "hiring",
+    "business"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://ryazan.hh.ru/vacancy/140542579",
+   "person": "",
+   "role": "Руководитель маркетинга (роль в найме), вход через отклик на вакансию 140542579 и pr@lender-invest.ru"
+  },
+  {
+   "id": "793b14f99fb1f7",
+   "date": "2026-12-29",
+   "company": "Ашан Ритейл Россия",
+   "company_key": "ашан ритейл россия",
+   "title": "28 декабря CNews сообщил: «Ашан Ритейл Россия» вместе с интегратором «Клиентоматика» внедрила и продолжает развивать систему управления B2B-продажами на российской low-code платформе BPMSoft (холдинг Lansoft). В CRM автоматизирова",
+   "types": [
+    "product",
+    "business",
+    "cases"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://www.cnews.ru/news/line/2026-12-28_ashan_ritejl_rossiya_avtomatizirovala",
+   "person": "",
+   "role": "Директор по электронной коммерции и B2B или ИТ-директор, имя не найдено; вход через pressa@auchan.ru с пометкой для e-commerce"
+  },
+  {
+   "id": "6b483a8c1b0231",
+   "date": "2026-12-29",
+   "company": "Maxler",
+   "company_key": "maxler",
+   "title": "17 декабря на hh вышла вакансия 140574593 «E-commerce & CRM Manager», Москва. Вакансия оформлена на ИП, за брендом спортивного питания Maxler по реестру стоит ООО «ГРИНСПОРТ». Бренд продаёт протеины, креатин, витамины и добавки че",
+   "types": [
+    "hiring",
+    "business",
+    "readiness"
+   ],
+   "status": "lead",
+   "origin": "report",
+   "strength": 3,
+   "url": "https://hh.ru/vacancy/140574593",
+   "person": "",
+   "role": "E-commerce & CRM Manager (роль в найме), вход через отклик на вакансию 140574593 и service@maxler.ru"
+  },
   {
    "id": "77fb141a913522",
    "date": "2026-12-28",
@@ -11217,6 +11761,40 @@
    "role": ""
   },
   {
+   "id": "296233986de44a",
+   "date": "2026-12-28",
+   "company": "СберЗдоровье",
+   "company_key": "сберздоровье",
+   "title": "28.12 вакансия младшего CRM-маркетолога: каналы email, push, SMS, Max, опыт CDP и базы от 1 млн. Снято на лимит отрасли, третий медицинский за день",
+   "types": [
+    "hiring",
+    "product",
+    "readiness"
+   ],
+   "status": "vacancy",
+   "origin": "watch",
+   "strength": 3,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "1f33f709239089",
+   "date": "2026-12-28",
+   "company": "GOODDOM",
+   "company_key": "gooddom",
+   "title": "28.12 New Retail: мебельный бренд вырос на маркетплейсах и контрактной фабрике, выручка июля 202 млн рублей. Сайт и контакты не подтверждены, домены на продаже",
+   "types": [
+    "business"
+   ],
+   "status": "event",
+   "origin": "watch",
+   "strength": 3,
+   "url": "",
+   "person": "",
+   "role": ""
+  },
+  {
    "id": "a79c31a1bf7282",
    "date": "2026-12-28",
    "company": "Город",
@@ -11409,18 +11987,18 @@
    "role": ""
   },
   {
-   "id": "c5f62402c3713a",
+   "id": "d3c1955d79001d",
    "date": "2026-12-28",
-   "company": "Ашан Ритейл Россия",
-   "company_key": "ашан ритейл россия",
-   "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
+   "company": "М.Видео (бренд Эльдорадо)",
+   "company_key": "м видео",
+   "title": "17.12 переход к маркетплейсу и долги перед поставщиками 16,6 млрд, кредиторы говорят о банкротстве. Писать рано",
    "types": [
-    "cases"
+    "business"
    ],
-   "status": "feed",
-   "origin": "feed",
+   "status": "event",
+   "origin": "watch",
    "strength": 2,
-   "url": "https://www.cnews.ru/news/line/2026-12-28_ashan_ritejl_rossiya_avtomatizirovala",
+   "url": "",
    "person": "",
    "role": ""
   },
@@ -11437,6 +12015,22 @@
    "origin": "feed",
    "strength": 2,
    "url": "https://habr.com/ru/companies/ru_mts/articles/1126020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126020",
+   "person": "",
+   "role": ""
+  },
+  {
+   "id": "a81718b8678ff3",
+   "date": "2026-12-28",
+   "company": "РОСТ",
+   "company_key": "рост",
+   "title": "Кейс BIODERMA и Hybrid: как раскрыть силу креатива и повысить Brand Awareness",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://www.sostav.ru/publication/kejs-bioderma-i-hybrid-89495.html",
    "person": "",
    "role": ""
   },
@@ -11967,6 +12561,22 @@
    "url": "https://www.kommersant.ru/",
    "person": "Имя не найдено",
    "role": "Директор по маркетингу или CRM-директор аптечной сети"
+  },
+  {
+   "id": "b344aaab5d8ebf",
+   "date": "2026-12-24",
+   "company": "МАХ",
+   "company_key": "мах",
+   "title": "ИИ стал обязательной темой российских тех-конференций. Пора представлять результаты",
+   "types": [
+    "cases"
+   ],
+   "status": "feed",
+   "origin": "feed",
+   "strength": 2,
+   "url": "https://incrussia.ru/news/ii-stal-obyazatelnoj-temoj-rossijskih-teh-konferentsij-pora-predstavlyat-rezultaty/",
+   "person": "",
+   "role": ""
   },
   {
    "id": "253a9ce8aca4c2",
@@ -12714,22 +13324,6 @@
    "role": "продуктовый маркетолог / CRM-маркетолог"
   },
   {
-   "id": "c6123734ab630e",
-   "date": "2026-12-17",
-   "company": "Maxler",
-   "company_key": "maxler",
-   "title": "E-commerce & CRM Manager, Москва. Вакансия оформлена на ИП, малый работодатель.",
-   "types": [
-    "hiring"
-   ],
-   "status": "return",
-   "origin": "second_look",
-   "strength": 3,
-   "url": "https://hh.ru/vacancy/140574593",
-   "person": "",
-   "role": ""
-  },
-  {
    "id": "37bb3df6853cf3",
    "date": "2026-12-17",
    "company": "RuStore",
@@ -12760,157 +13354,6 @@
    "url": "https://hh.ru/vacancy/136361228",
    "person": "",
    "role": ""
-  },
-  {
-   "id": "d5b35aa61f94d3",
-   "date": "2026-12-17",
-   "company": "Магнит",
-   "company_key": "магнит",
-   "title": "вакансия 17.12 свежая, но компания была адресатом 11.12, повтор подряд не берём",
-   "types": [
-    "hiring"
-   ],
-   "status": "excluded",
-   "origin": "excluded",
-   "strength": 2,
-   "url": "https://hh.ru/vacancy/140508684",
-   "person": "",
-   "role": ""
-  },
-  {
-   "id": "63479e51cc4472",
-   "date": "2026-12-17",
-   "company": "Протеко Россия",
-   "company_key": "протеко россия",
-   "title": "вакансия 16.12 вне hh, шестая вакансия за день, добавлена в watch",
-   "types": [
-    "hiring"
-   ],
-   "status": "excluded",
-   "origin": "excluded",
-   "strength": 2,
-   "url": "https://hh.ru/vacancy/140505773",
-   "person": "",
-   "role": ""
-  },
-  {
-   "id": "6f85c157e43163",
-   "date": "2026-12-16",
-   "company": "Команда мечты",
-   "company_key": "команда мечты",
-   "title": "3 декабря 2026 года в Ульяновске открылась стоматология сети «Команда мечты». Сеть работает в 22 городах, у неё более 20 клиник и 100 тысяч пациентов. В декабре сеть открыла вакансию маркетолога на всю сеть: в задачах реклама, ана",
-   "types": [
-    "hiring"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ulpressa.ru/2026/12/08/s-planom-lecheniya-i-profilaktikoj-federalnaya-komanda-mechty-otkryla-stomatologiyu-v-ulyanovske/",
-   "person": "Вячеслав Варяников",
-   "role": "Управляющий сети, ИП Варяников Вячеслав Сергеевич"
-  },
-  {
-   "id": "4d196a1fdea74c",
-   "date": "2026-12-16",
-   "company": "Промед",
-   "company_key": "промед",
-   "title": "16 декабря 2026 года в Волжском открылась клиника ЭКО «Промед» на проспекте Ленина, 347. Это первый центр репродукции и женского здоровья в городе и в Заволжье. ООО «Промед» зарегистрировано в Волжском в 2016 году. По данным отчёт",
-   "types": [
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://v102.ru/news/167729.html",
-   "person": "Михаил Донцов",
-   "role": "Генеральный директор, ООО «Промед»"
-  },
-  {
-   "id": "805c6d99fa4ca3",
-   "date": "2026-12-16",
-   "company": "Gussi Coffee",
-   "company_key": "gussi coffee",
-   "title": "30 ноября 2026 года «Континент Сибирь» сообщил, что омская сеть Gussi Coffee открыла первую франчайзинговую кофейню в Красноярске, в жилом комплексе на улице Караульной. Сеть основана в 2021 году Наталией Сушко, сейчас у неё более",
-   "types": [
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ksonline.ru/627534/osnovannaya-v-omske-krupnaya-set-kofeen-vyshla-v-krasnoyarsk",
-   "person": "Наталия Сушко",
-   "role": "Основательница сети"
-  },
-  {
-   "id": "089456091d9325",
-   "date": "2026-12-16",
-   "company": "АсАвто",
-   "company_key": "асавто",
-   "title": "10 декабря 2026 года в Астрахани открылся новый дилерский центр JELAND на улице Николая Островского, 148, литер 9. Группа «АсАвто» раньше была известна астраханцам как «Автоград», сейчас идёт ребрендинг. В Поволжье группа работает",
-   "types": [
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://astrakhan.aif.ru/society/klyuchi-pod-yolku-asavto-otkryl-novyy-dilerskiy-centr-jeland-v-astrahani",
-   "person": "Евгения Алексеева",
-   "role": "Генеральный директор группы"
-  },
-  {
-   "id": "8d6755e038b2b1",
-   "date": "2026-12-16",
-   "company": "Делимобиль",
-   "company_key": "делимобиль",
-   "title": "Делимобиль открыл вакансию руководителя группы CRM (hh.ru, 15.12.2026). Задачи: CRM-стратегия, долгосрочный план коммуникаций, управление командой CRM-маркетологов, омниканальные кампании, триггерные сценарии, A/B-тесты и продукто",
-   "types": [
-    "hiring",
-    "product",
-    "competitor",
-    "pain",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/139804680",
-   "person": "Максим Шагдаров",
-   "role": "Заместитель генерального директора по маркетингу"
-  },
-  {
-   "id": "803e0e60d24c88",
-   "date": "2026-12-16",
-   "company": "Клерк.Ру",
-   "company_key": "клерк ру",
-   "title": "Клерк.Ру открыл вакансию Head of CRM (hh.ru, 15.12.2026), оклад 230 000 gross плюс KPI, удалённо. Задачи: руководство CRM-направлением, развитие Mindbox и CRM-инфраструктуры, клиентские данные, подписки, согласия, сегментация, нов",
-   "types": [
-    "hiring",
-    "competitor",
-    "readiness"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140480478",
-   "person": "Карина Хапиште",
-   "role": "Генеральный директор"
-  },
-  {
-   "id": "273c5f51c54d85",
-   "date": "2026-12-16",
-   "company": "SchoolSmart",
-   "company_key": "schoolsmart",
-   "title": "SchoolSmart, школа для репетиторов, открыла вакансию CRM-маркетолога полного цикла (hh.ru, 15.12.2026), оклад 95 000 до 150 000. Задачи: выбор сегмента, кампании в GetCourse, работа с командой ИИ-агентов, план-факт по доставкам, о",
-   "types": [
-    "hiring",
-    "business"
-   ],
-   "status": "lead",
-   "origin": "report",
-   "strength": 3,
-   "url": "https://ryazan.hh.ru/vacancy/140480633",
-   "person": "Юрий Спивак",
-   "role": "Основатель"
   }
  ],
  "series": {
@@ -12930,7 +13373,8 @@
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ],
   "total": [
    1,
@@ -12941,14 +13385,15 @@
    9,
    5,
    16,
-   15,
+   13,
    5,
    7,
    14,
    6,
-   10,
+   11,
    17,
-   21
+   21,
+   6
   ],
   "companies": [
    0,
@@ -12966,7 +13411,8 @@
    4,
    9,
    10,
-   16
+   16,
+   6
   ],
   "excluded": [
    0,
@@ -12984,7 +13430,8 @@
    3,
    6,
    5,
-   8
+   8,
+   9
   ],
   "by_type": {
    "hiring": [
@@ -12996,14 +13443,15 @@
     5,
     5,
     11,
-    10,
+    8,
     5,
     5,
     8,
     1,
     5,
     6,
-    12
+    12,
+    5
    ],
    "people": [
     0,
@@ -13021,7 +13469,8 @@
     0,
     0,
     2,
-    1
+    1,
+    0
    ],
    "loyalty": [
     0,
@@ -13039,7 +13488,8 @@
     0,
     2,
     1,
-    8
+    8,
+    1
    ],
    "product": [
     0,
@@ -13057,7 +13507,8 @@
     1,
     2,
     2,
-    10
+    10,
+    3
    ],
    "competitor": [
     0,
@@ -13075,7 +13526,8 @@
     1,
     3,
     1,
-    3
+    3,
+    2
    ],
    "business": [
     1,
@@ -13093,7 +13545,8 @@
     3,
     4,
     8,
-    14
+    14,
+    5
    ],
    "pain": [
     0,
@@ -13111,7 +13564,8 @@
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "market": [
     0,
@@ -13129,7 +13583,8 @@
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "readiness": [
     0,
@@ -13147,7 +13602,8 @@
     1,
     3,
     2,
-    8
+    8,
+    3
    ],
    "speakers": [
     1,
@@ -13165,7 +13621,8 @@
     0,
     0,
     1,
-    3
+    3,
+    0
    ],
    "cases": [
     0,
@@ -13181,9 +13638,10 @@
     2,
     1,
     2,
-    5,
+    6,
     9,
-    7
+    7,
+    1
    ],
    "other": [
     0,
@@ -13201,7 +13659,8 @@
     1,
     1,
     0,
-    1
+    1,
+    0
    ]
   }
  },
@@ -13220,11 +13679,11 @@
    "status": "на проверке"
   },
   {
-   "id": "c5f62402c3713a",
-   "company": "Ашан Ритейл Россия",
-   "company_key": "ашан ритейл россия",
+   "id": "34fe7b9174b42a",
+   "company": "РОСТ",
+   "company_key": "рост",
    "date": "2026-12-28",
-   "title": "«Ашан Ритейл Россия» автоматизировала B2B-продажи с помощью BPMSoft",
+   "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
    "origin": "feed",
    "strength": 2,
    "confidence": 0.6,
@@ -13232,11 +13691,11 @@
    "status": "на проверке"
   },
   {
-   "id": "34fe7b9174b42a",
+   "id": "a81718b8678ff3",
    "company": "РОСТ",
    "company_key": "рост",
    "date": "2026-12-28",
-   "title": "Гамбит компетенций: какие навыки мы отдаем ИИ и что получаем взамен",
+   "title": "Кейс BIODERMA и Hybrid: как раскрыть силу креатива и повысить Brand Awareness",
    "origin": "feed",
    "strength": 2,
    "confidence": 0.6,
@@ -13292,6 +13751,18 @@
    "status": "на проверке"
   },
   {
+   "id": "b344aaab5d8ebf",
+   "company": "МАХ",
+   "company_key": "мах",
+   "date": "2026-12-24",
+   "title": "ИИ стал обязательной темой российских тех-конференций. Пора представлять результаты",
+   "origin": "feed",
+   "strength": 2,
+   "confidence": 0.6,
+   "reason": "новая компания",
+   "status": "на проверке"
+  },
+  {
    "id": "4800b2f9f70e9e",
    "company": "РОСТ",
    "company_key": "рост",
@@ -13329,13 +13800,13 @@
   }
  ],
  "journal": {
-  "count": 236,
+  "count": 253,
   "origins": {
-   "report": 123,
-   "feed": 20,
-   "excluded": 70,
-   "second_look": 3,
-   "watch": 20
+   "report": 129,
+   "excluded": 78,
+   "feed": 21,
+   "second_look": 2,
+   "watch": 23
   }
  },
  "outcomes": {

@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-28",
-  "journal_updated": "2026-12-28T11:37:35.814621+00:00",
+  "updated": "2026-12-29",
+  "journal_updated": "2026-12-29T06:55:18.002689+00:00",
   "totals": {
-    "signals_30d": 60,
-    "companies_30d": 58,
-    "cards": 7,
+    "signals_30d": 62,
+    "companies_30d": 59,
+    "cards": 9,
     "strong_cards": 5,
-    "journal_total": 60,
-    "excluded": 0
+    "journal_total": 63,
+    "excluded": 1
   },
   "by_product": [
     {
       "id": "Gateway",
       "label": "Gateway",
-      "count": 5
+      "count": 6
     },
     {
       "id": "Workspace",
       "label": "Workspace",
-      "count": 3
+      "count": 4
     },
     {
       "id": "Enterprise Access",
       "label": "Enterprise Access",
-      "count": 6
+      "count": 8
     }
   ],
   "by_strength": [
@@ -35,7 +35,7 @@
     {
       "id": "средний",
       "label": "средний",
-      "count": 2
+      "count": 4
     },
     {
       "id": "слабый",
@@ -44,6 +44,32 @@
     }
   ],
   "fresh": [
+    {
+      "id": "b0aa0f9c0e9830bf",
+      "date": "2026-12-28",
+      "company": "",
+      "title": "Как я проверял MCP для SSH и получил 21 запись на 20 серверах",
+      "url": "https://habr.com/ru/articles/1126304/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126304",
+      "source": "Habr",
+      "kind": "feed",
+      "score": 11,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
+      "id": "9dccc7aa439d891d",
+      "date": "2026-12-28",
+      "company": "getmatch",
+      "title": "Senior ML Engineer / Senior Data Scientist (LLM, GenAI, RAG)",
+      "url": "https://ryazan.hh.ru/vacancy/140127430",
+      "source": "hh / LLM",
+      "kind": "hh",
+      "score": 10,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
     {
       "id": "7a08d7ec012baf23",
       "date": "2026-12-28",
@@ -586,8 +612,8 @@
       "source": "Google News / RB.RU",
       "kind": "news",
       "score": 11,
-      "status": "candidate",
-      "card_slug": "",
+      "status": "card",
+      "card_slug": "moex",
       "card_title": ""
     },
     {
@@ -799,14 +825,14 @@
       "card_title": ""
     },
     {
-      "id": "9fd5f7b365d1dfbe",
-      "date": "2026-12-02",
-      "company": "Медицинский центр академика Ройтберга",
-      "title": "Медицинский центр академика Ройтберга внедрил корпоративного ИИ-ассистента BPMSoft",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGlYUXloS2JiM2xVLXUxeFlYbjNRTVNFMUE3OHQ3OUplRGtRQnhlSkJpRUctemw0QXJRMy1WdDJjMjJKMVZfYWwwdllDdDBIUDhYT3hacGszSHhIenRNYW9FUjhoeUlXMzk1WS1lS2RPVzhMbU1iM080X0x4dFlMVzVkZGJiVjNwRmt1SUlWQ0xLbUo2VGRHMm5jc05qa1lINWRLbV9tcUxXM1NyNndJeTVzaDVzZjBNS1NFanhOY1lTOGM?oc=5",
-      "source": "Google News / prospect.com.ru",
+      "id": "266876feb3f69f47",
+      "date": "2026-12-03",
+      "company": "В Петербурге",
+      "title": "В Петербурге запустили ИИ-ассистента для проверки начислений за коммунальные услуги",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHFsclMwNGhGbkt0Nzc5ZHpjck5NV0ZTNll0am1pc2dZN2lVeGgtYkY0NktfVTVzSElNbm9ZRGo2RUVaeTN5aFRuakh0ZzNhS3k2cEZjc0ZUVC1FNHFzalRqYXVHc0JFVE9OYk9WRnR3VGtSYl9wNHhrN3NYU2RIMGVhSWwxYTY3MG45SFk2WExRQnBpMFRVUVBYYUhHSmpwalJUdWNDSE9kWGIxajBHWWl2NExvMFhxbDRsZ0JTd3VlcmvSAcgBQVVfeXFMTVNBdjJpRFU2ZV9xNS1RN1BOTjdHMVRzdnV3NlN5R3p1SzdVemlkeHBYbWt3anluSjJERTVjTC04NjYzUFdSSHd3SmZlTW1lam1IcGVGeVZoNklOMDdla3FDNVVZeHJzRFlxTDhybjlid3Ayb2dVUHRxTkRUNDZ0TmVjTmQtd0FSSEpCeWsybkUwQTRNbGZfaC1UaFhCSDFsSDk2TjhyeTFjdXVnOE1yTnBKcm5wTWU2ZC1SeFBQZUZvUk5YdEJVTTU?oc=5",
+      "source": "Google News / МР7.ру › Новости Санкт-Петербурга",
       "kind": "news",
-      "score": 10,
+      "score": 11,
       "status": "candidate",
       "card_slug": "",
       "card_title": ""
@@ -820,9 +846,9 @@
       "source": "Google News / ITSpeaker",
       "kind": "news",
       "score": 10,
-      "status": "candidate",
-      "card_slug": "",
-      "card_title": ""
+      "status": "card",
+      "card_slug": "medicina",
+      "card_title": "АО «Медицина» (клиника академика Ройтберга)"
     }
   ],
   "method": "Отдельный журнал LMCraft: Google News RSS по семи запросам, прямые ленты Habr и Oborot, вакансии hh.ru по названию. Журнал хранится 180 дней, дедупликация своя.",
