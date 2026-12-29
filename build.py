@@ -181,8 +181,7 @@ def page(up, active, wcount, title, body, desc):
 {subnav}
 {body}
 <footer>
-  Сбор: RSS СМИ, публичные Telegram-каналы, hh.ru, техдетект сайтов. Отчёт выходит по будням в 08:30.<br>
-  Данные в <code>data/reports/*.json</code>, список наблюдения в <code>data/watch.json</code>.
+  Услыхав судьбы призыв, не трусь, пока ты жив!
 </footer>
 </div>
 {snapshot}
