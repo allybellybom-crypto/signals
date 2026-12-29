@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-29",
-  "journal_updated": "2026-12-29T06:55:18.002689+00:00",
+  "journal_updated": "2026-12-29T12:40:44.541651+00:00",
   "totals": {
-    "signals_30d": 62,
+    "signals_30d": 66,
     "companies_30d": 59,
     "cards": 9,
     "strong_cards": 5,
-    "journal_total": 63,
+    "journal_total": 67,
     "excluded": 1
   },
   "by_product": [
@@ -44,6 +44,58 @@
     }
   ],
   "fresh": [
+    {
+      "id": "7f493efc6a1ee3c8",
+      "date": "2026-12-29",
+      "company": "",
+      "title": "Кто выиграл от ИИ в 2026 году? Смотрю на код, найм и деньги",
+      "url": "https://habr.com/ru/articles/1126610/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126610",
+      "source": "Habr",
+      "kind": "feed",
+      "score": 11,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
+      "id": "3c95cb4e1efdb096",
+      "date": "2026-12-29",
+      "company": "",
+      "title": "ChatGPT уже четыре года, а NPC всё ещё говорят по бумажке",
+      "url": "https://habr.com/ru/articles/1126584/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126584",
+      "source": "Habr",
+      "kind": "feed",
+      "score": 11,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
+      "id": "9bbf40bedb724136",
+      "date": "2026-12-29",
+      "company": "",
+      "title": "[Перевод] Вкус",
+      "url": "https://habr.com/ru/companies/hexlet/articles/1126580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126580",
+      "source": "Habr",
+      "kind": "feed",
+      "score": 11,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
+    {
+      "id": "d1ffc538c40570c6",
+      "date": "2026-12-29",
+      "company": "",
+      "title": "[Перевод] Контекст протух: когда разговор с нейросетью проще начать заново, чтобы сохранить качество работы",
+      "url": "https://habr.com/ru/articles/1126646/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126646",
+      "source": "Habr",
+      "kind": "feed",
+      "score": 11,
+      "status": "candidate",
+      "card_slug": "",
+      "card_title": ""
+    },
     {
       "id": "b0aa0f9c0e9830bf",
       "date": "2026-12-28",
